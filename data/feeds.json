@@ -1,16 +1,7 @@
 {
-  "lastUpdated": "2026-11-28T13:00:16.433317+00:00",
-  "totalArticles": 317,
+  "lastUpdated": "2026-11-28T21:44:52.780021+00:00",
+  "totalArticles": 316,
   "articles": [
-    {
-      "title": "The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/the-model-isn-t-the-boss-an-azure-architecture-for-accountable/ba-p/4571335",
-      "published": "2026-11-28T11:09:22+00:00",
-      "summary": "Imagine a housing organization that maintains several thousand rented homes. Tenants report repairs through a website, an app, a phone line or a support worker who completes the form with them, and many reports include a photo. Asset history, approved repair guidance, contractor availability and...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Jiri Binko"
-    },
     {
       "title": "Agentic disruption recovery for airlines on Azure",
       "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agentic-disruption-recovery-for-airlines-on-azure/ba-p/4577378",
@@ -2523,6 +2514,15 @@
       "author": "Microsoft"
     },
     {
+      "title": "The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/the-model-isn-t-the-boss-an-azure-architecture-for-accountable/ba-p/4571335",
+      "published": "2026-11-07T20:50:12+00:00",
+      "summary": "Imagine a housing organization that maintains several thousand rented homes. Tenants report repairs through a website, an app, a phone line or a support worker who completes the form with them, and many reports include a photo. Asset history, approved repair guidance, contractor availability and...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Jiri Binko"
+    },
+    {
       "title": "Repairs and Renovation Should Not Compete Blindly for the Same Capacity",
       "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/repairs-and-renovation-should-not-compete-blindly-for-the-same/ba-p/4571312",
       "published": "2026-11-07T16:06:48+00:00",
@@ -2845,15 +2845,6 @@
       "blog": "Microsoft Developers Blog",
       "blogId": "msdevblog",
       "author": "Waldek Mastykarz"
-    },
-    {
-      "title": "AKS Pod Scheduling Demystified",
-      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/aks-pod-scheduling-demystified/ba-p/4567392",
-      "published": "2026-10-29T15:55:51+00:00",
-      "summary": "Table of Contents 1. The scheduling question 2. Capacity, allocatable, requests, and usage 3. One pod from arrival to completion Stage 1: Filtering. Can each node run the pod? Stage 2: Scoring. Which eligible node ranks highest? Stage 3: Binding. Where does the pod go? Stage 4: Runtime. Why can...",
-      "blog": "Core Infrastructure & Security",
-      "blogId": "coreinfrastructureandsecurityblog",
-      "author": "varghesejoji"
     }
   ]
 }
