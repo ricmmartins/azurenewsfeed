@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T13:24:19.620040+00:00",
-  "totalArticles": 316,
+  "lastUpdated": "2026-11-29T21:47:03.585736+00:00",
+  "totalArticles": 312,
   "articles": [
     {
       "title": "The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents",
@@ -2809,42 +2809,6 @@
       "blog": "Azure Infrastructure",
       "blogId": "azureinfrastructureblog",
       "author": "ibrahimbaig"
-    },
-    {
-      "title": "Everything released in October 2026 for Azure Developer CLI",
-      "link": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-october-2026/",
-      "published": "2026-10-30T19:02:14+00:00",
-      "summary": "The October recap for the Azure Developer CLI (`azd`). Preview service deployments before making changes, deploy to Container Apps express, remove stored environment values, and use extension-defined infrastructure providers in generated pipelines. Extension APIs gain stable contracts, and...",
-      "blog": "Azure SDK Blog",
-      "blogId": "azuresdkblog",
-      "author": "Kristen Womack"
-    },
-    {
-      "title": "What’s new in Microsoft Sentinel: October 2026",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/what-s-new-in-microsoft-sentinel-october-2026/ba-p/4568804",
-      "published": "2026-10-30T16:44:57+00:00",
-      "summary": "Welcome back to What's new in Microsoft Sentinel. In October, cross-tenant delegated access reaches general availability so you can run security operations across tenants with least privilege, the Advanced Security Information Model (ASIM) EmailEvent schema gives you one consistent structure for...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "vkokkengada"
-    },
-    {
-      "title": "Simplify Azure Arc agent updates with Automatic Agent Upgrade, now generally available",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/simplify-azure-arc-agent-updates-with-automatic-agent-upgrade/ba-p/4568413",
-      "published": "2026-10-30T16:00:22+00:00",
-      "summary": "Keeping the Azure Connected Machine agent up to date across a large server estate requires persistent coordination and manual work. When enabled, Automatic Agent Upgrade simplifies this process by allowing Microsoft to manage agent upgrades for you. What is Automatic Agent Upgrade? Automatic Agent...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "yunishussein"
-    },
-    {
-      "title": "Stay ahead of Azure Arc agent health with Azure Advisor",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/stay-ahead-of-azure-arc-agent-health-with-azure-advisor/ba-p/4568747",
-      "published": "2026-10-30T16:00:00+00:00",
-      "summary": "Azure Advisor helps you stay ahead of potential connectivity issues by analyzing your Azure Arc-enabled servers and providing reliability recommendations when servers have been disconnected for an extended period. These recommendations give you visibility into potential issues and help you act...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "yunishussein"
     }
   ]
 }
