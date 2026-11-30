@@ -1,5 +1,5 @@
 ============================================================
-ROTEIRO - AZURE NEWS DIÁRIO - 29/11/2026
+ROTEIRO - AZURE NEWS DIÁRIO - 30/11/2026
 ============================================================
 
 [ABERTURA]
@@ -7,17 +7,17 @@ ROTEIRO - AZURE NEWS DIÁRIO - 29/11/2026
 E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
-Hoje é dia 29/11/2026.
+Hoje é dia 30/11/2026.
 Temos 1 atualizações para cobrir.
 Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Azure Architecture]
+[BLOCO: Azure SQL Dev Corner]
 
-  ► The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents
-    Imagine a housing organization that maintains several thousand rented homes. Tenants report repairs through a website, an app, a phone line or a suppo
-    Link: https://techcommunity.microsoft.com/t5/azure-architecture-blog/the-model-isn-t-the-boss-an-azure-architecture-for-accountable/ba-p/4571335
+  ► Your server wasn’t slow, it was waiting. We fixed it with this paper
+    Under the Hood: The Research Behind Microsoft SQL, part 4 This is a really interesting type of engineering paper. No new architecture, no new theory. 
+    Link: https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/
 
 [PAUSA]
 

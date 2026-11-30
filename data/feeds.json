@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-11-30T03:29:35.788247+00:00",
-  "totalArticles": 313,
+  "lastUpdated": "2026-11-30T15:28:06.399805+00:00",
+  "totalArticles": 314,
   "articles": [
+    {
+      "title": "Your server wasn’t slow, it was waiting. We fixed it with this paper",
+      "link": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/",
+      "published": "2026-11-30T11:47:37+00:00",
+      "summary": "Under the Hood: The Research Behind Microsoft SQL, part 4 This is a really interesting type of engineering paper. No new architecture, no new theory. Just a team looking hard at a bottleneck everyone had accepted for twenty years, and removing it. The bottleneck was a single byte. Yes, really....",
+      "blog": "Azure SQL Dev Corner",
+      "blogId": "azuresqlblog",
+      "author": "Anna Hoffman"
+    },
     {
       "title": "Introducing Connections on App Service Builder",
       "summary": "Connections link your Builder app to Azure services you already own, with managed identity first, suggested settings and a visible place in your app's architecture. Here's what's supported today and where it's going.",
@@ -172,6 +181,15 @@
       "blog": "Azure AI Foundry",
       "blogId": "azure-ai-foundry-blog",
       "author": "muzzimam"
+    },
+    {
+      "title": "Do inconsistent docs hurt AI coding agents?",
+      "link": "https://devblogs.microsoft.com/blog/do-inconsistent-docs-hurt-ai-coding-agents/",
+      "published": "2026-11-25T11:46:06+00:00",
+      "summary": "Somewhere in your docs, two pages disagree. Coding agents often notice, follow the wrong page anyway, and pay for it in extra tokens or a broken build.",
+      "blog": "Microsoft Developers Blog",
+      "blogId": "msdevblog",
+      "author": "Waldek Mastykarz"
     },
     {
       "title": "Measuring Freshness for Web Grounding",
@@ -2503,15 +2521,6 @@
       "blog": "Microsoft Developers Blog",
       "blogId": "msdevblog",
       "author": "Waldek Mastykarz"
-    },
-    {
-      "title": "How do you run a query against data the database can’t read?",
-      "link": "https://devblogs.microsoft.com/azure-sql/how-do-you-run-a-query-against-data-the-database-cant-read/",
-      "published": "2026-11-09T11:56:57+00:00",
-      "summary": "Under the Hood: The Research Behind Microsoft SQL, part 3 Encryption at rest solves one threat. It stops someone who walks off with the disk. It does nothing about someone with administrative access to the running server, because the database decrypts data into memory to do anything useful with it....",
-      "blog": "Azure SQL Dev Corner",
-      "blogId": "azuresqlblog",
-      "author": "Anna Hoffman"
     },
     {
       "title": "From Files to Insights: Building a Medallion Architecture with Microsoft Fabric",
