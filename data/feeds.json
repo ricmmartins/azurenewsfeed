@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-11-29T21:47:03.585736+00:00",
-  "totalArticles": 312,
+  "lastUpdated": "2026-11-30T03:29:35.788247+00:00",
+  "totalArticles": 313,
   "articles": [
+    {
+      "title": "Introducing Connections on App Service Builder",
+      "summary": "Connections link your Builder app to Azure services you already own, with managed identity first, suggested settings and a visible place in your app's architecture. Here's what's supported today and where it's going.",
+      "blog": "App Service Builder Blog",
+      "blogId": "appservicebuilderblog",
+      "author": "",
+      "link": "https://builder.appservice.azure.com/blog/posts/introducing-connections.html",
+      "published": "2026-11-29T00:00:00+00:00"
+    },
     {
       "title": "The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents",
       "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/the-model-isn-t-the-boss-an-azure-architecture-for-accountable/ba-p/4571335",
