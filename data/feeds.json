@@ -1,7 +1,61 @@
 {
-  "lastUpdated": "2026-12-01T06:53:44.676044+00:00",
-  "totalArticles": 330,
+  "lastUpdated": "2026-12-02T05:48:00.572149+00:00",
+  "totalArticles": 335,
   "articles": [
+    {
+      "title": "Reuse Your BizTalk Host Integration Artifacts in Logic Apps Standard",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/reuse-your-biztalk-host-integration-artifacts-in-logic-apps/ba-p/4578480",
+      "published": "2026-12-02T03:49:40+00:00",
+      "summary": "Mainframe and midrange systems still run the transactions that matter most: payments, policies, claims, orders and inventory. For two decades, Microsoft Host Integration Server (HIS) has connected those IBM systems to the Windows world, and many organizations reach them from BizTalk Server through...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "hcamposu"
+    },
+    {
+      "title": "What’s new in Azure SRE Agent at Microsoft Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-sre-agent-at-microsoft-ignite-2026/ba-p/4573607",
+      "published": "2026-12-02T02:19:55+00:00",
+      "summary": "Over the past year, teams have moved Azure SRE Agent from exploratory pilots into the work that keeps their services running: incident response, debugging deployments, triaging new issues, and the routine, proactive work that happens between them. That shift changes what customers ask of us. The...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "sanchitmehta"
+    },
+    {
+      "title": "Azure SDK Release (November 2026)",
+      "link": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/",
+      "published": "2026-12-01T21:55:37+00:00",
+      "summary": "November's Azure SDK highlights include AKS identity binding, workload identity improvements, and new voice and hosted agent capabilities in AI Projects. The post Azure SDK Release (November 2026) appeared first on Azure SDK Blog.",
+      "blog": "Azure SDK Blog",
+      "blogId": "azuresdkblog",
+      "author": "Sandeep Sen"
+    },
+    {
+      "title": "Not All TPMs Are Created Equal: Inside Azure’s Confidential vTPM",
+      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/not-all-tpms-are-created-equal-inside-azure-s-confidential-vtpm/ba-p/4573368",
+      "published": "2026-12-01T19:21:33+00:00",
+      "summary": "The TPM is the VM’s root of trust A Trusted Platform Module records measurements, protects cryptographic keys, and produces signed evidence about system state. Operating systems build on that foundation: disk-encryption keys can be sealed to TPM policy, relying parties can evaluate PCR quotes...",
+      "blog": "Confidential Computing",
+      "blogId": "azureconfidentialcomputingblog",
+      "author": "PushkarcMS"
+    },
+    {
+      "title": "From Visibility to Action: Azure Arc Portal Updates at Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/from-visibility-to-action-azure-arc-portal-updates-at-ignite/ba-p/4578065",
+      "published": "2026-12-01T18:29:30+00:00",
+      "summary": "As organizations manage infrastructure across on-premises, hybrid, and multicloud environments, maintaining visibility is only part of the challenge. IT teams also need simpler ways to deploy services, strengthen security, and maintain operational resilience across their distributed estate. At...",
+      "blog": "Azure Arc",
+      "blogId": "azurearcblog",
+      "author": "George_Enninful"
+    },
+    {
+      "title": "Running the WEKA Data Platform on AKS at full speed with multi-NIC support",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/running-the-weka-data-platform-on-aks-at-full-speed-with-multi/ba-p/4576416",
+      "published": "2026-12-01T16:55:59+00:00",
+      "summary": "By Joe Yostos, Product Manager, Microsoft, and Brian Skjerven, Cloud Solution Architect, WEKA TL;DR Multi-NIC node pools are now in public preview on AKS, giving each node secondary network interfaces, which is what WEKA’s DPDK data path needs. WEKA achieved up to 5.5× higher performance than...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "JoeYostos"
+    },
     {
       "title": "Enterprise Live Migrations is now generally available",
       "link": "https://devblogs.microsoft.com/devops/elm/",
@@ -21,6 +75,15 @@
       "author": "Kristen Womack"
     },
     {
+      "title": "Building a PaaS in Four Months, in the Age of Agents",
+      "summary": "How a small team built App Service Builder in about four months by treating AI as the tool, not the engineer, and why engineering judgment matters more than ever.",
+      "blog": "App Service Builder Blog",
+      "blogId": "appservicebuilderblog",
+      "author": "",
+      "link": "https://builder.appservice.azure.com/blog/posts/building-builder-in-the-agentic-age.html",
+      "published": "2026-12-01T00:00:00+00:00"
+    },
+    {
       "title": "Join us for the vector data support preview in Microsoft Planetary Computer Pro",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-planetary-computer/join-us-for-the-vector-data-support-preview-in-microsoft/ba-p/4574190",
       "published": "2026-11-30T21:46:30+00:00",
@@ -28,6 +91,33 @@
       "blog": "Planetary Computer",
       "blogId": "microsoft-planetary-computer-blog",
       "author": "BrentEHarris"
+    },
+    {
+      "title": "Enterprise GitHub Governance & Agentic Development Reference Architecture and Workshop",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/enterprise-github-governance-agentic-development-reference/ba-p/4575986",
+      "published": "2026-11-30T20:31:38+00:00",
+      "summary": "Key takeaways Treat an AI agent as a bounded non-human actor, not as an extension of a developer's authority. Separate three decisions: accept the change, build the artifact, and authorize production deployment. Treat workflow files, third-party Actions, runners, tokens, secrets, and environments...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Madhur_Shukla"
+    },
+    {
+      "title": "Autonomy is a permission, not a prompt",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/autonomy-is-a-permission-not-a-prompt/ba-p/4577802",
+      "published": "2026-11-30T20:20:31+00:00",
+      "summary": "Designing agentic trade-finance examination inside a regulator's boundary About this article. This article is written from the author's perspective as an Enterprise Cloud Solution Architect contributing to the wider Microsoft community, and the views expressed are the author's own. It is not...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Baptiste Ohanes"
+    },
+    {
+      "title": "From Inbox to Event Stream: Scalable Email Processing Pipeline with Microsoft Graph and Azure",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-inbox-to-event-stream-scalable-email-processing-pipeline/ba-p/4576577",
+      "published": "2026-11-30T20:14:47+00:00",
+      "summary": "Processing incoming email sounds simple until volume, shared mailboxes, and downstream business decisions enter the picture. We recently explored an event-driven approach to enterprise email processing using Microsoft Graph change notifications, Azure Event Hubs, and Azure Container Apps. The...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "jhakanahaiya"
     },
     {
       "title": "Building a Trusted Ecosystem for Sovereign Private Cloud: Azure Local validated partner solutions",
@@ -84,13 +174,13 @@
       "author": "shayoni_seth"
     },
     {
-      "title": "Running the WEKA Data Platform on AKS at full speed with multi-NIC support",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/running-the-weka-data-platform-on-aks-at-full-speed-with-multi/ba-p/4576416",
-      "published": "2026-11-30T18:22:17+00:00",
-      "summary": "By Joe Yostos, Product Manager, Microsoft, and Brian Skjerven, Cloud Solution Architect, WEKA TL;DR Multi-NIC node pools are now in public preview on AKS, giving each node secondary network interfaces, which is what WEKA’s DPDK data path needs. WEKA achieved up to 5.5× higher performance than...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "JoeYostos"
+      "title": "Turn Human Feedback into a Reusable Quality Bar for AI Agents",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/turn-human-feedback-into-a-reusable-quality-bar-for-ai-agents/ba-p/4574554",
+      "published": "2026-11-30T17:34:11+00:00",
+      "summary": "Human-in-the-loop for evaluation quality is now in public preview in Microsoft Foundry, announced at Microsoft Ignite on November 17, 2026. Your agent handled 10,000 conversations last week. Your team reviewed 50 and uncovered critical issues. But what happens to those findings? Too often, they end...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "YanChen"
     },
     {
       "title": "Ignite 2026: The next era of AI starts with the infrastructure beneath it",
@@ -714,15 +804,6 @@
       "author": "Kiran_Cherukuwada"
     },
     {
-      "title": "What’s new in Azure SRE Agent at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-sre-agent-at-microsoft-ignite-2026/ba-p/4573607",
-      "published": "2026-11-20T21:38:48+00:00",
-      "summary": "Over the past year, teams have moved Azure SRE Agent from exploratory pilots into the work that keeps their services running: incident response, debugging deployments, triaging new issues, and the routine, proactive work that happens between them. That shift changes what customers ask of us. The...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "sanchitmehta"
-    },
-    {
       "title": "Databases on confidential computing: the foundation for sovereign AI",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/databases-on-confidential-computing-the-foundation-for-sovereign/ba-p/4572327",
       "published": "2026-11-20T20:42:51+00:00",
@@ -739,15 +820,6 @@
       "blog": "Confidential Computing",
       "blogId": "azureconfidentialcomputingblog",
       "author": "michamcr"
-    },
-    {
-      "title": "Turn Human Feedback into a Reusable Quality Bar for AI Agents",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/turn-human-feedback-into-a-reusable-quality-bar-for-ai-agents/ba-p/4574554",
-      "published": "2026-11-20T19:16:58+00:00",
-      "summary": "Human-in-the-loop for evaluation quality is now in public preview in Microsoft Foundry, announced at Microsoft Ignite on November 17, 2026. Your agent handled 10,000 conversations last week. Your team reviewed 50 and uncovered critical issues. But what happens to those findings? Too often, they end...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "YanChen"
     },
     {
       "title": "Copilot Code Reviews for Azure Repos is generally available",
@@ -2109,15 +2181,6 @@
       "author": "Sudha_Mahajan"
     },
     {
-      "title": "Azure AI Gateway is now generally available: Ship faster, stay in control",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-ai-gateway-is-now-generally-available-ship-faster-stay-in/ba-p/4572644",
-      "published": "2026-11-17T18:38:47+00:00",
-      "summary": "Today at Microsoft Ignite 2026, we're announcing the general availability of Azure AI Gateway, a fully managed Azure service that lets you set up a single, controlled path from your AI applications and agents to models and tools across providers. Developers build with the models and tools they...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "anishta"
-    },
-    {
       "title": "What’s new in Azure Cosmos DB at Microsoft Ignite 2026",
       "link": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
       "published": "2026-11-17T18:33:17+00:00",
@@ -2953,24 +3016,6 @@
       "blog": "Azure Cosmos DB Blog",
       "blogId": "cosmosdbblog",
       "author": "Iria Osara, Sudhanshu Khera"
-    },
-    {
-      "title": "What's new in AKS Automatic: migration, SLAs, and more",
-      "link": "https://blog.aks.azure.com/2026/11/02/automatic-enhancements",
-      "published": "2026-11-02T00:00:00+00:00",
-      "summary": "Explore the latest AKS Automatic improvements: preview migration, a managed system components SLA, native Terraform support, and flexible workload guardrails.",
-      "blog": "AKS Blog",
-      "blogId": "aksblog",
-      "author": "Microsoft"
-    },
-    {
-      "title": "Building Secure, Ephemeral GitHub Actions Runners on Azure Container Apps",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/building-secure-ephemeral-github-actions-runners-on-azure/ba-p/4569209",
-      "published": "2026-11-01T07:35:00+00:00",
-      "summary": "A practical architecture using KEDA autoscaling, GitHub App authentication, private Key Vault access, Microsoft Container Registry, and GitHub OIDC Implementation guide and field learnings What this architecture delivers · A repository-scoped runner that exists only for one workflow · Automatic...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "ibrahimbaig"
     }
   ]
 }
