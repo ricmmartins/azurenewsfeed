@@ -1,5 +1,5 @@
 ============================================================
-ROTEIRO - AZURE NEWS DIÁRIO - 02/12/2026
+ROTEIRO - AZURE NEWS DIÁRIO - 03/12/2026
 ============================================================
 
 [ABERTURA]
@@ -7,62 +7,84 @@ ROTEIRO - AZURE NEWS DIÁRIO - 02/12/2026
 E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
-Hoje é dia 02/12/2026.
-Temos 6 atualizações para cobrir.
+Hoje é dia 03/12/2026.
+Temos 9 atualizações para cobrir.
 Vamos direto ao ponto.
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Azure Observability]
+
+  ► Agent observability in Azure Monitor at Ignite 2026
+    AI agents are becoming easier to build. Understanding why an agent gave an incomplete answer, where it spent time, or what drove its cost is harder, e
+    Link: https://techcommunity.microsoft.com/t5/azure-observability-blog/agent-observability-in-azure-monitor-at-ignite-2026/ba-p/4573966
+
 [PAUSA]
 
 ----------------------------------------
 [BLOCO: Integrations on Azure]
 
-  ► Reuse Your BizTalk Host Integration Artifacts in Logic Apps Standard
-    Mainframe and midrange systems still run the transactions that matter most: payments, policies, claims, orders and inventory. For two decades, Microso
-    Link: https://techcommunity.microsoft.com/t5/azure-integration-services-blog/reuse-your-biztalk-host-integration-artifacts-in-logic-apps/ba-p/4578480
+  ► Azure-managed certificates for custom domains are now available again in Azure API Management
+    We are pleased to announce that the creation of Azure-managed certificates for custom domains in Azure API Management has resumed, effective December 
+    Link: https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-managed-certificates-for-custom-domains-are-now-available/ba-p/4578818
 
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Apps on Azure]
+[BLOCO: Windows Command Line]
 
-  ► What’s new in Azure SRE Agent at Microsoft Ignite 2026
-    Over the past year, teams have moved Azure SRE Agent from exploratory pilots into the work that keeps their services running: incident response, debug
-    Link: https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-sre-agent-at-microsoft-ignite-2026/ba-p/4573607
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure SDK Blog]
-
-  ► Azure SDK Release (November 2026)
-    November's Azure SDK highlights include AKS identity binding, workload identity improvements, and new voice and hosted agent capabilities in AI Projec
-    Link: https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Confidential Computing]
-
-  ► Not All TPMs Are Created Equal: Inside Azure’s Confidential vTPM
-    The TPM is the VM’s root of trust A Trusted Platform Module records measurements, protects cryptographic keys, and produces signed evidence about syst
-    Link: https://techcommunity.microsoft.com/t5/azure-confidential-computing/not-all-tpms-are-created-equal-inside-azure-s-confidential-vtpm/ba-p/4573368
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Arc]
-
-  ► From Visibility to Action: Azure Arc Portal Updates at Ignite 2026
-    As organizations manage infrastructure across on-premises, hybrid, and multicloud environments, maintaining visibility is only part of the challenge. 
-    Link: https://techcommunity.microsoft.com/t5/azure-arc-blog/from-visibility-to-action-azure-arc-portal-updates-at-ignite/ba-p/4578065
+  ► Intelligent Terminal v0.3.33: Supporting OSC 7501, quality improvements across agents, sidebar and sessions
+    Intelligent Terminal v0.3.3301.0: Quality improvements across agents, sessions, and shells Intelligent Terminal v0.3.3301.0 has a clear focus on quali
+    Link: https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/
 
 [PAUSA]
 
 ----------------------------------------
 [BLOCO: Azure Networking]
 
-  ► Running the WEKA Data Platform on AKS at full speed with multi-NIC support
-    By Joe Yostos, Product Manager, Microsoft, and Brian Skjerven, Cloud Solution Architect, WEKA TL;DR Multi-NIC node pools are now in public preview on 
-    Link: https://techcommunity.microsoft.com/t5/azure-networking-blog/running-the-weka-data-platform-on-aks-at-full-speed-with-multi/ba-p/4576416
+  ► Announcing public preview of Azure DDoS Protection peacetime telemetry
+    We're excited to announce the public preview of peacetime telemetry for Azure DDoS Protection. The DDoS traffic metrics you rely on during an attack n
+    Link: https://techcommunity.microsoft.com/t5/azure-networking-blog/announcing-public-preview-of-azure-ddos-protection-peacetime/ba-p/4574781
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Core Infrastructure & Security]
+
+  ► Capping tempdb in SQL Server 2025: Resource Governor in Standard Edition
+    The situation is familiar. One query spills to disk, tempdb grows until the volume fills and every other session on the instance starts failing. The e
+    Link: https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/capping-tempdb-in-sql-server-2025-resource-governor-in-standard/ba-p/4573219
+
+  ► Migrating an Entra Connect Sync custom source anchor
+    Hello everyone, this is David Loder again, with a topic from a recent customer interaction that was a repeat of a topic I’ve seen several times over t
+    Link: https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/migrating-an-entra-connect-sync-custom-source-anchor/ba-p/4573237
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Microsoft Sentinel]
+
+  ► Protecting Microsoft's SAP workload with Microsoft Sentinel for SAP: the RISE with SAP chapter
+    Inside Track | Microsoft Digital When infrastructure operations shift, security visibility must evolve with the operating model Four years ago, we tol
+    Link: https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/protecting-microsoft-s-sap-workload-with-microsoft-sentinel-for/ba-p/4571716
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Visual Studio Blog]
+
+  ► Customize Visual Studio with our latest settings updates!
+    With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more 
+    Link: https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Apps on Azure]
+
+  ► Deploy faster, fix faster: Six months of developer experience wins on Azure App Service for Linux
+    Over the last six months, we have shipped a steady stream of developer experience improvements to Azure App Service for Linux. Each was announced on i
+    Link: https://techcommunity.microsoft.com/t5/apps-on-azure-blog/deploy-faster-fix-faster-six-months-of-developer-experience-wins/ba-p/4578665
 
 [PAUSA]
 

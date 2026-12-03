@@ -1,7 +1,97 @@
 {
-  "lastUpdated": "2026-12-02T05:48:00.572149+00:00",
-  "totalArticles": 335,
+  "lastUpdated": "2026-12-03T07:19:39.233625+00:00",
+  "totalArticles": 336,
   "articles": [
+    {
+      "title": "Agent observability in Azure Monitor at Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/agent-observability-in-azure-monitor-at-ignite-2026/ba-p/4573966",
+      "published": "2026-12-03T01:13:29+00:00",
+      "summary": "AI agents are becoming easier to build. Understanding why an agent gave an incomplete answer, where it spent time, or what drove its cost is harder, especially when requests cross agents, tools, and runtimes you didn't build. For managed agents, you can't instrument the platform's internal code...",
+      "blog": "Azure Observability",
+      "blogId": "azureobservabilityblog",
+      "author": "Hong Gao"
+    },
+    {
+      "title": "Azure-managed certificates for custom domains are now available again in Azure API Management",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-managed-certificates-for-custom-domains-are-now-available/ba-p/4578818",
+      "published": "2026-12-02T22:51:10+00:00",
+      "summary": "We are pleased to announce that the creation of Azure-managed certificates for custom domains in Azure API Management has resumed, effective December 1, 2026. The creation of Azure-managed certificates was temporarily suspended from August 15, 2025, through November 30, 2026. With this capability...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "Sreekanth_Thirthala"
+    },
+    {
+      "title": "Intelligent Terminal v0.3.33: Supporting OSC 7501, quality improvements across agents, sidebar and sessions",
+      "link": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/",
+      "published": "2026-12-02T22:30:25+00:00",
+      "summary": "Intelligent Terminal v0.3.3301.0: Quality improvements across agents, sessions, and shells Intelligent Terminal v0.3.3301.0 has a clear focus on quality, with dozens of features, fixes, and improvements across agent status, session restoration, shell integration, the sidebar, and the Agent Pane....",
+      "blog": "Windows Command Line",
+      "blogId": "commandline",
+      "author": "Hamza Usmani"
+    },
+    {
+      "title": "Announcing public preview of Azure DDoS Protection peacetime telemetry",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/announcing-public-preview-of-azure-ddos-protection-peacetime/ba-p/4574781",
+      "published": "2026-12-02T21:04:23+00:00",
+      "summary": "We're excited to announce the public preview of peacetime telemetry for Azure DDoS Protection. The DDoS traffic metrics you rely on during an attack now show your traffic during normal operation too. You can learn what normal looks like, set alerts and test your monitoring well before you need...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "OfirSarfaty"
+    },
+    {
+      "title": "Capping tempdb in SQL Server 2025: Resource Governor in Standard Edition",
+      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/capping-tempdb-in-sql-server-2025-resource-governor-in-standard/ba-p/4573219",
+      "published": "2026-12-02T19:04:17+00:00",
+      "summary": "The situation is familiar. One query spills to disk, tempdb grows until the volume fills and every other session on the instance starts failing. The engine has a lever for this since 2008: Resource Governor But for years years it was only available in Enterprise edition. If you were running...",
+      "blog": "Core Infrastructure & Security",
+      "blogId": "coreinfrastructureandsecurityblog",
+      "author": "RyadB"
+    },
+    {
+      "title": "Migrating an Entra Connect Sync custom source anchor",
+      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/migrating-an-entra-connect-sync-custom-source-anchor/ba-p/4573237",
+      "published": "2026-12-02T19:04:01+00:00",
+      "summary": "Hello everyone, this is David Loder again, with a topic from a recent customer interaction that was a repeat of a topic I’ve seen several times over the years. That’s my cue to write a blog. This is for the customers who were trying to be consistent with their data governance but ended up making...",
+      "blog": "Core Infrastructure & Security",
+      "blogId": "coreinfrastructureandsecurityblog",
+      "author": "dloder"
+    },
+    {
+      "title": "Protecting Microsoft's SAP workload with Microsoft Sentinel for SAP: the RISE with SAP chapter",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/protecting-microsoft-s-sap-workload-with-microsoft-sentinel-for/ba-p/4571716",
+      "published": "2026-12-02T19:03:46+00:00",
+      "summary": "Inside Track | Microsoft Digital When infrastructure operations shift, security visibility must evolve with the operating model Four years ago, we told the story of how Microsoft became Customer Zero for using Microsoft Sentinel as the SIEM for its own SAP estate, pairing a then-new product...",
+      "blog": "Microsoft Sentinel",
+      "blogId": "microsoftsentinelblog",
+      "author": "MartinPankraz"
+    },
+    {
+      "title": "Customize Visual Studio with our latest settings updates!",
+      "link": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/",
+      "published": "2026-12-02T13:00:40+00:00",
+      "summary": "With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more consistent and unified experience. Since then, we’ve continued building on it, and we’re excited to share some of the biggest customization updates...",
+      "blog": "Visual Studio Blog",
+      "blogId": "visualstudio",
+      "author": "Ruben Rios"
+    },
+    {
+      "title": "Deploy faster, fix faster: Six months of developer experience wins on Azure App Service for Linux",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/deploy-faster-fix-faster-six-months-of-developer-experience-wins/ba-p/4578665",
+      "published": "2026-12-02T11:28:22+00:00",
+      "summary": "Over the last six months, we have shipped a steady stream of developer experience improvements to Azure App Service for Linux. Each was announced on its own, but they share one goal: you should not need to know how App Service works internally to get your app running, understand what it is doing,...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "TulikaC"
+    },
+    {
+      "title": "Organize Minimal APIs for scale for large production Systems",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/organize-minimal-apis-for-scale-for-large-production-systems/ba-p/4561377",
+      "published": "2026-12-02T05:30:00+00:00",
+      "summary": "Tags: ASP.NET Core, ASP.NET Minimal APIs, .NET 10, .NET Architecture, Microservices, Middleware, Dependency Injection, OpenTelemetry, Distributed Systems, Messaging, API Design, Health Checks, Observability, Resilience, Platform Engineering Audience: Solution Architects, Principal Engineers, Lead...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "ck-prabhaker"
+    },
     {
       "title": "Reuse Your BizTalk Host Integration Artifacts in Logic Apps Standard",
       "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/reuse-your-biztalk-host-integration-artifacts-in-logic-apps/ba-p/4578480",
@@ -21,6 +111,15 @@
       "author": "sanchitmehta"
     },
     {
+      "title": "Agents on AKS, part I: Isolated execution with Kata v2",
+      "link": "https://blog.aks.azure.com/2026/11/30/kata-v2",
+      "published": "2026-12-02T00:00:00+00:00",
+      "summary": "Explore isolated agent execution on AKS with Kata v2 pod sandboxing, lower memory overhead, and faster guest startup in part I of the Agents on AKS series.",
+      "blog": "AKS Blog",
+      "blogId": "aksblog",
+      "author": "Microsoft"
+    },
+    {
       "title": "Azure SDK Release (November 2026)",
       "link": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/",
       "published": "2026-12-01T21:55:37+00:00",
@@ -30,6 +129,33 @@
       "author": "Sandeep Sen"
     },
     {
+      "title": "Claude Code Meets Microsoft Foundry: From Terminal to Your First AI-Assisted Coding Session",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-code-meets-microsoft-foundry-from-terminal-to-your-first/ba-p/4577461",
+      "published": "2026-12-01T21:30:00+00:00",
+      "summary": "Claude Code + Microsoft Foundry: a local helper, an Azure connection Imagine asking a coding assistant to explain an unfamiliar repository, trace a bug, or suggest a change without leaving your terminal. Now imagine connecting that experience to a model deployment accessed through your...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "SapnaGiddegowda"
+    },
+    {
+      "title": "Gulf Air's Continuous Improvement Journey with Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gulf-air-s-continuous-improvement-journey-with-microsoft-foundry/ba-p/4574913",
+      "published": "2026-12-01T20:26:48+00:00",
+      "summary": "On November 9, Gulf Air reached a milestone: two AI agents in its Falcon Eye application—a voice agent and a chat agent—went live for users. The milestone did not come from finding one perfect prompt. Gulf Air had spent weeks building a demanding pool of evaluation questions, studying traces,...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "hanch"
+    },
+    {
+      "title": "One Invoice Workflow, Three Ways to Run It in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/one-invoice-workflow-three-ways-to-run-it-in-microsoft-foundry/ba-p/4576431",
+      "published": "2026-12-01T20:17:21+00:00",
+      "summary": "An agent harness is the software that coordinates a model, its tools, and the context it needs to do the work. If the model asks to look up an invoice, the harness handles the tool call and passes the result back. The model can then answer, ask for missing information, or request another tool. That...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "SriAishwaryaMasina"
+    },
+    {
       "title": "Not All TPMs Are Created Equal: Inside Azure’s Confidential vTPM",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/not-all-tpms-are-created-equal-inside-azure-s-confidential-vtpm/ba-p/4573368",
       "published": "2026-12-01T19:21:33+00:00",
@@ -37,6 +163,15 @@
       "blog": "Confidential Computing",
       "blogId": "azureconfidentialcomputingblog",
       "author": "PushkarcMS"
+    },
+    {
+      "title": "Designing Systems with Microsoft Decision 1.1 in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/designing-systems-with-microsoft-decision-1-1-in-microsoft/ba-p/4570228",
+      "published": "2026-12-01T18:56:05+00:00",
+      "summary": "Look closely at any production AI application or multi-step enterprise agent, and a striking pattern emerges: most calls in the system aren't writing essays, summarizing books, or drafting complex code. They are making bounded decisions. Which model tier, tool, or specialist agent should handle...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "JorgeGX"
     },
     {
       "title": "From Visibility to Action: Azure Arc Portal Updates at Ignite 2026",
@@ -831,15 +966,6 @@
       "author": "Dan Hellem"
     },
     {
-      "title": "Gulf Air's Continuous Improvement Journey with Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gulf-air-s-continuous-improvement-journey-with-microsoft-foundry/ba-p/4574913",
-      "published": "2026-11-20T17:28:49+00:00",
-      "summary": "On November 9, Gulf Air reached a milestone: two AI agents in its Falcon Eye application—a voice agent and a chat agent—went live for users. The milestone did not come from finding one perfect prompt. Gulf Air had spent weeks building a demanding pool of evaluation questions, studying traces,...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "hanch"
-    },
-    {
       "title": "Introducing Azure SRE Agent in Azure Managed Grafana: The Dashboard as Command Center",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-azure-sre-agent-in-azure-managed-grafana-the/ba-p/4575039",
       "published": "2026-11-20T16:27:25+00:00",
@@ -928,15 +1054,6 @@
       "blog": "Microsoft Foundry Blog",
       "blogId": "foundryblog",
       "author": "Amanda Foster"
-    },
-    {
-      "title": "Announcing public preview of Azure DDoS Protection peacetime telemetry",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/announcing-public-preview-of-azure-ddos-protection-peacetime/ba-p/4574781",
-      "published": "2026-11-19T18:33:48+00:00",
-      "summary": "We're excited to announce the public preview of peacetime telemetry for Azure DDoS Protection. The DDoS traffic metrics you rely on during an attack now show your traffic during normal operation too. You can learn what normal looks like, set alerts and test your monitoring well before you need...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "OfirSarfaty"
     },
     {
       "title": "Azure Infrastructure for Agentic AI",
@@ -1200,15 +1317,6 @@
       "author": "gjayadev"
     },
     {
-      "title": "Evaluate AI Agents in Microsoft Foundry with Quality, Safety, and Task-Level Rubrics",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/evaluate-ai-agents-in-microsoft-foundry-with-quality-safety-and/ba-p/4572665",
-      "published": "2026-11-18T18:29:50+00:00",
-      "summary": "Microsoft Foundry introduces a unified suite of Rubric Evaluators that turn your application specifications, safety policies, and human trace annotations into structured, inspectable LLM-as-a-judge evaluations across quality, safety, and task-level criteria. By the Microsoft Foundry Observability...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "sydneylister"
-    },
-    {
       "title": "Announcing preview of new Azure DH/EHasv8 VMs based on 6th Gen AMD EPYC™ (“Venice”) processors",
       "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-preview-of-new-azure-dh-ehasv8-vms-based-on-6th-gen/ba-p/4573295",
       "published": "2026-11-18T18:06:46+00:00",
@@ -1225,24 +1333,6 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "madhurabharadwaj"
-    },
-    {
-      "title": "Designing Systems with Microsoft Decision 1.1 in Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/designing-systems-with-microsoft-decision-1-1-in-microsoft/ba-p/4570228",
-      "published": "2026-11-18T17:52:59+00:00",
-      "summary": "Look closely at any production AI application or multi-step enterprise agent, and a striking pattern emerges: most calls in the system aren't writing essays, summarizing books, or drafting complex code. They are making bounded decisions. Which model tier, tool, or specialist agent should handle...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "JorgeGX"
-    },
-    {
-      "title": "Govern your AI fleet with confidence on Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/govern-your-ai-fleet-with-confidence-on-microsoft-foundry/ba-p/4573980",
-      "published": "2026-11-18T17:20:20+00:00",
-      "summary": "The AI era is lowering the barrier to building agents—teams can go from idea to working prototype faster than ever. But taking agents into production across an enterprise is where the real challenge begins. As agents spread across teams, projects, and subscriptions, organizations need to answer...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "ronglums"
     },
     {
       "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries",
@@ -1351,15 +1441,6 @@
       "blog": "Azure Compute",
       "blogId": "azurecompute",
       "author": "DarrenM"
-    },
-    {
-      "title": "Agent observability in Azure Monitor at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/agent-observability-in-azure-monitor-at-ignite-2026/ba-p/4573966",
-      "published": "2026-11-18T13:26:26+00:00",
-      "summary": "AI agents are becoming easier to build. Understanding why an agent gave an incomplete answer, where it spent time, or what drove its cost is harder, especially when requests cross agents, tools, and runtimes you didn't build. For managed agents, you can't instrument the platform's internal code...",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "Hong Gao"
     },
     {
       "title": "Unified agent observability with end-to-end tracing in Azure Monitor",
@@ -1983,24 +2064,6 @@
       "author": "WSilveira"
     },
     {
-      "title": "Generally available: Unified Model API in Azure API Management v2 tiers",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/generally-available-unified-model-api-in-azure-api-management-v2/ba-p/4573991",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "The Unified Model API in Azure API Management is now generally available in v2 tiers, enabling organizations to access and manage AI models from multiple providers through a consistent API interface. This capability simplifies the development of multi-model AI applications by abstracting...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Sreekanth_Thirthala"
-    },
-    {
-      "title": "What's new in Azure Functions and Durable Task Scheduler at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-functions-and-durable-task-scheduler-at/ba-p/4573933",
-      "published": "2026-11-17T18:57:46+00:00",
-      "summary": "At Microsoft Ignite 2026, we’re announcing a significant set of updates across Azure Functions and Durable Task Framework. The releases cover everything from new integration capabilities and custom containers on Flex Consumption to durable execution for AI applications, enterprise security and...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "nzthiago"
-    },
-    {
       "title": "Announcing the Configuration Manager connector for Azure Arc (preview)",
       "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/announcing-the-configuration-manager-connector-for-azure-arc/ba-p/4569994",
       "published": "2026-11-17T18:52:52+00:00",
@@ -2433,15 +2496,6 @@
       "author": "Rafia_Aqil"
     },
     {
-      "title": "Protecting Microsoft's SAP workload with Microsoft Sentinel for SAP: the RISE with SAP chapter",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/protecting-microsoft-s-sap-workload-with-microsoft-sentinel-for/ba-p/4571716",
-      "published": "2026-11-16T10:04:14+00:00",
-      "summary": "Inside Track | Microsoft Digital When infrastructure operations shift, security visibility must evolve with the operating model Four years ago, we told the story of how Microsoft became Customer Zero for using Microsoft Sentinel as the SIEM for its own SAP estate, pairing a then-new product...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "MartinPankraz"
-    },
-    {
       "title": "Designing a Reliable AI Workflow on Azure: Production Lessons from Translation Automation",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/designing-a-reliable-ai-workflow-on-azure-production-lessons/ba-p/4571175",
       "published": "2026-11-16T08:00:00+00:00",
@@ -2469,15 +2523,6 @@
       "author": "Fernando_Vasconcellos"
     },
     {
-      "title": "Migrating an Entra Connect Sync custom source anchor",
-      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/migrating-an-entra-connect-sync-custom-source-anchor/ba-p/4573237",
-      "published": "2026-11-14T14:17:03+00:00",
-      "summary": "Hello everyone, this is David Loder again, with a topic from a recent customer interaction that was a repeat of a topic I’ve seen several times over the years. That’s my cue to write a blog. This is for the customers who were trying to be consistent with their data governance but ended up making...",
-      "blog": "Core Infrastructure & Security",
-      "blogId": "coreinfrastructureandsecurityblog",
-      "author": "dloder"
-    },
-    {
       "title": "Now generally available: Regional resiliency for Azure Virtual Desktop",
       "link": "https://techcommunity.microsoft.com/t5/azure-virtual-desktop-blog/now-generally-available-regional-resiliency-for-azure-virtual/ba-p/4540458",
       "published": "2026-11-13T21:05:09+00:00",
@@ -2503,15 +2548,6 @@
       "blog": "High Performance Computing",
       "blogId": "azurehighperformancecomputingblog",
       "author": "anhoward"
-    },
-    {
-      "title": "Capping tempdb in SQL Server 2025: Resource Governor in Standard Edition",
-      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/capping-tempdb-in-sql-server-2025-resource-governor-in-standard/ba-p/4573219",
-      "published": "2026-11-13T15:03:46+00:00",
-      "summary": "The situation is familiar. One query spills to disk, tempdb grows until the volume fills and every other session on the instance starts failing. The engine has a lever for this since 2008: Resource Governor But for years years it was only available in Enterprise edition. If you were running...",
-      "blog": "Core Infrastructure & Security",
-      "blogId": "coreinfrastructureandsecurityblog",
-      "author": "RyadB"
     },
     {
       "title": "Azure VMs deliver inference performance in line with industry benchmarks",
@@ -2989,33 +3025,6 @@
       "blog": "Azure Dev Community",
       "blogId": "azuredevcommunityblog",
       "author": "kinfey"
-    },
-    {
-      "title": "Protect against Brotli CVE-2026-111497 with Azure Web Application Firewall (WAF)",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/protect-against-brotli-cve-2026-111497-with-azure-web/ba-p/4567288",
-      "published": "2026-11-02T18:53:26+00:00",
-      "summary": "Google Brotli versions 1.0.3 through 1.2.0 contain a buffer overflow vulnerability in the Brotli decoder, according to the recently published CVE-2026-111497. A remote, unauthenticated attacker can send a crafted Brotli-compressed stream to corrupt decoder memory, expose sensitive memory contents,...",
-      "blog": "Azure Network Security",
-      "blogId": "azurenetworksecurityblog",
-      "author": "yuvalpery"
-    },
-    {
-      "title": "Announcing general availability of Geo-Replication on partitioned namespaces for Service Bus Premium",
-      "link": "https://techcommunity.microsoft.com/t5/messaging-on-azure-blog/announcing-general-availability-of-geo-replication-on/ba-p/4569139",
-      "published": "2026-11-02T17:00:00+00:00",
-      "summary": "Today we are excited to announce the general availability of Geo-Replication on partitioned namespaces for Azure Service Bus Premium. You can now combine the throughput benefits of partitioning with the reliability of replicating your messages and metadata to a secondary Azure region. Throughput...",
-      "blog": "Messaging on Azure",
-      "blogId": "messagingonazureblog",
-      "author": "EldertGrootenboer"
-    },
-    {
-      "title": "My Team Is Growing, How Do I Structure Who Gets Access to What?",
-      "link": "https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-access-control-growing-teams/",
-      "published": "2026-11-02T12:00:45+00:00",
-      "summary": "Your project started with one or two people. Now developers, operators, analysts, and applications all need access to Azure Cosmos DB. Giving everyone the same permissions might feel efficient, but it makes every identity more powerful than its job requires. As your team grows, organize access...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Iria Osara, Sudhanshu Khera"
     }
   ]
 }
