@@ -8,7 +8,7 @@ E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
 Hoje é dia 04/12/2026.
-Temos 5 atualizações para cobrir.
+Temos 4 atualizações para cobrir.
 Vamos direto ao ponto.
 [PAUSA]
 
@@ -45,15 +45,6 @@ Vamos direto ao ponto.
   ► Give your team a paved path with Aspire configuration sources
     Share your team's templates, integration feeds, and agent skills through a Git-backed configuration source in Aspire 17. Build a paved path that devel
     Link: https://devblogs.microsoft.com/aspire/aspire-configuration-sources/
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Dev Community]
-
-  ► Waza 0.42.x: Making agent evaluations easier to trust
-    Waza evaluates more than skills. You can author repository, CLI, and MCP scenarios and run graded trials against skills, prompts, agent workflows, and
-    Link: https://techcommunity.microsoft.com/t5/microsoft-developer-community/waza-0-42-x-making-agent-evaluations-easier-to-trust/ba-p/4578750
 
 [PAUSA]
 
