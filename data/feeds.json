@@ -1,7 +1,61 @@
 {
-  "lastUpdated": "2026-12-03T07:19:39.233625+00:00",
-  "totalArticles": 336,
+  "lastUpdated": "2026-12-04T06:51:59.106013+00:00",
+  "totalArticles": 331,
   "articles": [
+    {
+      "title": "Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job",
+      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/looking-for-a-managed-opentelemetry-collector-azure-monitor/ba-p/4576014",
+      "published": "2026-12-04T02:19:30+00:00",
+      "summary": "You did the hard part. Your teams instrumented applications, and increasingly, AI agents, with OpenTelemetry, so their logs, metrics, and traces and events aren’t locked to any one vendor’s SDK. In the AI era, those signals do double duty: they help people understand systems and give agents context...",
+      "blog": "Azure Observability",
+      "blogId": "azureobservabilityblog",
+      "author": "shayoni_seth"
+    },
+    {
+      "title": "Make your next learning decision count with Pluralsight",
+      "link": "https://devblogs.microsoft.com/visualstudio/make-your-next-learning-decision-count-with-pluralsight/",
+      "published": "2026-12-03T20:00:14+00:00",
+      "summary": "Last week, at VSLive! in Orlando, I spoke with dozens of Visual Studio subscribers who are working to more effectively position themselves and their learning investments in the midst of a rapidly changing industry. I heard one thing that particularly stood out while I was there: Prioritizing which...",
+      "blog": "Visual Studio Blog",
+      "blogId": "visualstudio",
+      "author": "James Rempt"
+    },
+    {
+      "title": "Databases on confidential computing: the foundation for sovereign AI",
+      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/databases-on-confidential-computing-the-foundation-for-sovereign/ba-p/4572327",
+      "published": "2026-12-03T18:59:49+00:00",
+      "summary": "Co-authored with Thierry Fevrier, Amir Bredy, Danyal Bukhari, Jakub Szymaszek, Pam Lahoud Introduction Databases are the most valuable assets an organization has. They hold enterprise data, intellectual property, conversations, and institutional knowledge, making them the systems of record for AI....",
+      "blog": "Confidential Computing",
+      "blogId": "azureconfidentialcomputingblog",
+      "author": "michamcr"
+    },
+    {
+      "title": "Give your team a paved path with Aspire configuration sources",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-configuration-sources/",
+      "published": "2026-12-03T18:00:00+00:00",
+      "summary": "Share your team's templates, integration feeds, and agent skills through a Git-backed configuration source in Aspire 17. Build a paved path that developers can discover, review, and adopt. The post Give your team a paved path with Aspire configuration sources appeared first on Aspire Blog.",
+      "blog": "Aspire Blog",
+      "blogId": "aspireblog",
+      "author": "James Newton-King"
+    },
+    {
+      "title": "Waza 0.42.x: Making agent evaluations easier to trust",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/waza-0-42-x-making-agent-evaluations-easier-to-trust/ba-p/4578750",
+      "published": "2026-12-03T10:48:09+00:00",
+      "summary": "Waza evaluates more than skills. You can author repository, CLI, and MCP scenarios and run graded trials against skills, prompts, agent workflows, and custom agents, then inspect the evidence each trial leaves behind. Running an evaluation is only the first step, though. When an agent behaves...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "spboyer"
+    },
+    {
+      "title": "How to Use GitHub Copilot for SAP Development",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/how-to-use-github-copilot-for-sap-development/ba-p/4577462",
+      "published": "2026-12-03T05:30:00+00:00",
+      "summary": "When I started exploring AI-assisted coding for ABAP, I began with Copilot Chat in Eclipse. Like many developers, I first used the AI coding agent for straightforward generation tasks: creating an ABAP program, drafting an ALV report, preparing a Fiori elements list report, adding a validation, or...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "MonalisaBiswal"
+    },
     {
       "title": "Agent observability in Azure Monitor at Ignite 2026",
       "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/agent-observability-in-azure-monitor-at-ignite-2026/ba-p/4573966",
@@ -39,6 +93,15 @@
       "author": "OfirSarfaty"
     },
     {
+      "title": "Chasing India's Highway Ghost Cars with AI",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/chasing-india-s-highway-ghost-cars-with-ai/ba-p/4576303",
+      "published": "2026-12-02T20:00:00+00:00",
+      "summary": "At one toll plaza on India's NH-48, about one vehicle in ten now passes without being identified, The Indian Express reports. The plate is taped over or the FASTag is hidden, and a system built to charge tolls at 100 km/h has nobody to charge. Watch The Indian Express video report, India's Highway...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "vrajakishore"
+    },
+    {
       "title": "Capping tempdb in SQL Server 2025: Resource Governor in Standard Edition",
       "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/capping-tempdb-in-sql-server-2025-resource-governor-in-standard/ba-p/4573219",
       "published": "2026-12-02T19:04:17+00:00",
@@ -64,6 +127,24 @@
       "blog": "Microsoft Sentinel",
       "blogId": "microsoftsentinelblog",
       "author": "MartinPankraz"
+    },
+    {
+      "title": "Same harness, new model: how Microsoft-Decision-1.1 improved our agent’s decisions",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/same-harness-new-model-how-microsoft-decision-1-1-improved-our/ba-p/4577926",
+      "published": "2026-12-02T18:00:00+00:00",
+      "summary": "In early November, the code-execution gate in our agent’s test harness, running on Microsoft-Decision-1, said “allow” 12 times when our policy said “block”, and “block” 28 times when the policy said “allow”. After Microsoft-Decision-1.1 became generally available in Microsoft Foundry, we swapped...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "nirmal_krishna"
+    },
+    {
+      "title": "Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better/ba-p/4576836",
+      "published": "2026-12-02T16:00:00+00:00",
+      "summary": "A prompt change can fix the response that prompted it and still make the agent less reliable somewhere else. Testing both versions against the same inputs and criteria gives you a way to see what actually changed. Agent Optimizer in Microsoft Foundry helps find changes worth testing. It evaluates a...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "SriAishwaryaMasina"
     },
     {
       "title": "Customize Visual Studio with our latest settings updates!",
@@ -163,15 +244,6 @@
       "blog": "Confidential Computing",
       "blogId": "azureconfidentialcomputingblog",
       "author": "PushkarcMS"
-    },
-    {
-      "title": "Designing Systems with Microsoft Decision 1.1 in Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/designing-systems-with-microsoft-decision-1-1-in-microsoft/ba-p/4570228",
-      "published": "2026-12-01T18:56:05+00:00",
-      "summary": "Look closely at any production AI application or multi-step enterprise agent, and a striking pattern emerges: most calls in the system aren't writing essays, summarizing books, or drafting complex code. They are making bounded decisions. Which model tier, tool, or specialist agent should handle...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "JorgeGX"
     },
     {
       "title": "From Visibility to Action: Azure Arc Portal Updates at Ignite 2026",
@@ -298,15 +370,6 @@
       "blog": "Azure Architecture",
       "blogId": "azurearchitectureblog",
       "author": "abigi"
-    },
-    {
-      "title": "Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/looking-for-a-managed-opentelemetry-collector-azure-monitor/ba-p/4576014",
-      "published": "2026-11-30T18:56:29+00:00",
-      "summary": "You did the hard part. Your teams instrumented applications, and increasingly, AI agents, with OpenTelemetry, so their logs, metrics, and traces and events aren’t locked to any one vendor’s SDK. In the AI era, those signals do double duty: they help people understand systems and give agents context...",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "shayoni_seth"
     },
     {
       "title": "Turn Human Feedback into a Reusable Quality Bar for AI Agents",
@@ -939,15 +1002,6 @@
       "author": "Kiran_Cherukuwada"
     },
     {
-      "title": "Databases on confidential computing: the foundation for sovereign AI",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/databases-on-confidential-computing-the-foundation-for-sovereign/ba-p/4572327",
-      "published": "2026-11-20T20:42:51+00:00",
-      "summary": "Co-authored with Thierry Fevrier, Amir Bredy, Danyal Bukhari, Jakub Szymaszek, Pam Lahoud Introduction Databases are the most valuable assets an organization has. They hold enterprise data, intellectual property, conversations, and institutional knowledge, making them the systems of record for AI....",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "michamcr"
-    },
-    {
       "title": "Advancing confidential computing with Intel TDX: more performance, more resiliency",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/advancing-confidential-computing-with-intel-tdx-more-performance/ba-p/4572307",
       "published": "2026-11-20T20:42:21+00:00",
@@ -1272,15 +1326,6 @@
       "author": "katelynrothney"
     },
     {
-      "title": "Your Agents Are Running. But Are They Safe and Compliant?",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/your-agents-are-running-but-are-they-safe-and-compliant/ba-p/4573617",
-      "published": "2026-11-18T19:29:22+00:00",
-      "summary": "An AI agent can perform perfectly and still violate your organization’s policies. Picture an enterprise running hundreds of agents across customer service, financial transactions, and internal workflows. Every operational dashboard looks healthy: tasks are completing and targets are being met. But...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "mesameki"
-    },
-    {
       "title": "Announcing HL7 General Availability and MLLP Connector Public Preview in Azure Logic Apps",
       "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-hl7-general-availability-and-mllp-connector-public/ba-p/4574174",
       "published": "2026-11-18T19:29:18+00:00",
@@ -1396,15 +1441,6 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "Rajneeshmitharwal"
-    },
-    {
-      "title": "Foundry IQ SharePoint (indexed) knowledge source is now generally available",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-iq-sharepoint-indexed-knowledge-source-is-now-generally/ba-p/4573317",
-      "published": "2026-11-18T17:00:00+00:00",
-      "summary": "An employee asks an agent how to handle a customer escalation. The procedure lives in SharePoint, the exception is in a table, and the decision tree is a diagram. Some of that guidance is restricted to the escalation team. The agent needs more than a matching file. It needs usable evidence and...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "gia_mondragon"
     },
     {
       "title": "Closing the Azure Confidential VM Performance Gap with Intel® TDX",
@@ -2937,15 +2973,6 @@
       "author": "saikishor"
     },
     {
-      "title": "Keep learning, keep building! Make the most of VSLive! with your Visual Studio Subscription",
-      "link": "https://devblogs.microsoft.com/visualstudio/keep-learning-keep-building-make-the-most-of-vslive-with-your-visual-studio-subscription/",
-      "published": "2026-11-04T15:30:28+00:00",
-      "summary": "Keeping up with new technology is one thing. Finding worthwhile opportunities to explore what matters most to your work is another. That’s where VSLive! can help. It brings technical learning, hands-on experience, expert guidance, and a community of developers together in one place, giving you...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "James Rempt"
-    },
-    {
       "title": "Extending Azure VM Image Automation with an MCP Operations Layer",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/extending-azure-vm-image-automation-with-an-mcp-operations-layer/ba-p/4570121",
       "published": "2026-11-04T09:08:12+00:00",
@@ -2953,78 +2980,6 @@
       "blog": "Azure Infrastructure",
       "blogId": "azureinfrastructureblog",
       "author": "Prakhar-Sharma"
-    },
-    {
-      "title": "Implementing Traefik as an Ingress Controller on Azure Kubernetes Service (AKS)",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/implementing-traefik-as-an-ingress-controller-on-azure/ba-p/4570088",
-      "published": "2026-11-04T06:49:05+00:00",
-      "summary": "Prerequisites Before starting the implementation, ensure you have: An existing Azure Kubernetes Service (AKS) cluster with a user node pool available for ingress workloads. kubectl configured with access to the AKS cluster. Helm 3 installed and access to the Traefik Helm repository. Permissions to...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Shivani650"
-    },
-    {
-      "title": "Enhanced data protection for Azure Files",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/enhanced-data-protection-for-azure-files/ba-p/4563333",
-      "published": "2026-11-03T20:09:10+00:00",
-      "summary": "Organizations rely on Azure Files for business-critical workloads such as VDI, SAP, and general-purpose file shares that hold their enterprise data. For these workloads, backup and disaster recovery are day-one requirements. Customers need a simple, scalable way to recover from an accidental change...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "soniagupta"
-    },
-    {
-      "title": "Sovereign controls for Oracle AI Database@Azure",
-      "link": "https://techcommunity.microsoft.com/t5/oracle-on-azure-blog/sovereign-controls-for-oracle-ai-database-azure/ba-p/4567321",
-      "published": "2026-11-03T18:48:12+00:00",
-      "summary": "Regulated industries like banking, healthcare, and government face non-negotiable requirements for data localization, privacy, operational control, and compliance. Building on the controls already in Oracle AI Database@Azure, the Oracle Azure Resource Provider now supports the EU Data Boundary, so...",
-      "blog": "Oracle on Azure",
-      "blogId": "oracleonazureblog",
-      "author": "RamKakani"
-    },
-    {
-      "title": "What if your Azure Databricks workspaces have overlapping CIDRs?",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/what-if-your-azure-databricks-workspaces-have-overlapping-cidrs/ba-p/4569360",
-      "published": "2026-11-03T17:41:11+00:00",
-      "summary": "Consider a common enterprise networking challenge: You have three Azure Databricks workspaces. Each workspace uses classic VNet-injected compute, and each compute VNet uses the same address space: 10.100.0.0/20 Your networking team immediately sees the problem: If multiple networks advertise...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "vamsiboya_microsoft"
-    },
-    {
-      "title": "Go beyond the basics: Explore specialized Azure plugins for your AI agent",
-      "link": "https://devblogs.microsoft.com/azure-sdk/explore-specialized-azure-plugins-for-your-ai-agent/",
-      "published": "2026-11-03T16:00:22+00:00",
-      "summary": "Explore six specialized Azure plugins for AKS operations, cost management, Advisor recommendations, Kusto graph analysis, Azure Local, and Foundry IQ, with example prompts and installation commands. The post Go beyond the basics: Explore specialized Azure plugins for your AI agent appeared first on...",
-      "blog": "Azure SDK Blog",
-      "blogId": "azuresdkblog",
-      "author": "Yun Jung Choi"
-    },
-    {
-      "title": "ChatGPT runs on Azure Cosmos DB. Prove you can build what’s next.",
-      "link": "https://devblogs.microsoft.com/cosmosdb/chatgpt-runs-on-azure-cosmos-db-prove-you-can-build-whats-next/",
-      "published": "2026-11-03T14:59:50+00:00",
-      "summary": "Take the newly AI-focused DP-420 exam free at Microsoft Ignite—or take the certification exam today and save 50% through Data Days. OpenAI’s storage platform uses Azure Cosmos DB to help serve products used by more than one billion people each week. If you want to build AI applications at that kind...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Azure Cosmos DB Team"
-    },
-    {
-      "title": "Discover and assess on-premises Network Attached Storage (NAS) shares using Azure Migrate",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/discover-and-assess-on-premises-network-attached-storage-nas/ba-p/4568287",
-      "published": "2026-11-03T10:05:24+00:00",
-      "summary": "Network-attached storage (NAS) holds much of an enterprise’s data; home directories, project shares, media libraries, application data, and analytics datasets, often spanning tens or hundreds of terabytes across protocols and administrative boundaries. Moving this estate to Azure starts not with...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "bapic"
-    },
-    {
-      "title": "From Writing Scripts to Running a Newsroom: A 24-Hour News Station with Microsoft Copilot Harness",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/from-writing-scripts-to-running-a-newsroom-a-24-hour-news/ba-p/4569422",
-      "published": "2026-11-03T08:00:00+00:00",
-      "summary": "Picture an evening commute. You open a page on your phone and hear two anchors delivering a coherent news bulletin. Headlines and timestamps move across the bottom of the screen. Tap a headline and the audio jumps to that story. Tap its source and the original report opens separately. Switch to...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "kinfey"
     }
   ]
 }
