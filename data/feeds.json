@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-05T10:42:47.658862+00:00",
-  "totalArticles": 323,
+  "lastUpdated": "2026-12-05T20:29:42.357772+00:00",
+  "totalArticles": 319,
   "articles": [
+    {
+      "title": "Connect VNets with Overlapping IPv4 Address Spaces: IPv6-Only VNet Peering, a Step-by-Step Guide",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only/ba-p/4577961",
+      "published": "2026-12-04T10:16:01+00:00",
+      "summary": "By Amit Pallab Mishra (Senior Product Manager, Azure Networking) Introduction Virtual network peering is one of the simplest ways to connect workloads in Azure. Traffic stays on the Microsoft backbone, latency is low, and you don’t need gateways. However, standard peering has one firm rule: the...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "amitmishra"
+    },
     {
       "title": "Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job",
       "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/looking-for-a-managed-opentelemetry-collector-azure-monitor/ba-p/4576014",
@@ -2863,51 +2872,6 @@
       "blog": "Analytics on Azure",
       "blogId": "analyticsonazure",
       "author": "Rafia_Aqil"
-    },
-    {
-      "title": "Microsoft Foundry extension for Azure Developer CLI is generally available",
-      "link": "https://devblogs.microsoft.com/azure-sdk/microsoft-foundry-azure-developer-cli-ga/",
-      "published": "2026-11-05T19:39:43+00:00",
-      "summary": "Set up, test, evaluate, and deploy hosted agents with the generally available Microsoft Foundry extension for Azure Developer CLI, keeping agent and deployment configuration alongside your code. The post Microsoft Foundry extension for Azure Developer CLI is generally available appeared first on...",
-      "blog": "Azure SDK Blog",
-      "blogId": "azuresdkblog",
-      "author": "John Miller"
-    },
-    {
-      "title": "Optimize selective analytics reads in Azure Data Lake Storage with ABFS Vectored Read",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/optimize-selective-analytics-reads-in-azure-data-lake-storage/ba-p/4564592",
-      "published": "2026-11-05T19:11:11+00:00",
-      "summary": "ABFS Vectored Read helps compatible analytics engines reduce request overhead when reading selected portions of columnar files in Azure Data Lake Storage. By coordinating multiple noncontiguous byte ranges through the Azure Blob File System (ABFS) driver, it can combine nearby ranges into fewer...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "madhurinrao"
-    },
-    {
-      "title": "Who, not just what: Identity-aware Azure Policy for real-time governance",
-      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/who-not-just-what-identity-aware-azure-policy-for-real-time/ba-p/4570015",
-      "published": "2026-11-05T18:34:27+00:00",
-      "summary": "For years, Azure Policy has answered one question extremely well: \"what should your Azure environment look like?\" Allowed regions, required tags, mandatory diagnostic settings, approved SKUs. That’s powerful, but it only inspects the resource payload. It never looked at the caller. Now Azure Policy...",
-      "blog": "Governance & Management",
-      "blogId": "azuregovernanceandmanagementblog",
-      "author": "stevenbucher"
-    },
-    {
-      "title": "Your best AX fixes are hiding in agent trajectories",
-      "link": "https://devblogs.microsoft.com/blog/your-best-ax-fixes-are-hiding-in-agent-trajectories/",
-      "published": "2026-11-05T15:40:49+00:00",
-      "summary": "All five agent runs produced a working script, and nothing in the eval score looked wrong. The trajectories told a different story. Every run read a DLL as raw bytes to find plugin names, and three scripts would quietly reroute a CI runner's network traffic. Here are the patterns to look for in...",
-      "blog": "Microsoft Developers Blog",
-      "blogId": "msdevblog",
-      "author": "Waldek Mastykarz"
-    },
-    {
-      "title": "October 2026 Node.js vulnerabilities: Azure DevOps security guidance",
-      "link": "https://devblogs.microsoft.com/devops/october-2026-node-js-vulnerabilities-azure-devops-security-guidance/",
-      "published": "2026-11-05T15:39:16+00:00",
-      "summary": "On October 21, 2026, the Node.js project released fixes for 10 vulnerabilities. These include flaws in DNS resolution and TLS certificate validation, along with a Brotli decompression bug that can corrupt memory and potentially allow code execution when an application processes attacker-controlled...",
-      "blog": "Azure DevOps Blog",
-      "blogId": "azuredevops",
-      "author": "Josef Sin"
     }
   ]
 }
