@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-04T17:00:28.677695+00:00",
-  "totalArticles": 329,
+  "lastUpdated": "2026-12-05T00:58:07.044079+00:00",
+  "totalArticles": 326,
   "articles": [
+    {
+      "title": "Connect VNets with Overlapping IPv4 Address Spaces: IPv6-Only VNet Peering, a Step-by-Step Guide",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only/ba-p/4577961",
+      "published": "2026-12-04T10:16:01+00:00",
+      "summary": "By Amit Pallab Mishra (Senior Product Manager, Azure Networking) Introduction Virtual network peering is one of the simplest ways to connect workloads in Azure. Traffic stays on the Microsoft backbone, latency is low, and you don’t need gateways. However, standard peering has one firm rule: the...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "amitmishra"
+    },
     {
       "title": "Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job",
       "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/looking-for-a-managed-opentelemetry-collector-azure-monitor/ba-p/4576014",
@@ -21,6 +30,15 @@
       "author": "James Rempt"
     },
     {
+      "title": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/bringing-ai-agents-with-lifelike-avatars-and-natural-voices-into/ba-p/4578035",
+      "published": "2026-12-03T19:59:27+00:00",
+      "summary": "From the Chat Window to the Meeting Room Meetings are essential to how organization share information and make decisions. Some are strategic, while others are routine, such as product walkthroughs and recurring status updates. Routine meetings take up the time of subject-matter expert, often to...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "mhadiputro"
+    },
+    {
       "title": "Databases on confidential computing: the foundation for sovereign AI",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/databases-on-confidential-computing-the-foundation-for-sovereign/ba-p/4572327",
       "published": "2026-12-03T18:59:49+00:00",
@@ -37,6 +55,15 @@
       "blog": "Aspire Blog",
       "blogId": "aspireblog",
       "author": "James Newton-King"
+    },
+    {
+      "title": "MAI-Transcribe-2.5: #1 on multilingual accuracy and speed, at $0.10 per hour of audio",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/mai-transcribe-2-5-1-on-multilingual-accuracy-and-speed-at-0-10/ba-p/4578746",
+      "published": "2026-12-03T17:29:08+00:00",
+      "summary": "Transcription only pays off when it can be trusted. Contact centers, meeting assistants, media archives and voice agents all build on the transcript, and one misheard product name, a missed speaker change or an unsupported language can break everything that comes after it. As speech AI moves into...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "Naomi Moneypenny"
     },
     {
       "title": "Waza 0.42.x: Making agent evaluations easier to trust",
@@ -1342,24 +1369,6 @@
       "blog": "Planetary Computer",
       "blogId": "microsoft-planetary-computer-blog",
       "author": "BrentEHarris"
-    },
-    {
-      "title": "Introducing Microsoft-Decision-1.1: Build faster, more efficient AI applications with decision model",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/introducing-microsoft-decision-1-1-build-faster-more-efficient/ba-p/4573877",
-      "published": "2026-11-18T18:48:22+00:00",
-      "summary": "As AI applications evolve from simple chat experiences into complex, agentic systems, developers are rethinking how they use models. Rather than relying on a single large language model for every task, they're increasingly building applications that combine specialized models, each optimized for a...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "Saumil-Shrivastava"
-    },
-    {
-      "title": "The Governance Layer Every Enterprise AI Agent Needs",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/the-governance-layer-every-enterprise-ai-agent-needs/ba-p/4569583",
-      "published": "2026-11-18T18:30:00+00:00",
-      "summary": "Introduction The first wave of agentic AI was about capability: Can an AI agent reason, retrieve enterprise knowledge, call tools, and take actions? The next question is much harder: Should the agent be allowed to do it? As AI agents move from experiments into enterprise environments, building the...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "gjayadev"
     },
     {
       "title": "Announcing preview of new Azure DH/EHasv8 VMs based on 6th Gen AMD EPYC™ (“Venice”) processors",
@@ -2926,42 +2935,6 @@
       "blog": "Core Infrastructure & Security",
       "blogId": "coreinfrastructureandsecurityblog",
       "author": "TysonPaul"
-    },
-    {
-      "title": "Introducing the AKS managed default domain",
-      "link": "https://blog.aks.azure.com/2026/11/05/aks-managed-default-domain",
-      "published": "2026-11-05T00:00:00+00:00",
-      "summary": "Use the AKS managed default domain to expose workloads over HTTPS with managed DNS and an automatically renewed, publicly trusted TLS certificate on Azure.",
-      "blog": "AKS Blog",
-      "blogId": "aksblog",
-      "author": "Microsoft"
-    },
-    {
-      "title": "Route summarization in Azure Route Server",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/route-summarization-in-azure-route-server/ba-p/4569901",
-      "published": "2026-11-04T22:57:47+00:00",
-      "summary": "Why hybrid networks need native routing policy Hybrid networks connect remote sites across multiple routing domains to an Azure Virtual Network (VNet). As these environments grow, you need a consistent way to control which routes Azure Route Server learns and advertises at the VNet boundary. That...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "Fabrizio-Ferri"
-    },
-    {
-      "title": "Intelligent Terminal 0.3: A new way to manage your tabs and agents",
-      "link": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-a-new-way-to-see-and-manage-your-tabs-and-agents/",
-      "published": "2026-11-04T22:00:48+00:00",
-      "summary": "This is the biggest update to Intelligent Terminal since we launched. This release introduces the new sidebar for managing your tabs and agents, including recent agent sessions and agents running in other terminal windows. You also get rich tab information you can customize, global search, and a...",
-      "blog": "Windows Command Line",
-      "blogId": "commandline",
-      "author": "Hamza Usmani"
-    },
-    {
-      "title": "Can Fabric Copilot Run on a Separate Capacity?",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/can-fabric-copilot-run-on-a-separate-capacity/ba-p/4570365",
-      "published": "2026-11-04T20:38:19+00:00",
-      "summary": "Microsoft Cloud Architects: Yassine El Ouardi and Rafia Aqil Customer question: Can we bill our team’s Fabric Copilot usage to a separate capacity while keeping data processing and reporting on our existing capacity? Answer: Yes. An organization can designate a Fabric capacity for Copilot usage and...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil"
     }
   ]
 }
