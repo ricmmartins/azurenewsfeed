@@ -1,16 +1,7 @@
 {
-  "lastUpdated": "2026-12-05T00:58:07.044079+00:00",
-  "totalArticles": 326,
+  "lastUpdated": "2026-12-05T10:42:47.658862+00:00",
+  "totalArticles": 323,
   "articles": [
-    {
-      "title": "Connect VNets with Overlapping IPv4 Address Spaces: IPv6-Only VNet Peering, a Step-by-Step Guide",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only/ba-p/4577961",
-      "published": "2026-12-04T10:16:01+00:00",
-      "summary": "By Amit Pallab Mishra (Senior Product Manager, Azure Networking) Introduction Virtual network peering is one of the simplest ways to connect workloads in Azure. Traffic stays on the Microsoft backbone, latency is low, and you don’t need gateways. However, standard peering has one firm rule: the...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "amitmishra"
-    },
     {
       "title": "Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job",
       "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/looking-for-a-managed-opentelemetry-collector-azure-monitor/ba-p/4576014",
@@ -2917,24 +2908,6 @@
       "blog": "Azure DevOps Blog",
       "blogId": "azuredevops",
       "author": "Josef Sin"
-    },
-    {
-      "title": "Build an AI-assisted invoice approval workflow with Power Automate and AI Builder",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/build-an-ai-assisted-invoice-approval-workflow-with-power/ba-p/4569292",
-      "published": "2026-11-05T08:00:00+00:00",
-      "summary": "Difficulty: Intermediate Your team receives invoice PDFs by email. Before approving them, someone needs to find the purchase order, compare the amount, and make sure the invoice has not already been registered. The next invoice starts the same sequence again. If your company already uses Power...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "MinseokSong"
-    },
-    {
-      "title": "Check This Out! (CTO!) Guide (November 2026)",
-      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/check-this-out-cto-guide-november-2026/ba-p/4570392",
-      "published": "2026-11-05T01:56:08+00:00",
-      "summary": "Member: TysonPaul | Microsoft Community Hub Advancing sovereign AI with Foundry Local and Azure Local Team Blog: Azure Arc Author: insagiv Published: 10/20/2026 Summary: Microsoft is expanding sovereign AI with Foundry Local on Azure Local, enabling organizations to run AI models, agents, and...",
-      "blog": "Core Infrastructure & Security",
-      "blogId": "coreinfrastructureandsecurityblog",
-      "author": "TysonPaul"
     }
   ]
 }
