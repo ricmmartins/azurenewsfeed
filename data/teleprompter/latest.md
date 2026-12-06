@@ -1,5 +1,5 @@
 ============================================================
-ROTEIRO - AZURE NEWS DIÁRIO - 05/12/2026
+ROTEIRO - AZURE NEWS DIÁRIO - 06/12/2026
 ============================================================
 
 [ABERTURA]
@@ -7,26 +7,17 @@ ROTEIRO - AZURE NEWS DIÁRIO - 05/12/2026
 E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
-Hoje é dia 05/12/2026.
-Temos 2 atualizações para cobrir.
+Hoje é dia 06/12/2026.
+Temos 1 atualizações para cobrir.
 Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Azure Networking]
+[BLOCO: Azure Infrastructure]
 
-  ► Connect VNets with Overlapping IPv4 Address Spaces: IPv6-Only VNet Peering, a Step-by-Step Guide
-    By Amit Pallab Mishra (Senior Product Manager, Azure Networking) Introduction Virtual network peering is one of the simplest ways to connect workloads
-    Link: https://techcommunity.microsoft.com/t5/azure-networking-blog/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only/ba-p/4577961
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Observability]
-
-  ► Looking for a managed OpenTelemetry collector? Azure Monitor pipeline now does the job
-    You did the hard part. Your teams instrumented applications, and increasingly, AI agents, with OpenTelemetry, so their logs, metrics, and traces and e
-    Link: https://techcommunity.microsoft.com/t5/azure-observability-blog/looking-for-a-managed-opentelemetry-collector-azure-monitor/ba-p/4576014
+  ► Infra Know-How in Natural Language: Building a Secure, Governed Agentic Smart Meter Platform with AI
+    Introduction When people talk about AI-driven development (using generative AI to write code), the focus is usually on quickly building app screens or
+    Link: https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/infra-know-how-in-natural-language-building-a-secure-governed/ba-p/4579536
 
 [PAUSA]
 

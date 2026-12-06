@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-05T20:29:42.357772+00:00",
+  "lastUpdated": "2026-12-06T03:16:03.652923+00:00",
   "totalArticles": 319,
   "articles": [
+    {
+      "title": "Infra Know-How in Natural Language: Building a Secure, Governed Agentic Smart Meter Platform with AI",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/infra-know-how-in-natural-language-building-a-secure-governed/ba-p/4579536",
+      "published": "2026-12-06T00:04:37+00:00",
+      "summary": "Introduction When people talk about AI-driven development (using generative AI to write code), the focus is usually on quickly building app screens or APIs. But running an enterprise system in a production-like way also requires a set of \"unglamorous but non-negotiable\" design decisions, such as:...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "akkoike"
+    },
     {
       "title": "Connect VNets with Overlapping IPv4 Address Spaces: IPv6-Only VNet Peering, a Step-by-Step Guide",
       "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/connect-vnets-with-overlapping-ipv4-address-spaces-ipv6-only/ba-p/4577961",
@@ -2863,15 +2872,6 @@
       "blog": "Confidential Computing",
       "blogId": "azureconfidentialcomputingblog",
       "author": "michamcr"
-    },
-    {
-      "title": "Enabling the Compliance Security Profile (CSP) for HIPAA on Azure Databricks",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/enabling-the-compliance-security-profile-csp-for-hipaa-on-azure/ba-p/4541578",
-      "published": "2026-11-06T02:39:06+00:00",
-      "summary": "Microsoft Architect's: Aladdin Alchalabi AladdinAlchalabi​, Kiran Raja KiranRaja​, Peter Lenges PeterLenges​, Jessica Reece jareece​, Benjamin Coughtry bcoughtry​, Anishek Kamal anishekkamal​, Tayo Akigbogun takigbogun​, Eric Kwashie ekwashie​, Peter Lo PeterLo​ and Rafia Aqil Rafia_Aqil​ Peer...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil"
     }
   ]
 }
