@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-06T13:30:04.955943+00:00",
-  "totalArticles": 319,
+  "lastUpdated": "2026-12-06T21:54:03.758309+00:00",
+  "totalArticles": 320,
   "articles": [
+    {
+      "title": "Building Deterministic AI Agents for Azure Infrastructure Operations",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/building-deterministic-ai-agents-for-azure-infrastructure/ba-p/4570621",
+      "published": "2026-12-06T18:27:29+00:00",
+      "summary": "AI agents are increasingly being introduced into cloud operations. They can interpret natural-language requests, analyze infrastructure state, correlate information, recommend remediation, and invoke operational tools. But infrastructure automation has a different risk profile from many...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "siddhigupta"
+    },
+    {
+      "title": "Azure Monitor Ingestion ID for OpenTelemetry is now generally available",
+      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/azure-monitor-ingestion-id-for-opentelemetry-is-now-generally/ba-p/4576683",
+      "published": "2026-12-06T10:47:13+00:00",
+      "summary": "Today we're announcing the general availability of the Azure Monitor Ingestion ID. You can now send OpenTelemetry Protocol (OTLP) data straight to Azure Monitor from browsers, mobile apps, IoT devices and AI coding agents, with no Microsoft Entra ID setup, tokens or forwarding service. Why it...",
+      "blog": "Azure Observability",
+      "blogId": "azureobservabilityblog",
+      "author": "kelvinamenya"
+    },
     {
       "title": "Infra Know-How in Natural Language: Building a Secure, Governed Agentic Smart Meter Platform with AI",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/infra-know-how-in-natural-language-building-a-secure-governed/ba-p/4579536",
@@ -2863,15 +2881,6 @@
       "blog": "Azure Architecture",
       "blogId": "azurearchitectureblog",
       "author": "Jiri Binko"
-    },
-    {
-      "title": "Announcing Live Migration for Confidential Computing",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/announcing-live-migration-for-confidential-computing/ba-p/4524558",
-      "published": "2026-11-06T20:40:50+00:00",
-      "summary": "Authored by Caroline Perez-Vargas, Michael McReynolds Introduction Today at Build, Microsoft showcased Live Migration for Azure confidential computing, a new capability that helps move Intel® TDX Confidential VMs to updated infrastructure with limited interruption while helping protect VM memory...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "michamcr"
     }
   ]
 }
