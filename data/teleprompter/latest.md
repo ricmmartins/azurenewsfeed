@@ -8,12 +8,16 @@ E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
 Hoje é dia 07/12/2026.
-Temos 2 atualizações para cobrir.
+Temos 4 atualizações para cobrir.
 Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
 [BLOCO: Azure Infrastructure]
+
+  ► Azure Virtual Desktop in the Real World: Design Decisions That Make or Break Your Deployment
+    The Scenario Picture a typical enterprise request: "We need to give 3,000 employees and contractors secure access to internal applications from any de
+    Link: https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-virtual-desktop-in-the-real-world-design-decisions-that/ba-p/4579775
 
   ► Building Deterministic AI Agents for Azure Infrastructure Operations
     AI agents are increasingly being introduced into cloud operations. They can interpret natural-language requests, analyze infrastructure state, correla
@@ -22,11 +26,15 @@ Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Azure Observability]
+[BLOCO: Integrations on Azure]
 
-  ► Azure Monitor Ingestion ID for OpenTelemetry is now generally available
-    Today we're announcing the general availability of the Azure Monitor Ingestion ID. You can now send OpenTelemetry Protocol (OTLP) data straight to Azu
-    Link: https://techcommunity.microsoft.com/t5/azure-observability-blog/azure-monitor-ingestion-id-for-opentelemetry-is-now-generally/ba-p/4576683
+  ► Walkthrough: send and receive Service Bus messages with the Logic Apps Standard SDK
+    Preview. The Logic Apps Standard SDK is in preview and subject to the Supplemental Terms of Use for Microsoft Azure Previews. The Logic Apps Standard 
+    Link: https://techcommunity.microsoft.com/t5/azure-integration-services-blog/walkthrough-send-and-receive-service-bus-messages-with-the-logic/ba-p/4578869
+
+  ► Logic Apps Standard SDK public preview refresh
+    Preview. The Logic Apps Standard SDK is in preview and subject to the Supplemental Terms of Use for Microsoft Azure Previews. You tried the Logic Apps
+    Link: https://techcommunity.microsoft.com/t5/azure-integration-services-blog/logic-apps-standard-sdk-public-preview-refresh/ba-p/4578861
 
 [PAUSA]
 

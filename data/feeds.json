@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-07T03:31:10.330874+00:00",
+  "lastUpdated": "2026-12-07T15:20:56.288613+00:00",
   "totalArticles": 320,
   "articles": [
+    {
+      "title": "Azure Virtual Desktop in the Real World: Design Decisions That Make or Break Your Deployment",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-virtual-desktop-in-the-real-world-design-decisions-that/ba-p/4579775",
+      "published": "2026-12-07T07:37:16+00:00",
+      "summary": "The Scenario Picture a typical enterprise request: \"We need to give 3,000 employees and contractors secure access to internal applications from any device, retire our ageing on-premises VDI platform, and keep costs under control.\" The requirements usually look something like this: Users work across...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "ranjan_ashish"
+    },
+    {
+      "title": "Walkthrough: send and receive Service Bus messages with the Logic Apps Standard SDK",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/walkthrough-send-and-receive-service-bus-messages-with-the-logic/ba-p/4578869",
+      "published": "2026-12-06T23:31:06+00:00",
+      "summary": "Preview. The Logic Apps Standard SDK is in preview and subject to the Supplemental Terms of Use for Microsoft Azure Previews. The Logic Apps Standard SDK refresh gave codeful workflows four things they were missing: built-in connectors, managed identity, C# expressions over typed outputs, and typed...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "WSilveira"
+    },
+    {
+      "title": "Logic Apps Standard SDK public preview refresh",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/logic-apps-standard-sdk-public-preview-refresh/ba-p/4578861",
+      "published": "2026-12-06T22:55:12+00:00",
+      "summary": "Preview. The Logic Apps Standard SDK is in preview and subject to the Supplemental Terms of Use for Microsoft Azure Previews. You tried the Logic Apps Standard SDK in June. You wrote your first workflow in C#, hit F5, and watched the run history light up. Then you reached for the Service Bus...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "WSilveira"
+    },
     {
       "title": "Building Deterministic AI Agents for Azure Infrastructure Operations",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/building-deterministic-ai-agents-for-azure-infrastructure/ba-p/4570621",
@@ -2118,24 +2145,6 @@
       "author": "Sreekanth_Thirthala"
     },
     {
-      "title": "Polling triggers in Connector Namespace: let your code pull connector events",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/polling-triggers-in-connector-namespace-let-your-code-pull/ba-p/4573529",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "What is a polling trigger? A trigger configuration in Connector Namespace ties an event in an external service, such as a new row in a SQL table, a new email or a new file, to a destination. Each trigger configuration has a delivery mode that decides how events get from the namespace to your code....",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "WSilveira"
-    },
-    {
-      "title": "Bring your own APIs and MCP servers: custom connectors in Connector Namespace",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/bring-your-own-apis-and-mcp-servers-custom-connectors-in/ba-p/4573021",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "What is a custom connector A custom connector describes an API or MCP server that isn't in the managed catalog, so your namespace can call it like any other connector. You register it once in the namespace, next to the 1,400+ managed connectors, then build connections and MCP connectors from it....",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "WSilveira"
-    },
-    {
       "title": "Announcing the Configuration Manager connector for Azure Arc (preview)",
       "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/announcing-the-configuration-manager-connector-for-azure-arc/ba-p/4569994",
       "published": "2026-11-17T18:52:52+00:00",
@@ -2800,15 +2809,6 @@
       "blog": "Linux & Open Source",
       "blogId": "linuxandopensourceblog",
       "author": "FloraTaagen"
-    },
-    {
-      "title": "Azure Local: 10 mistakes that can derail your deployment before it starts",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-local-10-mistakes-that-can-derail-your-deployment-before/ba-p/4569922",
-      "published": "2026-11-10T11:20:16+00:00",
-      "summary": "Over the past few years, starting back when it was still called Azure Stack HCI, I've spent most of my time on Azure Local: scoping calls, design reviews, workshops, assessments and more escalations than I'd like to count. When I look back at the projects that went sideways, very few started with a...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Azure-Hacker"
     },
     {
       "title": "Copilot in Visual Studio Just Got a Major Upgrade",
