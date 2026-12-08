@@ -1,7 +1,97 @@
 {
-  "lastUpdated": "2026-12-07T15:20:56.288613+00:00",
-  "totalArticles": 320,
+  "lastUpdated": "2026-12-08T05:02:17.254511+00:00",
+  "totalArticles": 321,
   "articles": [
+    {
+      "title": "Check This Out! (CTO!) Guide (December 2026)",
+      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/check-this-out-cto-guide-december-2026/ba-p/4580099",
+      "published": "2026-12-08T00:17:54+00:00",
+      "summary": "Member: TysonPaul | Microsoft Community Hub Public Preview: Azure Compute -Spot plus Team Blog: Azure Compute Author: chetanchanda Published: 11/17/2026 Summary: Azure Compute Spot plus is now in public preview, offering a more predictable alternative to Standard Spot VMs for interruption-tolerant...",
+      "blog": "Core Infrastructure & Security",
+      "blogId": "coreinfrastructureandsecurityblog",
+      "author": "TysonPaul"
+    },
+    {
+      "title": "Let the LLM Judge, Let Code Do the Math: Using a Rubric to Size Work Consistently",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/let-the-llm-judge-let-code-do-the-math-using-a-rubric-to-size/ba-p/4575343",
+      "published": "2026-12-07T22:15:00+00:00",
+      "summary": "Introduction Many AI workflows end with the same request: \"Give this item a score.\" A priority, a risk level, a quality grade, an effort estimate. The model reads something, and you need a number or a label back. Take work estimation. Requirements for a piece of work arrive, and each one needs an...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "paggarwal"
+    },
+    {
+      "title": "Hosted agents on your own AKS cluster, in public preview",
+      "link": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+      "published": "2026-12-07T21:32:38+00:00",
+      "summary": "Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and invokes the agents with the same APIs, azd flow and endpoint; the compute runs on your cluster. Here's how it works and how to get started. The post...",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Muzz Imam"
+    },
+    {
+      "title": "Foundry in 30 Minutes: From Zero to Your First Tool-Using Agent",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-in-30-minutes-from-zero-to-your-first-tool-using-agent/ba-p/4578706",
+      "published": "2026-12-07T20:36:49+00:00",
+      "summary": "Microsoft Foundry has a lot of doors: a portal, SDKs, a CLI, a model catalog, agents, tools, evaluations. If you are new, it is hard to know where to start. This post takes one path, start to finish, in about 30 minutes. You will create a project, deploy a model, build your first agent, and give it...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "bhavyasriy"
+    },
+    {
+      "title": "More precise scanning, simpler protection: What’s new in Microsoft Defender for Storage",
+      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/more-precise-scanning-simpler-protection-what-s-new-in-microsoft/ba-p/4579978",
+      "published": "2026-12-07T20:26:19+00:00",
+      "summary": "Data in Azure Blob Storage and Azure Files is growing rapidly, fueled by AI workloads, analytics, file sharing, backups, and an increasing variety of data sources. With that growth comes an evolving threat landscape. As data grows, so does the need to stay vigilant against evolving threats. The AI...",
+      "blog": "Azure Storage",
+      "blogId": "azurestorageblog",
+      "author": "jeffpatt"
+    },
+    {
+      "title": "Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales",
+      "link": "https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/",
+      "published": "2026-12-07T18:02:11+00:00",
+      "summary": "Azure Speech LLM 11-2026 expands multilingual transcription to 103 languages across 114 locales, with faster processing and improved recognition. The post Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales appeared first on Microsoft Foundry Blog.",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Rena Liu"
+    },
+    {
+      "title": "Announcing the public preview of Operational Insights in the Unified Dashboard for Azure Logic Apps",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-operational-insights-in-the/ba-p/4577211",
+      "published": "2026-12-07T16:58:33+00:00",
+      "summary": "We are excited to announce the public preview of Operational Insights, the first set of capabilities in the new Unified Dashboard for Azure Logic Apps Standard. As organizations modernize their integration platforms and adopt Azure Logic Apps for business-critical processes, operations teams expect...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "Shree_Divya_M_V"
+    },
+    {
+      "title": "Unity Catalog Meets OneLake:A Blueprint for Zero-Copy Data, Fabric IQ, and Microsoft Foundry Agents",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/unity-catalog-meets-onelake-a-blueprint-for-zero-copy-data/ba-p/4579742",
+      "published": "2026-12-07T16:00:02+00:00",
+      "summary": "When organizations discuss enterprise AI, the conversation almost always begins with foundation models, prompts, and agents. Yet in practice, every production enterprise AI initiative succeeds or fails based on how well it answers three equally critical questions: Where does the trusted enterprise...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "VenkataKrishnaChaitanyaMasina"
+    },
+    {
+      "title": "Logic Apps Aviators Newsletter - December 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/logic-apps-aviators-newsletter-december-2026/ba-p/4579703",
+      "published": "2026-12-07T16:00:00+00:00",
+      "summary": "In this issue: Ace Aviator of the Month News from our product group News from our community Ace Aviator of the Month December 2026's Ace Aviator: Francois Malgreve Azure Integration Technical Lead @ ORES What’s your role and title? What are your responsibilities? I am a Technical Lead for the...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "WSilveira"
+    },
+    {
+      "title": "Your SRE Agent just joined Microsoft Teams",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/your-sre-agent-just-joined-microsoft-teams/ba-p/4579186",
+      "published": "2026-12-07T14:38:40+00:00",
+      "summary": "We're happy to announce that Azure SRE Agent now works natively in Microsoft Teams! On-call work already happens in Teams. That's where incidents get discussed and where new engineers ask how things work. Now your agent is right there with you, with its own name, its own avatar and a chat you can...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "puneetguptams"
+    },
     {
       "title": "Azure Virtual Desktop in the Real World: Design Decisions That Make or Break Your Deployment",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-virtual-desktop-in-the-real-world-design-decisions-that/ba-p/4579775",
@@ -795,15 +885,6 @@
       "author": "stevenbucher"
     },
     {
-      "title": "Let the LLM Judge, Let Code Do the Math: Using a Rubric to Size Work Consistently",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/let-the-llm-judge-let-code-do-the-math-using-a-rubric-to-size/ba-p/4575343",
-      "published": "2026-11-24T17:00:00+00:00",
-      "summary": "Introduction Many AI workflows end with the same request: \"Give this item a score.\" A priority, a risk level, a quality grade. The model reads something, and you need a number or a label back. Take support ticket triage. Tickets arrive all day, and each one needs an urgency level so the right ones...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "paggarwal"
-    },
-    {
       "title": "Visual Studio November Update – Faster Workflows, Better Reviews",
       "link": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
       "published": "2026-11-24T17:00:00+00:00",
@@ -1155,15 +1236,6 @@
       "author": "Kosti"
     },
     {
-      "title": "Model router in Foundry Models: start in one line, route intelligently, evaluate cost and quality",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/model-router-in-foundry-models-start-in-one-line-route/ba-p/4573543",
-      "published": "2026-11-19T21:56:49+00:00",
-      "summary": "Co-authored by Miseon Park Build with model router from the agents you already use, steer requests when you need to, and evaluate cost and quality on your own workload. Here’s everything new since August. Teams that build with AI now face a new model decision every few weeks. Each new frontier or...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "Kosti"
-    },
-    {
       "title": "Live technical training, wherever you are: A VSLive! benefit for Visual Studio subscribers",
       "link": "https://devblogs.microsoft.com/visualstudio/live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers/",
       "published": "2026-11-19T21:30:48+00:00",
@@ -1477,15 +1549,6 @@
       "blog": "Microsoft Foundry Blog",
       "blogId": "foundryblog",
       "author": "Jeff"
-    },
-    {
-      "title": "Build once, reuse across your agent fleet: Tools and Toolboxes in Foundry",
-      "link": "https://devblogs.microsoft.com/foundry/build-once-reuse-across-your-agent-fleet-tools-and-toolboxes-in-foundry/",
-      "published": "2026-11-18T17:00:18+00:00",
-      "summary": "Connecting one tool to one agent is not hard. The challenge is managing a useful set of tools and agentic capabilities across a fleet of production agents at scale. Every new agent shouldn’t require you to build the same integrations, copy the same instructions, and troubleshoot the same...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Linda Li, Nandini Muralidharan"
     },
     {
       "title": "Shrinking the trusted computing base for sensitive cloud workloads",
@@ -2109,15 +2172,6 @@
       "author": "Sreekanth_Thirthala"
     },
     {
-      "title": "What's new in Azure Functions durable task scheduler: Durable agents, disaster recovery, and more",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-functions-durable-task-scheduler-durable/ba-p/4573351",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "There's been a lot happening with the Azure Functions durable task scheduler lately. Here's a quick look at what's new: Durable agents: The Durable Extension for Microsoft Agent Framework is generally available, durable execution with DTS for LangGraph is in preview, and Pydantic AI now includes...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "NickGreenfield"
-    },
-    {
       "title": "Connector Namespace is generally available:",
       "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/connector-namespace-is-generally-available/ba-p/4573019",
       "published": "2026-11-17T19:00:00+00:00",
@@ -2125,24 +2179,6 @@
       "blog": "Integrations on Azure",
       "blogId": "integrationsonazureblog",
       "author": "WSilveira"
-    },
-    {
-      "title": "Run MCP tools as the signed-in user: on-behalf-of authentication in Connector Namespace",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/run-mcp-tools-as-the-signed-in-user-on-behalf-of-authentication/ba-p/4573040",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "What is on-behalf-of authentication OBO is a standard Microsoft Entra ID OAuth 2.0 flow. A service receives a user's token, exchanges it for a new token for a downstream API, and that new token still represents the same user. In Connector Namespace, you turn it on per MCP connector (a set of...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "WSilveira"
-    },
-    {
-      "title": "Azure API Management Premium v2 now available in 35 Azure regions",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-api-management-premium-v2-now-available-in-35-azure/ba-p/4573987",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "We are excited to announce that Azure API Management Premium v2 is now available in 35 Azure regions, expanding deployment options for organizations building and managing enterprise API workloads on Azure. This expansion marks another milestone in our continued investment in the Azure API...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Sreekanth_Thirthala"
     },
     {
       "title": "Announcing the Configuration Manager connector for Azure Arc (preview)",
@@ -2739,15 +2775,6 @@
       "author": "jevontan"
     },
     {
-      "title": "Content Understanding adds GPT-6.1, 6, and 5.6: Choose the right model for your workload",
-      "link": "https://devblogs.microsoft.com/foundry/content-understanding-adds-gpt-5-6-gpt-6-and-gpt-6-1-choose-the-right-model-for-your-workload/",
-      "published": "2026-11-11T18:24:28+00:00",
-      "summary": "Azure Content Understanding now supports the GPT-5.6, GPT-6, and GPT-6.1 model families, giving you more choices for document, text, speech, and video workflows. This adds to the existing set of supported models like the GPT-5 series. To help customers understand how to use this expanded set of...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Joe Filcik"
-    },
-    {
       "title": "Bring Your Own Model is now generally available in Visual Studio",
       "link": "https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/",
       "published": "2026-11-11T17:00:48+00:00",
@@ -2863,24 +2890,6 @@
       "blog": "AKS Blog",
       "blogId": "aksblog",
       "author": "Microsoft"
-    },
-    {
-      "title": "Repairs and Renovation Should Not Compete Blindly for the Same Capacity",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/repairs-and-renovation-should-not-compete-blindly-for-the-same/ba-p/4571312",
-      "published": "2026-11-07T16:06:48+00:00",
-      "summary": "Consider an illustrative ground-floor apartment in a 1960s portiekflat, a Dutch walk-up apartment building. In February, the tenant reports a back door that sticks and lets in drafts. A repair contractor adjusts the frame and orders a part; a second visit in March installs it. In April, another...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Jiri Binko"
-    },
-    {
-      "title": "Dutch Social Housing Transformation: Smarter Repairs, Faster Renovations, Accountable Tech",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/dutch-social-housing-transformation-smarter-repairs-faster/ba-p/4571311",
-      "published": "2026-11-07T15:38:21+00:00",
-      "summary": "Picture an ordinary week at a Dutch housing association. A tenant reports bedroom mold for the third time, and the repair desk books a contractor to treat it. Across the office, the asset team is finalizing next year’s insulation and ventilation program for the same building. Each team acts...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Jiri Binko"
     }
   ]
 }
