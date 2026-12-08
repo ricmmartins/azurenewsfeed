@@ -8,8 +8,52 @@ E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
 Hoje é dia 08/12/2026.
-Temos 11 atualizações para cobrir.
+Temos 10 atualizações para cobrir.
 Vamos direto ao ponto.
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Microsoft Foundry Blog]
+
+  ► Foundry hosted agents: run coding harnesses like OpenCode and Pi
+    Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent's own Ent
+    Link: https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/
+
+  ► Hosted agents on your own AKS cluster, in public preview
+    Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and 
+    Link: https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: High Performance Computing]
+
+  ► Which Azure VM should you run OpenFOAM on? A benchmark-backed guide
+    The short version: HBv5 is the throughput leader at equal node count. On four nodes, tuned HBv5 runs delivered 2.21x the throughput of tuned HBv4 runs
+    Link: https://techcommunity.microsoft.com/t5/azure-high-performance-computing/which-azure-vm-should-you-run-openfoam-on-a-benchmark-backed/ba-p/4580265
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Azure Storage]
+
+  ► Azure Elastic SAN Next Generation public preview: Mission-critical performance & cloud-native scale
+    Mission-critical workloads such as I/O intensive transactional databases demand consistent high performance and predictable low latency. Cloud-native 
+    Link: https://techcommunity.microsoft.com/t5/azure-storage-blog/azure-elastic-san-next-generation-public-preview-mission/ba-p/4573949
+
+  ► More precise scanning, simpler protection: What’s new in Microsoft Defender for Storage
+    Data in Azure Blob Storage and Azure Files is growing rapidly, fueled by AI workloads, analytics, file sharing, backups, and an increasing variety of 
+    Link: https://techcommunity.microsoft.com/t5/azure-storage-blog/more-precise-scanning-simpler-protection-what-s-new-in-microsoft/ba-p/4579978
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Apps on Azure]
+
+  ► Update Azure Static Web Apps managed Functions v3 to Functions v4
+    Azure Functions runtime v3 is a retired runtime. Azure Static Web Apps using Managed Functions APIs that still use Functions v3 should update to Funct
+    Link: https://techcommunity.microsoft.com/t5/apps-on-azure-blog/update-azure-static-web-apps-managed-functions-v3-to-functions/ba-p/4580100
+
 [PAUSA]
 
 ----------------------------------------
@@ -35,64 +79,11 @@ Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Microsoft Foundry Blog]
+[BLOCO: Azure Architecture]
 
-  ► Hosted agents on your own AKS cluster, in public preview
-    Hosted agents in Foundry Agent Service can now be deployed to your own Azure Kubernetes Service (AKS) cluster, in public preview. Foundry manages and 
-    Link: https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/
-
-  ► Announcing Azure Speech LLM 11-2026: 103 Languages Across 166 Locales
-    Azure Speech LLM 11-2026 expands multilingual transcription to 103 languages across 114 locales, with faster processing and improved recognition. The 
-    Link: https://devblogs.microsoft.com/foundry/announcing-azure-ai-speech-llm-11-2026/
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Storage]
-
-  ► More precise scanning, simpler protection: What’s new in Microsoft Defender for Storage
-    Data in Azure Blob Storage and Azure Files is growing rapidly, fueled by AI workloads, analytics, file sharing, backups, and an increasing variety of 
-    Link: https://techcommunity.microsoft.com/t5/azure-storage-blog/more-precise-scanning-simpler-protection-what-s-new-in-microsoft/ba-p/4579978
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Integrations on Azure]
-
-  ► Announcing the public preview of Operational Insights in the Unified Dashboard for Azure Logic Apps
-    We are excited to announce the public preview of Operational Insights, the first set of capabilities in the new Unified Dashboard for Azure Logic Apps
-    Link: https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-operational-insights-in-the/ba-p/4577211
-
-  ► Logic Apps Aviators Newsletter - December 2026
-    In this issue: Ace Aviator of the Month News from our product group News from our community Ace Aviator of the Month December 2026's Ace Aviator: Fran
-    Link: https://techcommunity.microsoft.com/t5/azure-integration-services-blog/logic-apps-aviators-newsletter-december-2026/ba-p/4579703
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Analytics on Azure]
-
-  ► Unity Catalog Meets OneLake:A Blueprint for Zero-Copy Data, Fabric IQ, and Microsoft Foundry Agents
-    When organizations discuss enterprise AI, the conversation almost always begins with foundation models, prompts, and agents. Yet in practice, every pr
-    Link: https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/unity-catalog-meets-onelake-a-blueprint-for-zero-copy-data/ba-p/4579742
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Apps on Azure]
-
-  ► Your SRE Agent just joined Microsoft Teams
-    We're happy to announce that Azure SRE Agent now works natively in Microsoft Teams! On-call work already happens in Teams. That's where incidents get 
-    Link: https://techcommunity.microsoft.com/t5/apps-on-azure-blog/your-sre-agent-just-joined-microsoft-teams/ba-p/4579186
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Infrastructure]
-
-  ► Azure Virtual Desktop in the Real World: Design Decisions That Make or Break Your Deployment
-    The Scenario Picture a typical enterprise request: "We need to give 3,000 employees and contractors secure access to internal applications from any de
-    Link: https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-virtual-desktop-in-the-real-world-design-decisions-that/ba-p/4579775
+  ► From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production
+    Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how orga
+    Link: https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946
 
 [PAUSA]
 

@@ -1,7 +1,43 @@
 {
-  "lastUpdated": "2026-12-08T05:02:17.254511+00:00",
-  "totalArticles": 321,
+  "lastUpdated": "2026-12-08T18:25:09.645776+00:00",
+  "totalArticles": 323,
   "articles": [
+    {
+      "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+      "link": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
+      "published": "2026-12-08T14:34:28+00:00",
+      "summary": "Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent's own Entra identity, with no AI gateway and no API key. Every session gets its own sandbox and keeps its home folder. Tested end to end on December 3, 2026....",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Muzz Imam"
+    },
+    {
+      "title": "Which Azure VM should you run OpenFOAM on? A benchmark-backed guide",
+      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/which-azure-vm-should-you-run-openfoam-on-a-benchmark-backed/ba-p/4580265",
+      "published": "2026-12-08T09:48:42+00:00",
+      "summary": "The short version: HBv5 is the throughput leader at equal node count. On four nodes, tuned HBv5 runs delivered 2.21x the throughput of tuned HBv4 runs on the 350M case and 2.35x on the 568M case. Two HBv5 nodes beat four HBv4 nodes on the 350M case by 1.48x. HBv4 scales cleanly. With fixed...",
+      "blog": "High Performance Computing",
+      "blogId": "azurehighperformancecomputingblog",
+      "author": "Hugo_Meiland"
+    },
+    {
+      "title": "Azure Elastic SAN Next Generation public preview: Mission-critical performance & cloud-native scale",
+      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/azure-elastic-san-next-generation-public-preview-mission/ba-p/4573949",
+      "published": "2026-12-08T01:06:37+00:00",
+      "summary": "Mission-critical workloads such as I/O intensive transactional databases demand consistent high performance and predictable low latency. Cloud-native platforms running stateful applications, vector databases, and fast-growing fleets of AI agent environments need persistent storage that can scale...",
+      "blog": "Azure Storage",
+      "blogId": "azurestorageblog",
+      "author": "Kiran_Cherukuwada"
+    },
+    {
+      "title": "Update Azure Static Web Apps managed Functions v3 to Functions v4",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/update-azure-static-web-apps-managed-functions-v3-to-functions/ba-p/4580100",
+      "published": "2026-12-08T00:28:07+00:00",
+      "summary": "Azure Functions runtime v3 is a retired runtime. Azure Static Web Apps using Managed Functions APIs that still use Functions v3 should update to Functions v4. To avoid service disruption, migrate your app to the v4 runtime. Recommended action 1. Review the migration guidance to Migrate apps from...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "jeffmartinez"
+    },
     {
       "title": "Check This Out! (CTO!) Guide (December 2026)",
       "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/check-this-out-cto-guide-december-2026/ba-p/4580099",
@@ -19,6 +55,15 @@
       "blog": "Azure AI Foundry",
       "blogId": "azure-ai-foundry-blog",
       "author": "paggarwal"
+    },
+    {
+      "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
+      "published": "2026-12-07T21:53:34+00:00",
+      "summary": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Yagneswari"
     },
     {
       "title": "Hosted agents on your own AKS cluster, in public preview",
@@ -1155,15 +1200,6 @@
       "author": "Dhruv Malik"
     },
     {
-      "title": "Azure Elastic SAN Next Generation public preview: Mission-critical performance & cloud-native scale",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/azure-elastic-san-next-generation-public-preview-mission/ba-p/4573949",
-      "published": "2026-11-20T22:08:45+00:00",
-      "summary": "Mission-critical applications such as SAP HANA, Epic, and core transactional databases demand consistently high performance and predictable low latency. Cloud-native platforms running stateful applications, vector databases, and fast-growing fleets of AI agent environments need persistent storage...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "Kiran_Cherukuwada"
-    },
-    {
       "title": "Advancing confidential computing with Intel TDX: more performance, more resiliency",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/advancing-confidential-computing-with-intel-tdx-more-performance/ba-p/4572307",
       "published": "2026-11-20T20:42:21+00:00",
@@ -1542,15 +1578,6 @@
       "author": "Rong Lu"
     },
     {
-      "title": "What’s new in Foundry Agent Service at Ignite 2026",
-      "link": "https://devblogs.microsoft.com/foundry/whats-new-in-foundry-agent-service-at-ignite-2026/",
-      "published": "2026-11-18T17:00:28+00:00",
-      "summary": "Your customers don’t judge agents by how well they demo. They judge them by whether the work gets done: the case resolved, the report delivered, the follow-up sent. That takes more than a model. It takes the right context and tools, a runtime that holds up under real demand, and a way to keep...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Jeff"
-    },
-    {
       "title": "Shrinking the trusted computing base for sensitive cloud workloads",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/shrinking-the-trusted-computing-base-for-sensitive-cloud/ba-p/4573926",
       "published": "2026-11-18T17:00:03+00:00",
@@ -1648,15 +1675,6 @@
       "blog": "Integrations on Azure",
       "blogId": "integrationsonazureblog",
       "author": "KrrishM"
-    },
-    {
-      "title": "Managed connectors in Azure Functions are now generally available",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/managed-connectors-in-azure-functions-are-now-generally/ba-p/4574143",
-      "published": "2026-11-18T03:33:40+00:00",
-      "summary": "Today, we're announcing the general availability of managed connectors in Azure Functions, bringing managed connectivity to business systems directly into Azure Function apps and hosted skills. Modern applications rarely operate within a single system. Whether you're processing documents from...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "lily-ma"
     },
     {
       "title": "What's new with Sovereign Private Cloud at Microsoft Ignite 2026",
