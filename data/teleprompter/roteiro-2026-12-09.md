@@ -8,8 +8,57 @@ E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
 Hoje é dia 09/12/2026.
-Temos 9 atualizações para cobrir.
+Temos 10 atualizações para cobrir.
 Vamos direto ao ponto.
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Aspire Blog]
+
+  ► Aspire skills are now an agent plugin
+    In Aspire 17.0, aspire agent init registers an Aspire plugin in your coding agent's settings instead of copying skill files into your repo. Your agent
+    Link: https://devblogs.microsoft.com/aspire/aspire-agent-skills-plugins/
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Azure AI Foundry]
+
+  ► RL infrastructure in Foundry: own your intelligence
+    Your business data can help you adapt open-weight and other supported models into specialized models your team owns and deploys for your domain tasks 
+    Link: https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/rl-infrastructure-in-foundry-own-your-intelligence/ba-p/4580110
+
+  ► Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings
+    From the Chat Window to the Meeting Room Meetings are essential to how organization share information and make decisions. Some are strategic, while ot
+    Link: https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/bringing-ai-agents-with-lifelike-avatars-and-natural-voices-into/ba-p/4578035
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Apps on Azure]
+
+  ► Taking Azure SRE Agent beyond ServiceNow incidents
+    The “Can it do this?” question “Azure SRE Agent is great at investigating incidents, can it also help me with …?”. This is a common theme we’ve heard 
+    Link: https://techcommunity.microsoft.com/t5/apps-on-azure-blog/taking-azure-sre-agent-beyond-servicenow-incidents/ba-p/4580457
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Azure Dev Community]
+
+  ► Resolve GitHub EMU Username Conflicts with Microsoft Entra ID
+    GitHub Enterprise Managed Users (EMU) has become the default choice for many enterprises that want their developer identities to be fully governed by 
+    Link: https://techcommunity.microsoft.com/t5/microsoft-developer-community/resolve-github-emu-username-conflicts-with-microsoft-entra-id/ba-p/4576284
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Azure Compute]
+
+  ► Public Preview: Azure Artifact Validation Service – Self-Serve Validation for VM Images
+    Azure Compute Blog · ~3 min read Today, we're excited to announce the preview of Azure Artifact Validation Service, a validation service to easily all
+    Link: https://techcommunity.microsoft.com/t5/azure-compute-blog/public-preview-azure-artifact-validation-service-self-serve/ba-p/4573178
+
 [PAUSA]
 
 ----------------------------------------
@@ -22,69 +71,29 @@ Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
+[BLOCO: App Service Builder Blog]
+
+  ► Get started with Azure App Platform and App Service Builder
+    Use the Azure App Platform canvas in the GitHub Copilot app to take a Vite site or a Python chat app from a starter template to Azure.
+    Link: https://builder.appservice.azure.com/blog/posts/start-with-azure-app-platform.html
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Integrations on Azure]
+
+  ► Announcing managed identity authentication for external Redis cache in Azure API Management
+    We are excited to announce support for managed identity authentication for Azure Managed Redis in Azure API Management (APIM), enabling customers to s
+    Link: https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-managed-identity-authentication-for-external-redis/ba-p/4580414
+
+[PAUSA]
+
+----------------------------------------
 [BLOCO: Azure Network Security]
 
   ► Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations
     Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affec
     Link: https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-142748-upgrade-guidance-and-azure-waf/ba-p/4580359
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Architecture]
-
-  ► Path to Production for Agents: A Practical Framework for Scaling AI Agents with Confidence
-    Across every industry, I am seeing the same pattern: teams can build impressive AI agent pilots quickly, but many struggle to operationalize those age
-    Link: https://techcommunity.microsoft.com/t5/azure-architecture-blog/path-to-production-for-agents-a-practical-framework-for-scaling/ba-p/4578678
-
-  ► From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production
-    Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how orga
-    Link: https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Arc]
-
-  ► Episode 3: Extended Security Updates for Windows Server 2016 with Azure Arc | The Azure Arc Check-In
-    Once a month the Azure Arc team will release an episode covering a variety of topics. To request a topic or view additional episodes, please visit: ak
-    Link: https://techcommunity.microsoft.com/t5/azure-arc-blog/episode-3-extended-security-updates-for-windows-server-2016-with/ba-p/4578839
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Microsoft Foundry Blog]
-
-  ► Foundry hosted agents: run coding harnesses like OpenCode and Pi
-    Run an open-source coding harness such as OpenCode or Pi as a Microsoft Foundry hosted agent, calling Foundry models directly with the agent's own Ent
-    Link: https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Infrastructure]
-
-  ► How I use GitHub Spec Kit to design Azure Terraform modules: from spec to a tested module factory
-    A step-by-step guide with a worked example, the checks that caught real bugs, and the release gate I use before any module ships. Most cloud engineers
-    Link: https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/how-i-use-github-spec-kit-to-design-azure-terraform-modules-from/ba-p/4579963
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Dev Community]
-
-  ► Across tenant boundaries: Agent collaboration with A2A and OAuth
-    An agent doesn't always live in the tenant that needs it. In this proof of concept, we connected two Microsoft Foundry agents across that boundary usi
-    Link: https://techcommunity.microsoft.com/t5/microsoft-developer-community/across-tenant-boundaries-agent-collaboration-with-a2a-and-oauth/ba-p/4578623
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: High Performance Computing]
-
-  ► Which Azure VM should you run OpenFOAM on? A benchmark-backed guide
-    The short version: HBv5 is the throughput leader at equal node count. On four nodes, tuned HBv5 runs delivered 2.21x the throughput of tuned HBv4 runs
-    Link: https://techcommunity.microsoft.com/t5/azure-high-performance-computing/which-azure-vm-should-you-run-openfoam-on-a-benchmark-backed/ba-p/4580265
 
 [PAUSA]
 

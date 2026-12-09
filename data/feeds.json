@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-09T04:48:25.524799+00:00",
-  "totalArticles": 326,
+  "lastUpdated": "2026-12-09T20:58:05.052890+00:00",
+  "totalArticles": 327,
   "articles": [
+    {
+      "title": "Aspire skills are now an agent plugin",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-agent-skills-plugins/",
+      "published": "2026-12-09T20:22:26+00:00",
+      "summary": "In Aspire 17.0, aspire agent init registers an Aspire plugin in your coding agent's settings instead of copying skill files into your repo. Your agent gets skill updates through its normal plugin updates, and your team can add its own plugins. The post Aspire skills are now an agent plugin appeared...",
+      "blog": "Aspire Blog",
+      "blogId": "aspireblog",
+      "author": "Ella Hathaway"
+    },
+    {
+      "title": "RL infrastructure in Foundry: own your intelligence",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/rl-infrastructure-in-foundry-own-your-intelligence/ba-p/4580110",
+      "published": "2026-12-09T15:00:00+00:00",
+      "summary": "Your business data can help you adapt open-weight and other supported models into specialized models your team owns and deploys for your domain tasks and agents. The challenge is turning that data into measurable improvements: better task outcomes, more reliable tool use, or lower inference cost...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "Sujit_Kamireddy"
+    },
+    {
+      "title": "Taking Azure SRE Agent beyond ServiceNow incidents",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/taking-azure-sre-agent-beyond-servicenow-incidents/ba-p/4580457",
+      "published": "2026-12-09T06:50:30+00:00",
+      "summary": "The “Can it do this?” question “Azure SRE Agent is great at investigating incidents, can it also help me with …?”. This is a common theme we’ve heard from customers and field engineers alike when they connect the agent to ServiceNow. Investigating incidents, identifying root cause and mitigating...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "NazeefMallick"
+    },
+    {
+      "title": "Resolve GitHub EMU Username Conflicts with Microsoft Entra ID",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/resolve-github-emu-username-conflicts-with-microsoft-entra-id/ba-p/4576284",
+      "published": "2026-12-09T05:30:00+00:00",
+      "summary": "GitHub Enterprise Managed Users (EMU) has become the default choice for many enterprises that want their developer identities to be fully governed by Microsoft Entra ID. Users are created, updated and deprovisioned through SCIM, and nobody has to manage a separate set of GitHub identities. It works...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "shishirgarde"
+    },
+    {
+      "title": "Public Preview: Azure Artifact Validation Service – Self-Serve Validation for VM Images",
+      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/public-preview-azure-artifact-validation-service-self-serve/ba-p/4573178",
+      "published": "2026-12-09T01:15:27+00:00",
+      "summary": "Azure Compute Blog · ~3 min read Today, we're excited to announce the preview of Azure Artifact Validation Service, a validation service to easily allow you to test your VM images for security and quality issues before deploying them on Azure. With this new service, VM image publishers and...",
+      "blog": "Azure Compute",
+      "blogId": "azurecompute",
+      "author": "vishalv06"
+    },
     {
       "title": "December patches for Azure DevOps Server",
       "link": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
@@ -12,13 +57,49 @@
       "author": "Gloridel Morales"
     },
     {
+      "title": "Get started with Azure App Platform and App Service Builder",
+      "summary": "Use the Azure App Platform canvas in the GitHub Copilot app to take a Vite site or a Python chat app from a starter template to Azure.",
+      "blog": "App Service Builder Blog",
+      "blogId": "appservicebuilderblog",
+      "author": "",
+      "link": "https://builder.appservice.azure.com/blog/posts/start-with-azure-app-platform.html",
+      "published": "2026-12-09T00:00:00+00:00"
+    },
+    {
+      "title": "Announcing managed identity authentication for external Redis cache in Azure API Management",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-managed-identity-authentication-for-external-redis/ba-p/4580414",
+      "published": "2026-12-08T22:47:42+00:00",
+      "summary": "We are excited to announce support for managed identity authentication for Azure Managed Redis in Azure API Management (APIM), enabling customers to securely connect to their external Redis cache using Microsoft Entra ID without managing access keys. This capability simplifies cache authentication,...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "Sreekanth_Thirthala"
+    },
+    {
+      "title": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/bringing-ai-agents-with-lifelike-avatars-and-natural-voices-into/ba-p/4578035",
+      "published": "2026-12-08T22:29:35+00:00",
+      "summary": "From the Chat Window to the Meeting Room Meetings are essential to how organization share information and make decisions. Some are strategic, while others are routine, such as product walkthroughs and recurring status updates. Routine meetings take up the time of subject-matter expert, often to...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "mhadiputro"
+    },
+    {
       "title": "Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations",
       "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-142748-upgrade-guidance-and-azure-waf/ba-p/4580359",
-      "published": "2026-12-08T19:04:47+00:00",
+      "published": "2026-12-08T21:20:05+00:00",
       "summary": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject...",
       "blog": "Azure Network Security",
       "blogId": "azurenetworksecurityblog",
       "author": "saikishor"
+    },
+    {
+      "title": "Web Grounding for Enterprises",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/web-grounding-for-enterprises/ba-p/4578442",
+      "published": "2026-12-08T18:00:00+00:00",
+      "summary": "In my earlier post, Getting Results with AI Agents + Bing Grounding, I explored how an agent can turn web searches into a summarized answer with source citations. Microsoft Web IQ gives us another way to bring current information into AI applications, with direct access to structured grounding...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "jakeatmsft"
     },
     {
       "title": "Path to Production for Agents: A Practical Framework for Scaling AI Agents with Confidence",
@@ -37,6 +118,15 @@
       "blog": "Azure Architecture",
       "blogId": "azurearchitectureblog",
       "author": "Yagneswari"
+    },
+    {
+      "title": "Search, Wrap, Fetch: Three Ways to Connect an Agent to the Web",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/search-wrap-fetch-three-ways-to-connect-an-agent-to-the-web/ba-p/4578897",
+      "published": "2026-12-08T17:00:00+00:00",
+      "summary": "Introduction Sooner or later, most agents need the internet. They need today's news, the latest product docs or a regulator's newest guidance. In Microsoft Foundry there's more than one way to give an agent that access. Web IQ, Foundry Web search and the harness Web tool all \"go to the web,\" but...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "OlivierB123"
     },
     {
       "title": "Episode 3: Extended Security Updates for Windows Server 2016 with Azure Arc | The Azure Arc Check-In",
@@ -289,15 +379,6 @@
       "blog": "Visual Studio Blog",
       "blogId": "visualstudio",
       "author": "James Rempt"
-    },
-    {
-      "title": "Bringing AI Agents with Lifelike Avatars and Natural Voices into Microsoft Teams Meetings",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/bringing-ai-agents-with-lifelike-avatars-and-natural-voices-into/ba-p/4578035",
-      "published": "2026-12-03T19:59:27+00:00",
-      "summary": "From the Chat Window to the Meeting Room Meetings are essential to how organization share information and make decisions. Some are strategic, while others are routine, such as product walkthroughs and recurring status updates. Routine meetings take up the time of subject-matter expert, often to...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "mhadiputro"
     },
     {
       "title": "Databases on confidential computing: the foundation for sovereign AI",
@@ -1074,15 +1155,6 @@
       "author": "Shree_Divya_M_V"
     },
     {
-      "title": "Run models and agents on your own Kubernetes clusters: AKS at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/run-models-and-agents-on-your-own-kubernetes-clusters-aks-at/ba-p/4573912",
-      "published": "2026-11-23T21:52:07+00:00",
-      "summary": "At Microsoft Ignite 2026 this week, we're introducing AKS AI Manager for Foundry, which lets you deploy open-weight models and Foundry hosted agents from Microsoft Foundry onto Azure Kubernetes Service (AKS) clusters you already run. Developers stay in the Foundry workflow they know, and platform...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "coryskimming"
-    },
-    {
       "title": "Agentic Autofix for GitHub Advanced Security for Azure DevOps is in public preview",
       "link": "https://devblogs.microsoft.com/devops/agentic-autofix-for-advanced-security-for-azure-devops-public-preview/",
       "published": "2026-11-23T20:21:42+00:00",
@@ -1335,15 +1407,6 @@
       "author": "Gapandey"
     },
     {
-      "title": "FinOps in Microsoft Foundry: see your token spend, hit your quality bar for less, and set limits",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/finops-in-microsoft-foundry-see-your-token-spend-hit-your/ba-p/4570010",
-      "published": "2026-11-19T21:57:16+00:00",
-      "summary": "Co-authored by Avinav Jami and Bhuwan Sahni An end-to-end walkthrough of FinOps for AI in Microsoft Foundry: plan what an agent should cost, see where the spend goes, find out why it changed, hit your quality bar for less, and set limits. Most AI agents reach production the same way. A proof of...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "Kosti"
-    },
-    {
       "title": "Live technical training, wherever you are: A VSLive! benefit for Visual Studio subscribers",
       "link": "https://devblogs.microsoft.com/visualstudio/live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers/",
       "published": "2026-11-19T21:30:48+00:00",
@@ -1515,15 +1578,6 @@
       "author": "Pamela_Fox"
     },
     {
-      "title": "External agents in Microsoft Foundry are now generally available",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/external-agents-in-microsoft-foundry-are-now-generally-available/ba-p/4572630",
-      "published": "2026-11-18T22:16:07+00:00",
-      "summary": "Built your agent somewhere else? Foundry can still help you measure and improve it. External agents in Microsoft Foundry are now generally available. If your agent runs outside Foundry and sends OpenTelemetry traces to Application Insights, you can register it in Foundry and use those traces to...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "aprilk"
-    },
-    {
       "title": "Foundry IQ: now managed for you in every Foundry project",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-iq-now-managed-for-you-in-every-foundry-project/ba-p/4573316",
       "published": "2026-11-18T21:07:29+00:00",
@@ -1576,15 +1630,6 @@
       "blog": "Azure Infrastructure",
       "blogId": "azureinfrastructureblog",
       "author": "Brendan Burns"
-    },
-    {
-      "title": "Observe and improve agents built outside Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/observe-and-improve-agents-built-outside-foundry/ba-p/4574508",
-      "published": "2026-11-18T19:34:54+00:00",
-      "summary": "External agents in Microsoft Foundry are now generally available. If your agent runs outside Foundry and sends OpenTelemetry traces to Application Insights, you can register it in Foundry and use its traces to observe and evaluate it. You don't have to move or rebuild the agent. External agent...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "katelynrothney"
     },
     {
       "title": "Announcing HL7 General Availability and MLLP Connector Public Preview in Azure Logic Apps",
@@ -2163,15 +2208,6 @@
       "author": "Sandeep-Raichura"
     },
     {
-      "title": "Public Preview: Azure Artifact Validation – Self-Serve Validation for VM Images",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/public-preview-azure-artifact-validation-self-serve-validation/ba-p/4573178",
-      "published": "2026-11-17T20:00:00+00:00",
-      "summary": "Azure Compute Blog · ~3 min read We're excited to announce the public preview of Azure Platform Validation. With this new service, VM image publishers and enterprise platform teams can run Azure's certification-grade quality and security checks on their images in their own Azure subscriptions, at...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "vishalv06"
-    },
-    {
       "title": "Introducing Azure Baseline Security Mode: A simpler path to secure-by-default Azure environments",
       "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/introducing-azure-baseline-security-mode-a-simpler-path-to/ba-p/4573056",
       "published": "2026-11-17T20:00:00+00:00",
@@ -2242,15 +2278,6 @@
       "blog": "Integrations on Azure",
       "blogId": "integrationsonazureblog",
       "author": "Sreekanth_Thirthala"
-    },
-    {
-      "title": "Connector Namespace is generally available:",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/connector-namespace-is-generally-available/ba-p/4573019",
-      "published": "2026-11-17T19:00:00+00:00",
-      "summary": "A connector namespace is one Azure resource that hosts connections, triggers, connector operations, and MCP server configurations. You create a connection once, then use it from Azure Functions, Foundry agents, Azure Container Apps sandboxes, or your own app. Same 1,400+ connectors you know from...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "WSilveira"
     },
     {
       "title": "Announcing the Configuration Manager connector for Azure Arc (preview)",
@@ -2538,7 +2565,7 @@
       "summary": "Today, we are announcing the public preview of the next generation of Azure CLI and Azure PowerShell: a shared command engine with new experiences for discovering commands, managing sign-in contexts and troubleshooting failures. Whether you are managing Azure resources from the terminal or...",
       "blog": "Azure Tools",
       "blogId": "azuretoolsblog",
-      "author": "AakashMSFT"
+      "author": "AakashBasavaraj"
     },
     {
       "title": "SqlPackage Deployment History and Fast Comparison Preview",
@@ -2917,24 +2944,6 @@
       "blog": "Visual Studio Blog",
       "blogId": "visualstudio",
       "author": "Dalia Abo Sheasha"
-    },
-    {
-      "title": "Granular control with scoped enforcement actions in Azure Policy for AKS",
-      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/granular-control-with-scoped-enforcement-actions-in-azure-policy/ba-p/4571773",
-      "published": "2026-11-09T18:34:10+00:00",
-      "summary": "Azure Policy for AKS now supports scoped enforcement actions. This feature allows you to define the enforcement action (deny, audit, or warn) with the enforcement point where that action is applied. With Validating Admission Policy (VAP) now generally available, customers gain a new enforcement...",
-      "blog": "Governance & Management",
-      "blogId": "azuregovernanceandmanagementblog",
-      "author": "stevenbucher"
-    },
-    {
-      "title": "Do AI coding agents care about SemVer?",
-      "link": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-care-about-semver/",
-      "published": "2026-11-09T16:01:03+00:00",
-      "summary": "We gave AI coding agents the same breaking upgrade twice. Labeled 2.0.0, Claude Sonnet 5.5 checked it in all 10 runs. Labeled 1.4.3, it checked in two and often left the app broken. Nearly 1,000 runs show which agents still read your version numbers, and what a patch label talks them out of.",
-      "blog": "Microsoft Developers Blog",
-      "blogId": "msdevblog",
-      "author": "Waldek Mastykarz"
     }
   ]
 }
