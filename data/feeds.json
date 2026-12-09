@@ -1,7 +1,52 @@
 {
-  "lastUpdated": "2026-12-08T18:25:09.645776+00:00",
-  "totalArticles": 323,
+  "lastUpdated": "2026-12-09T04:48:25.524799+00:00",
+  "totalArticles": 326,
   "articles": [
+    {
+      "title": "December patches for Azure DevOps Server",
+      "link": "https://devblogs.microsoft.com/devops/december-patches-for-azure-devops-server-4/",
+      "published": "2026-12-09T01:09:05+00:00",
+      "summary": "We are releasing new patches for our self‑hosted product, Azure DevOps Server. For the best and most secure product experience, customers should run the latest supported release of Azure DevOps Server and apply required updates within the published servicing timelines. Upgrading to a current...",
+      "blog": "Azure DevOps Blog",
+      "blogId": "azuredevops",
+      "author": "Gloridel Morales"
+    },
+    {
+      "title": "Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations",
+      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-142748-upgrade-guidance-and-azure-waf/ba-p/4580359",
+      "published": "2026-12-08T19:04:47+00:00",
+      "summary": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject...",
+      "blog": "Azure Network Security",
+      "blogId": "azurenetworksecurityblog",
+      "author": "saikishor"
+    },
+    {
+      "title": "Path to Production for Agents: A Practical Framework for Scaling AI Agents with Confidence",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/path-to-production-for-agents-a-practical-framework-for-scaling/ba-p/4578678",
+      "published": "2026-12-08T17:08:39+00:00",
+      "summary": "Across every industry, I am seeing the same pattern: teams can build impressive AI agent pilots quickly, but many struggle to operationalize those agents in production, at scale. Deploying one agent in production may be a cumbersome journey, but what about when you have many more agents in your...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "adbalasa"
+    },
+    {
+      "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
+      "published": "2026-12-08T17:08:14+00:00",
+      "summary": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Yagneswari"
+    },
+    {
+      "title": "Episode 3: Extended Security Updates for Windows Server 2016 with Azure Arc | The Azure Arc Check-In",
+      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/episode-3-extended-security-updates-for-windows-server-2016-with/ba-p/4578839",
+      "published": "2026-12-08T16:00:00+00:00",
+      "summary": "Once a month the Azure Arc team will release an episode covering a variety of topics. To request a topic or view additional episodes, please visit: aka.ms/the-azure-arc-check-in Scenario: Imagine your organization still runs Windows Server 2016 across on-premises datacenters and AWS. Windows Server...",
+      "blog": "Azure Arc",
+      "blogId": "azurearcblog",
+      "author": "Mason_Torres"
+    },
     {
       "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
       "link": "https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/",
@@ -12,6 +57,24 @@
       "author": "Muzz Imam"
     },
     {
+      "title": "How I use GitHub Spec Kit to design Azure Terraform modules: from spec to a tested module factory",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/how-i-use-github-spec-kit-to-design-azure-terraform-modules-from/ba-p/4579963",
+      "published": "2026-12-08T10:41:24+00:00",
+      "summary": "A step-by-step guide with a worked example, the checks that caught real bugs, and the release gate I use before any module ships. Most cloud engineers know Terraform. Fewer have tried Spec Kit, the tool that most improved how I build Terraform with AI. So I'll start there. What is Spec Kit? You...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "VenuPentyala"
+    },
+    {
+      "title": "Across tenant boundaries: Agent collaboration with A2A and OAuth",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/across-tenant-boundaries-agent-collaboration-with-a2a-and-oauth/ba-p/4578623",
+      "published": "2026-12-08T10:26:03+00:00",
+      "summary": "An agent doesn't always live in the tenant that needs it. In this proof of concept, we connected two Microsoft Foundry agents across that boundary using Agent2Agent (A2A) and OAuth. The remote call worked, but the access decisions around it were just as important. The specialist already had its...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "pranav_pratik"
+    },
+    {
       "title": "Which Azure VM should you run OpenFOAM on? A benchmark-backed guide",
       "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/which-azure-vm-should-you-run-openfoam-on-a-benchmark-backed/ba-p/4580265",
       "published": "2026-12-08T09:48:42+00:00",
@@ -19,6 +82,24 @@
       "blog": "High Performance Computing",
       "blogId": "azurehighperformancecomputingblog",
       "author": "Hugo_Meiland"
+    },
+    {
+      "title": "How to Troubleshoot Azure Functions Blob Trigger Issues",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/how-to-troubleshoot-azure-functions-blob-trigger-issues/ba-p/4579887",
+      "published": "2026-12-08T03:21:45+00:00",
+      "summary": "Overview Azure Functions Blob Trigger allows you to execute a function automatically when a new or updated blob is detected in an Azure Storage container. It is one of the most widely used triggers in event-driven architectures — powering file processing pipelines, image transformations, data...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "vikasgupta5"
+    },
+    {
+      "title": "Azure SRE Agent works for hybrid (on-premises) environments",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-works-for-hybrid-on-premises-environments/ba-p/4580108",
+      "published": "2026-12-08T01:56:27+00:00",
+      "summary": "Introduction In the last few months, we’ve spent a lot of time talking with customers. What we have learnt is that many customers are either migrating to the cloud or maintaining their on-premises assets that they need to manage, and they wonder if Azure SRE Agent can be used only for Azure. Simply...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "MichimuneKohno"
     },
     {
       "title": "Azure Elastic SAN Next Generation public preview: Mission-critical performance & cloud-native scale",
@@ -55,15 +136,6 @@
       "blog": "Azure AI Foundry",
       "blogId": "azure-ai-foundry-blog",
       "author": "paggarwal"
-    },
-    {
-      "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
-      "published": "2026-12-07T21:53:34+00:00",
-      "summary": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Yagneswari"
     },
     {
       "title": "Hosted agents on your own AKS cluster, in public preview",
@@ -1542,15 +1614,6 @@
       "author": "ArpitaChatterjee"
     },
     {
-      "title": "Public preview: OS-level dependency support via containers for Azure Functions Flex Consumption",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/public-preview-os-level-dependency-support-via-containers-for/ba-p/4572085",
-      "published": "2026-11-18T17:54:00+00:00",
-      "summary": "Your function needs Chromium to generate a PDF. Or GnuPG to encrypt data. Or a native Linux library that isn’t available in the managed execution environment. Until now, an OS-level dependency could require redesigning the application, moving part of the workload to another service, or selecting...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "madhurabharadwaj"
-    },
-    {
       "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries",
       "link": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/",
       "published": "2026-11-18T17:00:54+00:00",
@@ -2143,15 +2206,6 @@
       "blog": "Azure Infrastructure",
       "blogId": "azureinfrastructureblog",
       "author": "pangn"
-    },
-    {
-      "title": "Separating Compute in Azure Functions: Building for Scale, efficiency, and reliability.",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/separating-compute-in-azure-functions-building-for-scale/ba-p/4573977",
-      "published": "2026-11-17T19:36:35+00:00",
-      "summary": "As customers bring new workloads to Azure Functions, we continue to evolve the runtime to support them securely and at scale. Compute Separation is part of that work. We're revisiting how the host and language workers are deployed and managed to improve efficiency and reliability, and to enable new...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Fabio Cavalcante"
     },
     {
       "title": "Quick Attach Detach Limited Preview: Bringing faster, more resilient storage mobility",
@@ -2881,33 +2935,6 @@
       "blog": "Microsoft Developers Blog",
       "blogId": "msdevblog",
       "author": "Waldek Mastykarz"
-    },
-    {
-      "title": "From Files to Insights: Building a Medallion Architecture with Microsoft Fabric",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/from-files-to-insights-building-a-medallion-architecture-with/ba-p/4571519",
-      "published": "2026-11-09T03:36:14+00:00",
-      "summary": "Organizations often receive critical business data through files, spreadsheets, and SharePoint, but turning that information into trusted, analytics-ready insights can quickly become complex. Microsoft Fabric simplifies this journey by bringing ingestion, transformation, governance, and analytics...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil"
-    },
-    {
-      "title": "Flat and overlapping networks in Application Network",
-      "link": "https://blog.aks.azure.com/2026/11/09/appnet-network-names",
-      "published": "2026-11-09T00:00:00+00:00",
-      "summary": "Learn how Azure Kubernetes Application Network connects AKS clusters across flat and overlapping pod networks, and why network names do not create reachability.",
-      "blog": "AKS Blog",
-      "blogId": "aksblog",
-      "author": "Microsoft"
-    },
-    {
-      "title": "Build the platform, not the plumbing, on AKS",
-      "link": "https://blog.aks.azure.com/2026/11/09/build-the-platform-not-the-plumbing",
-      "published": "2026-11-09T00:00:00+00:00",
-      "summary": "Why platform engineers should build internal developer platforms on AKS: let Azure run the undifferentiated work so your team can own the developer contract.",
-      "blog": "AKS Blog",
-      "blogId": "aksblog",
-      "author": "Microsoft"
     }
   ]
 }
