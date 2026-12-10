@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-09T20:58:05.052890+00:00",
-  "totalArticles": 327,
+  "lastUpdated": "2026-12-10T10:25:26.674834+00:00",
+  "totalArticles": 329,
   "articles": [
+    {
+      "title": "Web IQ Auto: From complex questions to cited evidence",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/web-iq-auto-from-complex-questions-to-cited-evidence/ba-p/4580111",
+      "published": "2026-12-10T05:30:00+00:00",
+      "summary": "Building a grounded agent requires more than connecting it to a web search tool. For complex user queries, developers must break down open-ended requests into multiple queries, choose the right web sources per query, coordinate retrieval across multiple web sources, select relevant evidence and...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "JayanthJanardhan"
+    },
+    {
+      "title": "Isolating AI agent code execution with Azure Container Apps sandboxes and Azure Kubernetes Service",
+      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/isolating-ai-agent-code-execution-with-azure-container-apps/ba-p/4580819",
+      "published": "2026-12-10T03:57:41+00:00",
+      "summary": "AI coding agents don't just generate text. They clone repositories, install dependencies, edit files and run tests. That makes the place where the agent's code runs one of the most important security and reliability decisions in your design. This post walks through a pattern that keeps the agent's...",
+      "blog": "Core Infrastructure & Security",
+      "blogId": "coreinfrastructureandsecurityblog",
+      "author": "jianshn"
+    },
+    {
+      "title": "Advanced Azure Local course",
+      "link": "https://techcommunity.microsoft.com/t5/itops-talk-blog/advanced-azure-local-course/ba-p/4580747",
+      "published": "2026-12-09T20:27:30+00:00",
+      "summary": "Linked here are the chapters in the 10 module advanced Azure Local course I authored in late 2026, available for free on Microsoft's AI Skills Navigator platform. The course takes you through understanding how to: Plan and scope out your Azure Local deployment and hardware How to design and manage...",
+      "blog": "ITOpsTalk",
+      "blogId": "itopstalkblog",
+      "author": "OrinThomas"
+    },
     {
       "title": "Aspire skills are now an agent plugin",
       "link": "https://devblogs.microsoft.com/aspire/aspire-agent-skills-plugins/",
@@ -14,11 +41,20 @@
     {
       "title": "RL infrastructure in Foundry: own your intelligence",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/rl-infrastructure-in-foundry-own-your-intelligence/ba-p/4580110",
-      "published": "2026-12-09T15:00:00+00:00",
+      "published": "2026-12-09T18:02:49+00:00",
       "summary": "Your business data can help you adapt open-weight and other supported models into specialized models your team owns and deploys for your domain tasks and agents. The challenge is turning that data into measurable improvements: better task outcomes, more reliable tool use, or lower inference cost...",
       "blog": "Azure AI Foundry",
       "blogId": "azure-ai-foundry-blog",
       "author": "Sujit_Kamireddy"
+    },
+    {
+      "title": "Azure SRE Agent works for hybrid (on-premises) environments",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-works-for-hybrid-on-premises-environments/ba-p/4580108",
+      "published": "2026-12-09T17:40:09+00:00",
+      "summary": "Introduction In the last few months, we’ve spent a lot of time talking with customers. What we have learnt is that many customers are either migrating to the cloud or maintaining their on-premises assets that they need to manage, and they wonder if Azure SRE Agent can be used only for Azure. Simply...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "MichimuneKohno"
     },
     {
       "title": "Taking Azure SRE Agent beyond ServiceNow incidents",
@@ -181,15 +217,6 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "vikasgupta5"
-    },
-    {
-      "title": "Azure SRE Agent works for hybrid (on-premises) environments",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-works-for-hybrid-on-premises-environments/ba-p/4580108",
-      "published": "2026-12-08T01:56:27+00:00",
-      "summary": "Introduction In the last few months, we’ve spent a lot of time talking with customers. What we have learnt is that many customers are either migrating to the cloud or maintaining their on-premises assets that they need to manage, and they wonder if Azure SRE Agent can be used only for Azure. Simply...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "MichimuneKohno"
     },
     {
       "title": "Azure Elastic SAN Next Generation public preview: Mission-critical performance & cloud-native scale",
@@ -2935,15 +2962,6 @@
       "blog": "Linux & Open Source",
       "blogId": "linuxandopensourceblog",
       "author": "FloraTaagen"
-    },
-    {
-      "title": "Copilot in Visual Studio Just Got a Major Upgrade",
-      "link": "https://devblogs.microsoft.com/visualstudio/copilot-in-visual-studio-just-got-a-major-upgrade/",
-      "published": "2026-11-10T08:00:35+00:00",
-      "summary": "Copilot Chat in Visual Studio just got a new engine. Starting with Visual Studio 2026 version 18.12, it runs on the Microsoft Copilot SDK developed by GitHub, the same technology powering GitHub Copilot CLI, the GitHub Copilot app, and VS Code. It’s on by default, and it’s a major upgrade: same...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "Dalia Abo Sheasha"
     }
   ]
 }
