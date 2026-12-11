@@ -1,11 +1,65 @@
 {
-  "lastUpdated": "2026-12-11T05:53:35.568404+00:00",
-  "totalArticles": 330,
+  "lastUpdated": "2026-12-11T23:30:28.665045+00:00",
+  "totalArticles": 328,
   "articles": [
+    {
+      "title": "Announcing Public Preview of VM adaptive placement",
+      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
+      "published": "2026-12-11T22:17:04+00:00",
+      "summary": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available....",
+      "blog": "Azure Compute",
+      "blogId": "azurecompute",
+      "author": "LavanyaK"
+    },
+    {
+      "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
+      "link": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
+      "published": "2026-12-11T17:05:24+00:00",
+      "summary": "Trusted agents need trusted content. Azure Document Intelligence and Content Understanding gives your agents and apps a knowledge extraction system that reads every page reliably at scale, follows your schema, traces every value to its source and scores its own confidence. At Microsoft Ignite 2026,...",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Joshua"
+    },
+    {
+      "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
+      "published": "2026-12-11T16:56:01+00:00",
+      "summary": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial case for adoption. As...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Yagneswari"
+    },
+    {
+      "title": "Design an Adaptable Multi-Region Azure Platform",
+      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/design-an-adaptable-multi-region-azure-platform/ba-p/4566372",
+      "published": "2026-12-11T16:55:00+00:00",
+      "summary": "Many organizations build their Azure landing zones around a small, fixed set of regions: typically a primary region and a disaster recovery (DR) region, mirroring traditional datacenter and colocation design. That works while demand and placement requirements stay predictable. It becomes less...",
+      "blog": "Azure Architecture",
+      "blogId": "azurearchitectureblog",
+      "author": "Shweta_Rohilla"
+    },
+    {
+      "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
+      "link": "https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/",
+      "published": "2026-12-11T15:19:49+00:00",
+      "summary": "Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization policy previewed in that post has shipped, so administrators can now block PAT creation for everyone outside an allowlist. Global PATs are also being...",
+      "blog": "Azure DevOps Blog",
+      "blogId": "azuredevops",
+      "author": "Josef Sin"
+    },
+    {
+      "title": "Beyond RAG: Building a Governed Multi-Agent Support Assistant on Azure",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/beyond-rag-building-a-governed-multi-agent-support-assistant-on/ba-p/4575898",
+      "published": "2026-12-11T05:30:00+00:00",
+      "summary": "Support engineers rarely lack information. More often, the information is scattered across wiki pages, runbooks, configuration tables, and live telemetry. Finding the right page is only the beginning: the engineer still needs to interpret it, identify missing context, and distinguish a documented...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "risthakur1213"
+    },
     {
       "title": "Your SRE Agent just joined Microsoft Teams",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/your-sre-agent-just-joined-microsoft-teams/ba-p/4579186",
-      "published": "2026-12-11T00:28:30+00:00",
+      "published": "2026-12-11T03:02:49+00:00",
       "summary": "We're happy to announce that Azure SRE Agent now works natively in Microsoft Teams! On-call work already happens in Teams. That's where incidents get discussed and where new engineers ask how things work. Now your agent is right there with you, with its own name, its own avatar and a chat you can...",
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
@@ -91,6 +145,15 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "tamirdresher"
+    },
+    {
+      "title": "Web IQ Auto: From complex questions to cited evidence",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/web-iq-auto-from-complex-questions-to-cited-evidence/ba-p/4580111",
+      "published": "2026-12-10T05:30:00+00:00",
+      "summary": "Building a grounded agent requires more than connecting it to a web search tool. For complex user queries, developers must break down open-ended requests into multiple queries, choose the right web sources per query, coordinate retrieval across multiple web sources, select relevant evidence and...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "JayanthJanardhan"
     },
     {
       "title": "Isolating AI agent code execution with Azure Container Apps sandboxes and Azure Kubernetes Service",
@@ -217,15 +280,6 @@
       "blog": "Azure Architecture",
       "blogId": "azurearchitectureblog",
       "author": "adbalasa"
-    },
-    {
-      "title": "From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946",
-      "published": "2026-12-08T17:08:14+00:00",
-      "summary": "Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework: From Pilot to Payback, I explored how organizations can evaluate AI agent investments, identify high-impact use cases, understand cost drivers, quantify business value, and build a financial...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Yagneswari"
     },
     {
       "title": "Search, Wrap, Fetch: Three Ways to Connect an Agent to the Web",
@@ -946,15 +1000,6 @@
       "author": "",
       "link": "https://builder.appservice.azure.com/blog/posts/introducing-connections.html",
       "published": "2026-11-29T00:00:00+00:00"
-    },
-    {
-      "title": "The Model Isn’t the Boss: An Azure Architecture for Accountable AI Agents",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/the-model-isn-t-the-boss-an-azure-architecture-for-accountable/ba-p/4571335",
-      "published": "2026-11-28T11:09:22+00:00",
-      "summary": "Imagine a housing organization that maintains several thousand rented homes. Tenants report repairs through a website, an app, a phone line or a support worker who completes the form with them, and many reports include a photo. Asset history, approved repair guidance, contractor availability and...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Jiri Binko"
     },
     {
       "title": "Get started with App Service Builder: An Agentic Thinking conversation",
@@ -1767,15 +1812,6 @@
       "author": "Nandini Muralidharan, Abhinav Premsekhar"
     },
     {
-      "title": "The Foundry Dev Pack is here: build Foundry agents your way",
-      "link": "https://devblogs.microsoft.com/foundry/the-foundry-dev-pack-is-here-build-foundry-agents-your-way/",
-      "published": "2026-11-18T17:00:39+00:00",
-      "summary": "Your next agent can start wherever you like to build: in your editor, at the terminal, or with your favorite coding agent. At Microsoft Ignite, we’re making that first step easier: the Foundry Dev Pack (aka.ms/foundrydevpack) is now generally available, bringing the Microsoft Foundry developer...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Rong Lu"
-    },
-    {
       "title": "Shrinking the trusted computing base for sensitive cloud workloads",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/shrinking-the-trusted-computing-base-for-sensitive-cloud/ba-p/4573926",
       "published": "2026-11-18T17:00:03+00:00",
@@ -2251,15 +2287,6 @@
       "blog": "Azure Compute",
       "blogId": "azurecompute",
       "author": "Kazasriram"
-    },
-    {
-      "title": "Announcing Public Preview of VM adaptive placement",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
-      "published": "2026-11-17T20:00:00+00:00",
-      "summary": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available....",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "LavanyaK"
     },
     {
       "title": "Zone resilience for Azure VMs",
@@ -2926,51 +2953,6 @@
       "blog": "Confidential Computing",
       "blogId": "azureconfidentialcomputingblog",
       "author": "EllaHassan_MSFT"
-    },
-    {
-      "title": "Resources for the SQL AI Developer",
-      "link": "https://devblogs.microsoft.com/azure-sql/dp-800-sql-ai-certification/",
-      "published": "2026-11-11T22:48:44+00:00",
-      "summary": "I see three agentic stories shaping SQL’s future. Here’s how DP-800 connects the pieces and helps you build the skills to put SQL’s AI capabilities to work. The post Resources for the SQL AI Developer appeared first on Azure SQL Dev Corner.",
-      "blog": "Azure SQL Dev Corner",
-      "blogId": "azuresqlblog",
-      "author": "Jerry Nixon"
-    },
-    {
-      "title": "Microsoft Sentinel at Ignite 2026: what to see and where to start",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/microsoft-sentinel-at-ignite-2026-what-to-see-and-where-to-start/ba-p/4572656",
-      "published": "2026-11-11T22:24:39+00:00",
-      "summary": "Agentic security is only as effective as the security data it can access. That is why Microsoft Sentinel is a core part of the integrated SOC (ISOC), where SIEM and XDR work together with Microsoft Defender. At Ignite 2026, November 17 to 20 in San Francisco and online, see how the pieces come...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "jevontan"
-    },
-    {
-      "title": "Bring Your Own Model is now generally available in Visual Studio",
-      "link": "https://devblogs.microsoft.com/visualstudio/bring-your-own-model-is-now-generally-available-in-visual-studio/",
-      "published": "2026-11-11T17:00:48+00:00",
-      "summary": "Whether your team hosts its own AI models, you have an API key from a model provider, or you want to experiment with a model running on your machine, Bring Your Own Model (BYOM) lets you use those models without leaving Visual Studio. BYOM is now generally available in Visual Studio 18.12. Since...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "Praveen Sethuraman"
-    },
-    {
-      "title": "Public preview: Auto scaling of ingestion limits in Azure Monitor workspace",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/public-preview-auto-scaling-of-ingestion-limits-in-azure-monitor/ba-p/4570377",
-      "published": "2026-11-11T16:00:00+00:00",
-      "summary": "If you run Azure Monitor Workspace at scale, you've probably had to request a higher ingestion limit at some point. A new service rolls out, a cluster scales out, or cardinality creeps up, and suddenly usage is close to your limit. Until now, the fix was a manual request, and you were at risk of...",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "sunayanasingh"
-    },
-    {
-      "title": "Azure NetApp Files: The Data Backbone for NVIDIA AI Model Training, Inference, and Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/azure-netapp-files-the-data-backbone-for-nvidia-ai-model/ba-p/4571839",
-      "published": "2026-11-11T11:12:28+00:00",
-      "summary": "Table of Contents Introduction Data Mobility Before Compute and AI Azure NetApp Files: Your Data Gateway to Advanced AI Services in Azure Where Azure NetApp Files meets the stack AI Domain-Specific Model Training with HPC Infrastructure Built to keep NVIDIA GPUs fed Short-Term Clones for Rapid...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "GeertVanTeylingen"
     }
   ]
 }
