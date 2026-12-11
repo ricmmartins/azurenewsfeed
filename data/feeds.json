@@ -1,15 +1,96 @@
 {
-  "lastUpdated": "2026-12-10T10:25:26.674834+00:00",
-  "totalArticles": 329,
+  "lastUpdated": "2026-12-11T05:53:35.568404+00:00",
+  "totalArticles": 330,
   "articles": [
     {
-      "title": "Web IQ Auto: From complex questions to cited evidence",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/web-iq-auto-from-complex-questions-to-cited-evidence/ba-p/4580111",
-      "published": "2026-12-10T05:30:00+00:00",
-      "summary": "Building a grounded agent requires more than connecting it to a web search tool. For complex user queries, developers must break down open-ended requests into multiple queries, choose the right web sources per query, coordinate retrieval across multiple web sources, select relevant evidence and...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "JayanthJanardhan"
+      "title": "Your SRE Agent just joined Microsoft Teams",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/your-sre-agent-just-joined-microsoft-teams/ba-p/4579186",
+      "published": "2026-12-11T00:28:30+00:00",
+      "summary": "We're happy to announce that Azure SRE Agent now works natively in Microsoft Teams! On-call work already happens in Teams. That's where incidents get discussed and where new engineers ask how things work. Now your agent is right there with you, with its own name, its own avatar and a chat you can...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "puneetguptams"
+    },
+    {
+      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations",
+      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
+      "published": "2026-12-11T00:24:48+00:00",
+      "summary": "Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet Information Services (IIS) on supported versions of Windows and Windows Server. CVE-2026-105519 could allow an unauthenticated attacker to bypass...",
+      "blog": "Azure Network Security",
+      "blogId": "azurenetworksecurityblog",
+      "author": "yuvalpery"
+    },
+    {
+      "title": "Dynamic scale-out for massive object stores and growing workloads",
+      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/dynamic-scale-out-for-massive-object-stores-and-growing/ba-p/4580028",
+      "published": "2026-12-10T20:29:22+00:00",
+      "summary": "Cloud workloads rarely grow predictably. Data platforms expand, traffic shifts, and AI pipelines can move rapidly from experimentation to production. Azure Blob Storage has long scaled to support that growth, and today we are updating the published scalability targets to reflect how the service...",
+      "blog": "Azure Storage",
+      "blogId": "azurestorageblog",
+      "author": "alijamil"
+    },
+    {
+      "title": "Anticipating complexity without overengineering your .NET applications",
+      "link": "https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/",
+      "published": "2026-12-10T18:30:05+00:00",
+      "summary": "Imagine building a new .NET application that will manage core business operations for a small but growing company. The initial requirements are straightforward enough: manage customer records, generate invoices, and schedule appointments. A few releases later, employees need to filter and edit...",
+      "blog": "Visual Studio Blog",
+      "blogId": "visualstudio",
+      "author": "James Rempt"
+    },
+    {
+      "title": "Still Running Your Devices Like It's 2014? An MQTT v5 Wake-Up Call from Azure Event Grid",
+      "link": "https://techcommunity.microsoft.com/t5/messaging-on-azure-blog/still-running-your-devices-like-it-s-2014-an-mqtt-v5-wake-up/ba-p/4580234",
+      "published": "2026-12-10T18:11:53+00:00",
+      "summary": "Your devices can do far more than \"publish and hope.\" The Azure Event Grid MQTT broker supports MQTT v5 today, with expiring commands, built-in request-response, clear error codes and load-balanced consumers, all on a fully managed service. Here's a refresher, a connected-city story that ties it...",
+      "blog": "Messaging on Azure",
+      "blogId": "messagingonazureblog",
+      "author": "Connected-Seth"
+    },
+    {
+      "title": "Year in Review: Microsoft SQL updates in 2026",
+      "link": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/",
+      "published": "2026-12-10T17:37:42+00:00",
+      "summary": "That’s a wrap (almost) on 2026! I’m writing this one from home in Atlanta, which feels right in some ways, because this is where our year started with the first every SQLCon, but also because that’s where my two real Christmas trees are (yes, you read that correctly). In March, we kicked things off...",
+      "blog": "Azure SQL Dev Corner",
+      "blogId": "azuresqlblog",
+      "author": "Anna Hoffman"
+    },
+    {
+      "title": "Fast adoption and strong performance for Open Models on Foundry with AMD Instinct™ MI300X GPUs",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/fast-adoption-and-strong-performance-for-open-models-on-foundry/ba-p/4580807",
+      "published": "2026-12-10T17:15:21+00:00",
+      "summary": "While picking an open model is easy, running it well on dedicated GPUs is hard! You need the right software kernels, enough memory for long agent sessions, and the right way to split the model across GPUs. Few companies have specialists who can do that. Signal65's new report looks at how much of...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "Ben_Sickle"
+    },
+    {
+      "title": "Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations",
+      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359",
+      "published": "2026-12-10T14:31:12+00:00",
+      "summary": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject...",
+      "blog": "Azure Network Security",
+      "blogId": "azurenetworksecurityblog",
+      "author": "saikishor"
+    },
+    {
+      "title": "Stop Paging Teams at 2am. Let SRE Agent Ask Their Agents.",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/stop-paging-teams-at-2am-let-sre-agent-ask-their-agents/ba-p/4580940",
+      "published": "2026-12-10T14:09:05+00:00",
+      "summary": "A year ago this month, I wrote Stop Running Runbooks at 3 am: Let Azure SRE Agent Do Your On-Call Grunt Work. Right after it came Extend SRE Agent with MCP and From Vibe Coding to Working App. Each of those posts showed what an SRE Agent can do for the team it works with. One year later, here's the...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "dchelupati"
+    },
+    {
+      "title": "Announcing Azure Durable Task integration for the Vercel AI SDK",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/announcing-azure-durable-task-integration-for-the-vercel-ai-sdk/ba-p/4579107",
+      "published": "2026-12-10T13:00:00+00:00",
+      "summary": "Your AI SDK agents can now survive worker crashes and redeployments, retry flaky tools independently, and wait for human approval without holding worker threads open. The new ai-sdk-azure-durable-task integration connects your TypeScript and JavaScript agents to Azure Durable Task Scheduler. The...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "tamirdresher"
     },
     {
       "title": "Isolating AI agent code execution with Azure Container Apps sandboxes and Azure Kubernetes Service",
@@ -118,15 +199,6 @@
       "blog": "Azure AI Foundry",
       "blogId": "azure-ai-foundry-blog",
       "author": "mhadiputro"
-    },
-    {
-      "title": "Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-142748-upgrade-guidance-and-azure-waf/ba-p/4580359",
-      "published": "2026-12-08T21:20:05+00:00",
-      "summary": "Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affecting ASP.NET on .NET Framework, was publicly disclosed. Under specific conditions, specially crafted characters in an HTTP request path can inject...",
-      "blog": "Azure Network Security",
-      "blogId": "azurenetworksecurityblog",
-      "author": "saikishor"
     },
     {
       "title": "Web Grounding for Enterprises",
@@ -316,15 +388,6 @@
       "blog": "Integrations on Azure",
       "blogId": "integrationsonazureblog",
       "author": "WSilveira"
-    },
-    {
-      "title": "Your SRE Agent just joined Microsoft Teams",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/your-sre-agent-just-joined-microsoft-teams/ba-p/4579186",
-      "published": "2026-12-07T14:38:40+00:00",
-      "summary": "We're happy to announce that Azure SRE Agent now works natively in Microsoft Teams! On-call work already happens in Teams. That's where incidents get discussed and where new engineers ask how things work. Now your agent is right there with you, with its own name, its own avatar and a chat you can...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "puneetguptams"
     },
     {
       "title": "Azure Virtual Desktop in the Real World: Design Decisions That Make or Break Your Deployment",
@@ -2154,24 +2217,6 @@
       "author": "Byron Tardif"
     },
     {
-      "title": "Azure SRE Agent brings on-demand, AI-powered operations to your ACA workloads",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-brings-on-demand-ai-powered-operations-to-your/ba-p/4573380",
-      "published": "2026-11-17T20:00:00+00:00",
-      "summary": "Today at Microsoft Ignite, we’re introducing on-demand, AI-powered operations help, powered by Azure SRE Agent. Now in preview, this new experience is built right into the Azure Container Apps portal. Developers can start an interactive debugging session directly from any container app and get...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Vineela-Suri"
-    },
-    {
-      "title": "Introducing Azure Durable Task for LangGraph agents",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-azure-durable-task-for-langgraph-agents/ba-p/4574019",
-      "published": "2026-11-17T20:00:00+00:00",
-      "summary": "LangGraph graphs, LangChain create_agent workflows, and Deep Agents built with create_deep_agent can now use Azure Durable Task Scheduler to survive worker crashes and restarts, retry flaky tools independently, and pause for human approval without holding worker threads open. The new durable...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "tamirdresher"
-    },
-    {
       "title": "Announcing General Availability of Azure Ebsv6 VMs powered by Intel® Xeon® processor and Azure Boost",
       "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-general-availability-of-azure-ebsv6-vms-powered-by/ba-p/4573333",
       "published": "2026-11-17T20:00:00+00:00",
@@ -2919,15 +2964,6 @@
       "author": "sunayanasingh"
     },
     {
-      "title": "What’s new across Microsoft SQL in 2026 so far: the PASS Summit West roundup",
-      "link": "https://devblogs.microsoft.com/azure-sql/whats-new-across-microsoft-sql-in-2026-so-far-the-pass-summit-west-roundup/",
-      "published": "2026-11-11T11:48:48+00:00",
-      "summary": "[almost] A year of building on Microsoft SQL – 2026 I’m back with a really long and exhaustive list of updates across Microsoft SQL in 2026. This time I’m tuning in from PASS Summit West, and I actually did this blog as a session with other members from the Microsoft SQL team. I’ll put a […] The...",
-      "blog": "Azure SQL Dev Corner",
-      "blogId": "azuresqlblog",
-      "author": "Anna Hoffman"
-    },
-    {
       "title": "Azure NetApp Files: The Data Backbone for NVIDIA AI Model Training, Inference, and Microsoft Foundry",
       "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/azure-netapp-files-the-data-backbone-for-nvidia-ai-model/ba-p/4571839",
       "published": "2026-11-11T11:12:28+00:00",
@@ -2935,33 +2971,6 @@
       "blog": "Azure Storage",
       "blogId": "azurestorageblog",
       "author": "GeertVanTeylingen"
-    },
-    {
-      "title": "Retirement of Microsoft HPC Pack",
-      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/retirement-of-microsoft-hpc-pack/ba-p/4550183",
-      "published": "2026-11-10T20:15:05+00:00",
-      "summary": "Overview Microsoft HPC Pack is a Windows‑based high‑performance computing (HPC) scheduler that enables customers to deploy, manage, and operate HPC workloads in on‑premises and hybrid environments. Since its original release, HPC Pack has supported a range of Windows‑centric HPC scenarios,...",
-      "blog": "High Performance Computing",
-      "blogId": "azurehighperformancecomputingblog",
-      "author": "XinXin"
-    },
-    {
-      "title": "Announcing Visual Studio 2026 LTSC 18.11",
-      "link": "https://devblogs.microsoft.com/visualstudio/announcing-visual-studio-2026-ltsc-1811/",
-      "published": "2026-11-10T18:06:36+00:00",
-      "summary": "Today, we are announcing Visual Studio 2026 Long-Term Servicing Channel (LTSC) 18.11 alongside Visual Studio 2026 18.12 on the Stable channel. LTSC 18.11 will receive two years of support, through November 14, 2028, rather than the one year of LTSC support we previously announced. If you are using...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "Jamshed Damkewala"
-    },
-    {
-      "title": "Azure Container Linux (ACL): making immutable infrastructure practical at scale",
-      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/azure-container-linux-acl-making-immutable-infrastructure/ba-p/4571187",
-      "published": "2026-11-10T15:13:02+00:00",
-      "summary": "Where we left off… At Microsoft //Build 2026, we introduced Azure Container Linux (ACL) , an immutable, container-optimized OS for Azure Kubernetes Service (AKS) bringing greater consistency, reduced operational overhead, and a stronger default security posture to your nodes. Since GA, we’ve...",
-      "blog": "Linux & Open Source",
-      "blogId": "linuxandopensourceblog",
-      "author": "FloraTaagen"
     }
   ]
 }
