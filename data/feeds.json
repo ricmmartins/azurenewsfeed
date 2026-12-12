@@ -1,16 +1,7 @@
 {
-  "lastUpdated": "2026-12-11T23:30:28.665045+00:00",
-  "totalArticles": 328,
+  "lastUpdated": "2026-12-12T14:48:32.259511+00:00",
+  "totalArticles": 327,
   "articles": [
-    {
-      "title": "Announcing Public Preview of VM adaptive placement",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
-      "published": "2026-12-11T22:17:04+00:00",
-      "summary": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available....",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "LavanyaK"
-    },
     {
       "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
       "link": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
@@ -37,6 +28,15 @@
       "blog": "Azure Architecture",
       "blogId": "azurearchitectureblog",
       "author": "Shweta_Rohilla"
+    },
+    {
+      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+      "published": "2026-12-11T16:39:30+00:00",
+      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
+      "blog": "Microsoft Sentinel",
+      "blogId": "microsoftsentinelblog",
+      "author": "chenjame"
     },
     {
       "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
@@ -2289,6 +2289,15 @@
       "author": "Kazasriram"
     },
     {
+      "title": "Announcing Public Preview of VM adaptive placement",
+      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
+      "published": "2026-11-17T20:00:00+00:00",
+      "summary": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available....",
+      "blog": "Azure Compute",
+      "blogId": "azurecompute",
+      "author": "LavanyaK"
+    },
+    {
       "title": "Zone resilience for Azure VMs",
       "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/zone-resilience-for-azure-vms/ba-p/4573176",
       "published": "2026-11-17T20:00:00+00:00",
@@ -2935,24 +2944,6 @@
       "blog": "Visual Studio Blog",
       "blogId": "visualstudio",
       "author": "James Rempt"
-    },
-    {
-      "title": "What's new in FinOps toolkit 15 – October 2026",
-      "link": "https://techcommunity.microsoft.com/t5/finops-blog/what-s-new-in-finops-toolkit-15-october-2026/ba-p/4571153",
-      "published": "2026-11-12T05:28:48+00:00",
-      "summary": "Most of us already keep an AI assistant open all day. It writes, summarizes, and answers questions, so why shouldn't it help you understand and optimize your cloud costs, too? FinOps toolkit 15 makes that happen with a new agent plugin that brings FinOps expertise and your cost data into the AI...",
-      "blog": "FinOps",
-      "blogId": "finopsblog",
-      "author": "Michael_Flanakin"
-    },
-    {
-      "title": "Extending confidential computing protection to your data disks",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/extending-confidential-computing-protection-to-your-data-disks/ba-p/4572620",
-      "published": "2026-11-12T00:02:37+00:00",
-      "summary": "Confidential Data Disk Encryption brings guest-side encryption and attestation-based key release to attached data disks on Azure confidential VMs. Sensitive workloads need protection beyond the operating system. Azure confidential VM workloads rely on OS, temporary, and attached data disks, and...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "EllaHassan_MSFT"
     }
   ]
 }
