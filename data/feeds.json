@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-12T14:48:32.259511+00:00",
-  "totalArticles": 327,
+  "lastUpdated": "2026-12-13T06:26:25.835345+00:00",
+  "totalArticles": 320,
   "articles": [
+    {
+      "title": "Announcing Public Preview of VM adaptive placement",
+      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
+      "published": "2026-12-11T22:17:04+00:00",
+      "summary": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available....",
+      "blog": "Azure Compute",
+      "blogId": "azurecompute",
+      "author": "LavanyaK"
+    },
+    {
+      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+      "published": "2026-12-11T18:45:25+00:00",
+      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
+      "blog": "Microsoft Sentinel",
+      "blogId": "microsoftsentinelblog",
+      "author": "chenjame"
+    },
     {
       "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
       "link": "https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/",
@@ -28,15 +46,6 @@
       "blog": "Azure Architecture",
       "blogId": "azurearchitectureblog",
       "author": "Shweta_Rohilla"
-    },
-    {
-      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
-      "published": "2026-12-11T16:39:30+00:00",
-      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "chenjame"
     },
     {
       "title": "Reduce PAT usage in Azure DevOps: 2026 refresh",
@@ -2289,15 +2298,6 @@
       "author": "Kazasriram"
     },
     {
-      "title": "Announcing Public Preview of VM adaptive placement",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
-      "published": "2026-11-17T20:00:00+00:00",
-      "summary": "Today at Microsoft Ignite, we're announcing the public preview of VM adaptive placement, a new way to create Azure virtual machines that helps increase the success rate of your deployment. With a standard VM create, you name one exact VM size, and the deployment fails if that size isn't available....",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "LavanyaK"
-    },
-    {
       "title": "Zone resilience for Azure VMs",
       "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/zone-resilience-for-azure-vms/ba-p/4573176",
       "published": "2026-11-17T20:00:00+00:00",
@@ -2881,69 +2881,6 @@
       "blog": "High Performance Computing",
       "blogId": "azurehighperformancecomputingblog",
       "author": "anhoward"
-    },
-    {
-      "title": "Join NVIDIA and Microsoft at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/join-nvidia-and-microsoft-at-ignite-2026/ba-p/4573012",
-      "published": "2026-11-12T21:54:04+00:00",
-      "summary": "Microsoft Ignite will run November 17 to 20 at Moscone Center in San Francisco and online (register for in-person or online attendance access here). Microsoft will open with the keynote on Tuesday, November 17, at 10:00 AM PT, and after Microsoft and NVIDIA will be there together in breakout...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Ben_Sickle"
-    },
-    {
-      "title": "Bring Your Expertise to Git-Ape",
-      "link": "https://devblogs.microsoft.com/all-things-azure/bring-your-expertise-to-git-ape-the-platform-engineering-framework/",
-      "published": "2026-11-12T21:02:31+00:00",
-      "summary": "The new Community Skills Feature. Bring Your Expertise to Git-Ape Git-Ape’s community skills open the framework to the people who know the work best. Platform teams, partners, and specialists can turn their expertise into repeatable procedures that Git-Ape can discover and use—extending its...",
-      "blog": "All Things Azure",
-      "blogId": "allthingsazure",
-      "author": "davidwright, Arnaud Lheureux"
-    },
-    {
-      "title": "What’s new in AKS networking: Connectivity, performance, and observability",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/what-s-new-in-aks-networking-connectivity-performance-and/ba-p/4571806",
-      "published": "2026-11-12T19:14:38+00:00",
-      "summary": "As organizations scale their cloud-native applications, networking requirements continue to evolve. AI and high-performance computing workloads demand high-throughput, low-latency connectivity, applications increasingly span multiple Kubernetes clusters and enterprises need greater control over how...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "SandhyaCastelino"
-    },
-    {
-      "title": "Azure Arc at Microsoft Ignite 2026: Sessions, hands-on labs, and ways to connect",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/azure-arc-at-microsoft-ignite-2026-sessions-hands-on-labs-and/ba-p/4571203",
-      "published": "2026-11-12T17:49:38+00:00",
-      "summary": "Microsoft Ignite 2026 is almost here! Join us November 17–20 in San Francisco or online to explore the latest innovations across Microsoft. As organizations operate across increasingly distributed environments, consistent visibility, governance, and management are more important than ever. Azure...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "Mason_Torres"
-    },
-    {
-      "title": "Azure Local security: closing the industry standards gap and improving enterprise adoption",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/azure-local-security-closing-the-industry-standards-gap-and/ba-p/4572215",
-      "published": "2026-11-12T17:15:00+00:00",
-      "summary": "Starting with Azure Local, version 2610, you can change a single security setting, keep drift control switched on, and keep your value through solution updates. It’s one of the most common requests we’ve heard from customers since we made Azure Local secure by default, and it ships alongside a...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "Carlos_Mayol"
-    },
-    {
-      "title": "Join Intel and Microsoft at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/join-intel-and-microsoft-at-ignite-2026/ba-p/4571739",
-      "published": "2026-11-12T17:12:16+00:00",
-      "summary": "At Microsoft Ignite 2026, Intel and Microsoft are coming together to showcase ideas, experts, and real-world impact. Join us to connect with industry leaders and step inside Intel Foundry, explore sovereign cloud and confidential computing, discover security ecosystem innovations, and see how edge...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Thomas Wicker"
-    },
-    {
-      "title": "Build better applications with Bold BI, a Visual Studio subscriber benefit from Syncfusion",
-      "link": "https://devblogs.microsoft.com/visualstudio/build-better-applications-with-bold-bi-a-visual-studio-subscriber-benefit-from-syncfusion/",
-      "published": "2026-11-12T15:00:31+00:00",
-      "summary": "I was talking with a developer recently about a project his team was working on. They’d built an application, connected their data sources, and had everything in working order. Then came another request from management: Could they add a dashboard within the app so users could actually see what was...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "James Rempt"
     }
   ]
 }
