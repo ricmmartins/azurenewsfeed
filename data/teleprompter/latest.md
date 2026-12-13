@@ -1,5 +1,5 @@
 ============================================================
-ROTEIRO - AZURE NEWS DIÁRIO - 12/12/2026
+ROTEIRO - AZURE NEWS DIÁRIO - 13/12/2026
 ============================================================
 
 [ABERTURA]
@@ -7,48 +7,26 @@ ROTEIRO - AZURE NEWS DIÁRIO - 12/12/2026
 E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
-Hoje é dia 12/12/2026.
-Temos 5 atualizações para cobrir.
+Hoje é dia 13/12/2026.
+Temos 2 atualizações para cobrir.
 Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Microsoft Foundry Blog]
+[BLOCO: Azure Network Security]
 
-  ► Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding
-    Trusted agents need trusted content. Azure Document Intelligence and Content Understanding gives your agents and apps a knowledge extraction system th
-    Link: https://devblogs.microsoft.com/foundry/trusted-agents-need-trusted-content-whats-new-in-azure-document-intelligence-and-content-understanding/
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Architecture]
-
-  ► From AI Agent ROI to Value Realization: A Practical Framework for Scaling AI Agents in Production
-    Introduction: The Real AI Challenge Begins After Deployment In my previous article, AI Agent ROI Framework, I explored how organizations can evaluate 
-    Link: https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-ai-agent-roi-to-value-realization-a-practical-framework-for/ba-p/4579946
-
-  ► Design an Adaptable Multi-Region Azure Platform
-    Many organizations build their Azure landing zones around a small, fixed set of regions: typically a primary region and a disaster recovery (DR) regio
-    Link: https://techcommunity.microsoft.com/t5/azure-architecture-blog/design-an-adaptable-multi-region-azure-platform/ba-p/4566372
+  ► Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations
+    Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affec
+    Link: https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359
 
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Microsoft Sentinel]
+[BLOCO: Analytics on Azure]
 
-  ► Introducing ingest-time normalization in Microsoft Sentinel with managed parsers
-    Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own
-    Link: https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure DevOps Blog]
-
-  ► Reduce PAT usage in Azure DevOps: 2026 refresh
-    Refreshed guidance: This post updates Reducing personal access token (PAT) usage across Azure DevOps from January 2025. Since then, the organization p
-    Link: https://devblogs.microsoft.com/devops/reduce-pat-usage-in-azure-devops-2026-refresh/
+  ► Common Semantic Model Challenges: Path to AI-Ready Data in Microsoft Fabric
+    The story every analytics team recognizes It usually starts with a good goal. A healthcare analytics team lands its clinical warehouse tables in a Fab
+    Link: https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/common-semantic-model-challenges-path-to-ai-ready-data-in/ba-p/4581635
 
 [PAUSA]
 
