@@ -1,5 +1,5 @@
 ============================================================
-ROTEIRO - AZURE NEWS DIÁRIO - 14/12/2026
+ROTEIRO - AZURE NEWS DIÁRIO - 15/12/2026
 ============================================================
 
 [ABERTURA]
@@ -7,17 +7,26 @@ ROTEIRO - AZURE NEWS DIÁRIO - 14/12/2026
 E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
-Hoje é dia 14/12/2026.
+Hoje é dia 15/12/2026.
 Temos 4 atualizações para cobrir.
 Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
+[BLOCO: Azure Dev Community]
+
+  ► Getting started with Azure Notification Hubs (ANH), a push notification service
+    Adding push notifications should not require building a separate delivery system for every device platform. Azure Notification Hubs provides a shared 
+    Link: https://techcommunity.microsoft.com/t5/microsoft-developer-community/getting-started-with-azure-notification-hubs-anh-a-push/ba-p/4580252
+
+[PAUSA]
+
+----------------------------------------
 [BLOCO: Analytics on Azure]
 
-  ► After the Semantic Model: Next Steps to AI in Microsoft Fabric
-    A clean semantic model is not the finish line. It is the foundation that every AI experience in Fabric reads from. Copilot, ontologies, data agents an
-    Link: https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/after-the-semantic-model-next-steps-to-ai-in-microsoft-fabric/ba-p/4581645
+  ► Migrating Azure Cosmos DB Across Regions
+    What this article delivers? A decision-oriented, implementation-ready walkthrough based on a hands-on Azure Cosmos DB for NoSQL lab. It corrects the o
+    Link: https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/migrating-azure-cosmos-db-across-regions/ba-p/4564983
 
   ► Common Semantic Model Challenges: Path to AI-Ready Data in Microsoft Fabric
     The story every analytics team recognizes It usually starts with a good goal. A healthcare analytics team lands its clinical warehouse tables in a Fab
@@ -28,18 +37,9 @@ Vamos direto ao ponto.
 ----------------------------------------
 [BLOCO: ITOpsTalk]
 
-  ► AD CS: Composite post-quantum certificates
-    Active Directory Certificate Services (AD CS) can issue certificates signed with ML-DSA. It doesn't yet have a documented, supported way to issue cert
-    Link: https://techcommunity.microsoft.com/t5/itops-talk-blog/ad-cs-composite-post-quantum-certificates/ba-p/4581737
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Network Security]
-
-  ► Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations
-    Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affec
-    Link: https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359
+  ► 11 Azure VM modules for IT pros: monitoring, rightsizing, patching and recovery
+    The Azure VM Agent manages virtual machine (VM) extensions. The Azure Monitor Agent collects data from the guest operating system. Both can run on the
+    Link: https://techcommunity.microsoft.com/t5/itops-talk-blog/11-azure-vm-modules-for-it-pros-monitoring-rightsizing-patching/ba-p/4582100
 
 [PAUSA]
 

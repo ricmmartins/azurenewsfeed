@@ -1,12 +1,21 @@
 {
-  "lastUpdated": "2026-12-14T14:04:51.469906+00:00",
-  "totalArticles": 319,
+  "lastUpdated": "2026-12-15T11:27:38.765777+00:00",
+  "totalArticles": 321,
   "articles": [
     {
-      "title": "After the Semantic Model: Next Steps to AI in Microsoft Fabric",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/after-the-semantic-model-next-steps-to-ai-in-microsoft-fabric/ba-p/4581645",
-      "published": "2026-12-14T03:22:20+00:00",
-      "summary": "A clean semantic model is not the finish line. It is the foundation that every AI experience in Fabric reads from. Copilot, ontologies, data agents and apps all lean on the same tables, relationships and measures. If the model is ambiguous, every one of them inherits the ambiguity. If the model is...",
+      "title": "Getting started with Azure Notification Hubs (ANH), a push notification service",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/getting-started-with-azure-notification-hubs-anh-a-push/ba-p/4580252",
+      "published": "2026-12-15T05:30:00+00:00",
+      "summary": "Adding push notifications should not require building a separate delivery system for every device platform. Azure Notification Hubs provides a shared service for reaching apps through major platform notification services. This introduction explains the problem it solves and the main steps for...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "sakti_patra"
+    },
+    {
+      "title": "Migrating Azure Cosmos DB Across Regions",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/migrating-azure-cosmos-db-across-regions/ba-p/4564983",
+      "published": "2026-12-15T03:03:08+00:00",
+      "summary": "What this article delivers? A decision-oriented, implementation-ready walkthrough based on a hands-on Azure Cosmos DB for NoSQL lab. It corrects the online copy sequence, includes the required Azure CLI snippets, and separates migration duration from application cutover downtime. Regional migration...",
       "blog": "Analytics on Azure",
       "blogId": "analyticsonazure",
       "author": "Rafia_Aqil"
@@ -14,8 +23,35 @@
     {
       "title": "Common Semantic Model Challenges: Path to AI-Ready Data in Microsoft Fabric",
       "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/common-semantic-model-challenges-path-to-ai-ready-data-in/ba-p/4581635",
-      "published": "2026-12-14T02:38:43+00:00",
+      "published": "2026-12-15T02:41:52+00:00",
       "summary": "The story every analytics team recognizes It usually starts with a good goal. A healthcare analytics team lands its clinical warehouse tables in a Fabric lakehouse, points Direct Lake semantic models at them, and promises the business two things: consistent numbers across every report, and fewer...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "Rafia_Aqil"
+    },
+    {
+      "title": "11 Azure VM modules for IT pros: monitoring, rightsizing, patching and recovery",
+      "link": "https://techcommunity.microsoft.com/t5/itops-talk-blog/11-azure-vm-modules-for-it-pros-monitoring-rightsizing-patching/ba-p/4582100",
+      "published": "2026-12-14T22:15:00+00:00",
+      "summary": "The Azure VM Agent manages virtual machine (VM) extensions. The Azure Monitor Agent collects data from the guest operating system. Both can run on the same Windows or Linux VM, but a heartbeat from the monitoring agent won’t tell you whether an extension applied its configuration. Knowing which...",
+      "blog": "ITOpsTalk",
+      "blogId": "itopstalkblog",
+      "author": "OrinThomas"
+    },
+    {
+      "title": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/plugin-for-microsoft-foundry-is-now-generally-available-in-the/ba-p/4571842",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Start from a scenario, build your agent with Copilot, then test and deploy it to Foundry Agent Service—with the Foundry canvas alongside the conversation where you work. The plugin for Microsoft Foundry is now generally available in the GitHub Copilot app. It brings agent configuration, project...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "leoyao"
+    },
+    {
+      "title": "After the Semantic Model: Next Steps to AI in Microsoft Fabric",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/after-the-semantic-model-next-steps-to-ai-in-microsoft-fabric/ba-p/4581645",
+      "published": "2026-12-14T03:22:20+00:00",
+      "summary": "A clean semantic model is not the finish line. It is the foundation that every AI experience in Fabric reads from. Copilot, ontologies, data agents and apps all lean on the same tables, relationships and measures. If the model is ambiguous, every one of them inherits the ambiguity. If the model is...",
       "blog": "Analytics on Azure",
       "blogId": "analyticsonazure",
       "author": "Rafia_Aqil"
@@ -2854,24 +2890,6 @@
       "blog": "Azure Dev Community",
       "blogId": "azuredevcommunityblog",
       "author": "MinseokSong"
-    },
-    {
-      "title": "Deploying an AI Application on Azure Container Apps",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/deploying-an-ai-application-on-azure-container-apps/ba-p/4572612",
-      "published": "2026-11-15T09:51:38+00:00",
-      "summary": "AI applications often start as prototypes running locally on a developer’s machine. A Streamlit application may work perfectly in a development environment, but making it accessible to users introduces a different set of infrastructure and operational considerations. From an infrastructure...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Devi_Priya"
-    },
-    {
-      "title": "Your guide to FinOps for AI at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/finops-blog/your-guide-to-finops-for-ai-at-microsoft-ignite-2026/ba-p/4569117",
-      "published": "2026-11-14T19:38:07+00:00",
-      "summary": "AI has moved from pilots to production, and the questions have changed with it. It is no longer enough to know what AI costs. Leaders want to know whether spend is predictable, who is driving it, and which investments are delivering real business value. That is the job of FinOps for AI: bringing...",
-      "blog": "FinOps",
-      "blogId": "finopsblog",
-      "author": "Fernando_Vasconcellos"
     }
   ]
 }
