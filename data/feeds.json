@@ -1,7 +1,97 @@
 {
-  "lastUpdated": "2026-12-15T11:27:38.765777+00:00",
-  "totalArticles": 321,
+  "lastUpdated": "2026-12-16T05:57:59.230694+00:00",
+  "totalArticles": 327,
   "articles": [
+    {
+      "title": "Inside ACR Artifact Cache: Minimizing Upstream Work",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/inside-acr-artifact-cache-minimizing-upstream-work/ba-p/4582548",
+      "published": "2026-12-16T00:46:36+00:00",
+      "summary": "By: Akash Singhal, Kiran Challa, Luis Dieguez, Nathan Anderson Introduction When a customer pulls an image directly from an upstream registry, the upstream performs the work needed to satisfy that pull. Pulling the same un-cached image through ACR Artifact Cache should not multiply that work just...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "akashsinghal"
+    },
+    {
+      "title": "After the Semantic Model: Next Steps to AI in Microsoft Fabric",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/after-the-semantic-model-next-steps-to-ai-in-microsoft-fabric/ba-p/4581645",
+      "published": "2026-12-15T21:04:28+00:00",
+      "summary": "A clean semantic model is not the finish line. It is the foundation that every AI experience in Fabric reads from. Copilot, ontologies, data agents and apps all lean on the same tables, relationships and measures. If the model is ambiguous, every one of them inherits the ambiguity. If the model is...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "Rafia_Aqil"
+    },
+    {
+      "title": "From Purview Data Governance to the Fabric OneLake Catalog",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/from-purview-data-governance-to-the-fabric-onelake-catalog/ba-p/4573422",
+      "published": "2026-12-15T20:39:19+00:00",
+      "summary": "Paul Singh: PaulSingh and Rafia Aqil: Rafia_Aqil What is changing, What is available today, and How to transition without losing GOVERNANCE outcomes! Microsoft's data governance story is moving closer to the data. In Microsoft Fabric, the OneLake catalog is now the primary experience for...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "Rafia_Aqil"
+    },
+    {
+      "title": "Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-entra-id-integration/",
+      "published": "2026-12-15T18:05:00+00:00",
+      "summary": "Aspire 17 lets you model Microsoft Entra ID app registrations in your AppHost. Sign users in and call Microsoft Graph, locally and in Azure, without client secrets or hard-coded redirect URIs. The post Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs appeared first on Aspire...",
+      "blog": "Aspire Blog",
+      "blogId": "aspireblog",
+      "author": "Eric Erhardt"
+    },
+    {
+      "title": "What’s New in Azure Boost — Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/what-s-new-in-azure-boost-ignite-2026/ba-p/4582230",
+      "published": "2026-12-15T17:54:48+00:00",
+      "summary": "AI applications thrive on fast networking, storage, and efficient data movement alongside powerful compute. Azure Boost provides a foundational layer of infrastructure-level acceleration, offloading virtualization, networking, and storage operations to purpose-built hardware and software. This...",
+      "blog": "Azure Compute",
+      "blogId": "azurecompute",
+      "author": "Max_Uritsky"
+    },
+    {
+      "title": "CI/CD for prompt agents in Microsoft Foundry",
+      "link": "https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/",
+      "published": "2026-12-15T17:00:08+00:00",
+      "summary": "Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live. The post CI/CD for prompt agents in Microsoft Foundry appeared first on Microsoft Foundry Blog.",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Bala Venkataraman"
+    },
+    {
+      "title": "Hollow Core Fiber in Azure’s network: Delivering in 2026 and scaling what’s next",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/hollow-core-fiber-in-azure-s-network-delivering-in-2026-and/ba-p/4582365",
+      "published": "2026-12-15T17:00:00+00:00",
+      "summary": "Meeting the next wave of cloud and AI demand requires more than adding compute. Customers need a network with the capacity to grow alongside them and the performance to keep their applications responsive. That’s why we’re investing in HCF, not just as a technology breakthrough, but as a capability...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "frrey"
+    },
+    {
+      "title": "Dynamic scale-out for massive object stores and growing workloads",
+      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/dynamic-scale-out-for-massive-object-stores-and-growing/ba-p/4580028",
+      "published": "2026-12-15T15:55:28+00:00",
+      "summary": "Cloud workloads rarely grow predictably. Data platforms expand, traffic shifts, and AI pipelines can move rapidly from experimentation to production. Azure Blob Storage has long scaled to support that growth, and today we are updating the published scalability targets to reflect how the service...",
+      "blog": "Azure Storage",
+      "blogId": "azurestorageblog",
+      "author": "alijamil"
+    },
+    {
+      "title": "From On-Premises to AKS: A GitOps Playbook for Modernizing Apps on Azure",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/from-on-premises-to-aks-a-gitops-playbook-for-modernizing-apps/ba-p/4582360",
+      "published": "2026-12-15T14:03:45+00:00",
+      "summary": "Why this post: Moving an application from an on-premises Kubernetes cluster or a set of virtual machines to Azure Kubernetes Service (AKS) is rarely a lift-and-shift. In most enterprises the target is a shared, governed container platform that already has opinions about identity, networking,...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "shwetayadav"
+    },
+    {
+      "title": "Project Pavilion Presence at KubeCon NA 2026",
+      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/project-pavilion-presence-at-kubecon-na-2026/ba-p/4582343",
+      "published": "2026-12-15T12:23:37+00:00",
+      "summary": "KubeCon + CloudNativeCon North America 2026 brought the cloud native community together in Salt Lake City from November 9 to 12. Microsoft-supported open source projects showed up in force in the Project Pavilion, where maintainers, contributors and users could connect directly. Below, the project...",
+      "blog": "Linux & Open Source",
+      "blogId": "linuxandopensourceblog",
+      "author": "lexinadolski"
+    },
     {
       "title": "Getting started with Azure Notification Hubs (ANH), a push notification service",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/getting-started-with-azure-notification-hubs-anh-a-push/ba-p/4580252",
@@ -30,6 +120,24 @@
       "author": "Rafia_Aqil"
     },
     {
+      "title": "Foundry Local and ONNX Runtime repository update",
+      "link": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
+      "published": "2026-12-15T02:05:21+00:00",
+      "summary": "Foundry Local and ONNX Runtime repositories are restored. The post Foundry Local and ONNX Runtime repository update appeared first on Microsoft Foundry Blog.",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Natalie Kershaw, Emma Ning"
+    },
+    {
+      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
+      "published": "2026-12-14T22:16:01+00:00",
+      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
+      "blog": "Microsoft Sentinel",
+      "blogId": "microsoftsentinelblog",
+      "author": "chenjame"
+    },
+    {
       "title": "11 Azure VM modules for IT pros: monitoring, rightsizing, patching and recovery",
       "link": "https://techcommunity.microsoft.com/t5/itops-talk-blog/11-azure-vm-modules-for-it-pros-monitoring-rightsizing-patching/ba-p/4582100",
       "published": "2026-12-14T22:15:00+00:00",
@@ -39,6 +147,33 @@
       "author": "OrinThomas"
     },
     {
+      "title": "Gophers, meet Aspire: the Go AppHost",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-go-apphost/",
+      "published": "2026-12-14T18:00:00+00:00",
+      "summary": "Aspire 17 promotes the Go AppHost to preview. Tour the starter, see why the generated SDK feels like Go, debug the AppHost and API in VS Code, and tell us what still feels un-Go-like. The post Gophers, meet Aspire: the Go AppHost appeared first on Aspire Blog.",
+      "blog": "Aspire Blog",
+      "blogId": "aspireblog",
+      "author": "David Pine"
+    },
+    {
+      "title": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app",
+      "link": "https://devblogs.microsoft.com/foundry/plugin-for-microsoft-foundry-is-now-generally-available-in-the-github-copilot-app/",
+      "published": "2026-12-14T16:00:18+00:00",
+      "summary": "Start from a scenario, build your agent with Copilot, then test and deploy it to Foundry Agent Service—with the Foundry canvas alongside the conversation where you work. The plugin for Microsoft Foundry is now generally available in the GitHub Copilot app. It brings agent configuration, project...",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Leo Yao"
+    },
+    {
+      "title": "Foundry hosted agents: run coding harnesses like OpenCode and Pi",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-hosted-agents-run-coding-harnesses-like-opencode-and-pi/ba-p/4580384",
+      "published": "2026-12-14T15:00:00+00:00",
+      "summary": "Originally published on the Microsoft Foundry devblog: https://devblogs.microsoft.com/foundry/coding-harnesses-hosted-agents/ Since open-weight and Anthropic models arrived in Microsoft Foundry, one request keeps coming up: show a coding harness like Claude Code, Codex, OpenCode or Pi working with...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "muzzimam"
+    },
+    {
       "title": "Plugin for Microsoft Foundry is now generally available in the GitHub Copilot app",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/plugin-for-microsoft-foundry-is-now-generally-available-in-the/ba-p/4571842",
       "published": "2026-12-14T08:00:00+00:00",
@@ -46,15 +181,6 @@
       "blog": "Azure Dev Community",
       "blogId": "azuredevcommunityblog",
       "author": "leoyao"
-    },
-    {
-      "title": "After the Semantic Model: Next Steps to AI in Microsoft Fabric",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/after-the-semantic-model-next-steps-to-ai-in-microsoft-fabric/ba-p/4581645",
-      "published": "2026-12-14T03:22:20+00:00",
-      "summary": "A clean semantic model is not the finish line. It is the foundation that every AI experience in Fabric reads from. Copilot, ontologies, data agents and apps all lean on the same tables, relationships and measures. If the model is ambiguous, every one of them inherits the ambiguity. If the model is...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil"
     },
     {
       "title": "AD CS: Composite post-quantum certificates",
@@ -75,6 +201,15 @@
       "author": "saikishor"
     },
     {
+      "title": "Year in Review: Azure Cosmos DB in 2026",
+      "link": "https://devblogs.microsoft.com/cosmosdb/year-in-review-azure-cosmos-db-in-2026/",
+      "published": "2026-12-12T05:12:01+00:00",
+      "summary": "2026 was a big year for Azure Cosmos DB. We published 88 posts on this blog, took 17 capabilities to general availability, and opened more than a dozen new previews. Along the way we met many of you at Azure Cosmos DB Conf in April, Microsoft Build in June, both FabCons (Atlanta and Barcelona), and...",
+      "blog": "Azure Cosmos DB Blog",
+      "blogId": "cosmosdbblog",
+      "author": "Mark Brown"
+    },
+    {
       "title": "Announcing Public Preview of VM adaptive placement",
       "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-vm-adaptive-placement/ba-p/4572196",
       "published": "2026-12-11T22:17:04+00:00",
@@ -82,15 +217,6 @@
       "blog": "Azure Compute",
       "blogId": "azurecompute",
       "author": "LavanyaK"
-    },
-    {
-      "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/introducing-ingest-time-normalization-in-microsoft-sentinel-with/ba-p/4581163",
-      "published": "2026-12-11T18:45:25+00:00",
-      "summary": "Security teams collect data from a growing mix of cloud platforms, identity providers, network devices, and security tools. Each source brings its own formats and field names. Making that telemetry consistent takes work, often repeated every time a query runs. Ingest-time normalization moves that...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "chenjame"
     },
     {
       "title": "Trusted agents need trusted content: what’s new in Azure Document Intelligence and Content Understanding",
@@ -156,15 +282,6 @@
       "author": "yuvalpery"
     },
     {
-      "title": "Dynamic scale-out for massive object stores and growing workloads",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/dynamic-scale-out-for-massive-object-stores-and-growing/ba-p/4580028",
-      "published": "2026-12-10T20:29:22+00:00",
-      "summary": "Cloud workloads rarely grow predictably. Data platforms expand, traffic shifts, and AI pipelines can move rapidly from experimentation to production. Azure Blob Storage has long scaled to support that growth, and today we are updating the published scalability targets to reflect how the service...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "alijamil"
-    },
-    {
       "title": "Anticipating complexity without overengineering your .NET applications",
       "link": "https://devblogs.microsoft.com/visualstudio/anticipating-complexity-without-overengineering-your-net-applications/",
       "published": "2026-12-10T18:30:05+00:00",
@@ -186,7 +303,7 @@
       "title": "Year in Review: Microsoft SQL updates in 2026",
       "link": "https://devblogs.microsoft.com/azure-sql/year-in-review-microsoft-sql-updates-in-2026/",
       "published": "2026-12-10T17:37:42+00:00",
-      "summary": "That’s a wrap (almost) on 2026! I’m writing this one from home in Atlanta, which feels right in some ways, because this is where our year started with the first every SQLCon, but also because that’s where my two real Christmas trees are (yes, you read that correctly). In March, we kicked things off...",
+      "summary": "That’s a wrap (almost) on 2026! I’m writing this one from home in Atlanta, which feels right in some ways, because this is where our year started with the first ever SQLCon, but also because that’s where my two real Christmas trees are (yes, you read that correctly). In March, we kicked things off...",
       "blog": "Azure SQL Dev Corner",
       "blogId": "azuresqlblog",
       "author": "Anna Hoffman"
@@ -1632,15 +1749,6 @@
       "author": "sachincsheth"
     },
     {
-      "title": "Build trusted autonomous agents for your team with Microsoft Foundry",
-      "link": "https://devblogs.microsoft.com/foundry/build-trusted-autonomous-agents-for-your-team-with-microsoft-foundry/",
-      "published": "2026-11-19T19:53:30+00:00",
-      "summary": "Enterprises are all-in on AI agents, but the ROI hasn’t followed. What’s holding those agents back isn’t capability. Today’s agents can do remarkable work on their own. They can solve math problems that stumped mathematicians for decades, build functional operating systems from scratch, and teach...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Amanda Foster"
-    },
-    {
       "title": "Azure Infrastructure for Agentic AI",
       "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/azure-infrastructure-for-agentic-ai/ba-p/4574616",
       "published": "2026-11-19T18:29:01+00:00",
@@ -1785,15 +1893,6 @@
       "author": "Pamela_Fox"
     },
     {
-      "title": "Foundry IQ: now managed for you in every Foundry project",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/foundry-iq-now-managed-for-you-in-every-foundry-project/ba-p/4573316",
-      "published": "2026-11-18T21:07:29+00:00",
-      "summary": "Foundry IQ: Now managed for you in every Foundry project Building AI agents that can answer questions from your documents just got simpler. Today we're announcing that every Microsoft Foundry project will include a managed Foundry IQ resource. Create knowledge bases and ground agents directly from...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "fsunavala-msft"
-    },
-    {
       "title": "Join us in using AI Workflow Preview Feature in Microsoft Planetary Computer Pro",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-planetary-computer/join-us-in-using-ai-workflow-preview-feature-in-microsoft/ba-p/4571817",
       "published": "2026-11-18T20:56:36+00:00",
@@ -1864,24 +1963,6 @@
       "blog": "Azure Compute",
       "blogId": "azurecompute",
       "author": "ArpitaChatterjee"
-    },
-    {
-      "title": "Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to production inside your enterprise boundaries",
-      "link": "https://devblogs.microsoft.com/foundry/hosted-agents-foundry-agent-service-ignite-2026/",
-      "published": "2026-11-18T17:00:54+00:00",
-      "summary": "What is new for hosted agents in Foundry Agent Service at Ignite 2026: shared subnet IPs, private CA trust, network egress controls, deployment to your own AKS clusters, resilient execution and memory snapshots. The post Hosted agents in Foundry Agent Service at Ignite 2026: from pilot to...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Muzz Imam, Eamon O'Reilly"
-    },
-    {
-      "title": "Browser Automation Tool in Microsoft Foundry : Ignite’26 Announcements",
-      "link": "https://devblogs.microsoft.com/foundry/browser-automation-tool-ignite/",
-      "published": "2026-11-18T17:00:47+00:00",
-      "summary": "Enterprise-ready cloud browsers for every Foundry agent: MCP action batching, Live View and Take control, session recording, VNet injection, browser proxy, profile reuse, secret management, and CAPTCHA handling. The post Browser Automation Tool in Microsoft Foundry : Ignite’26 Announcements...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Nandini Muralidharan, Abhinav Premsekhar"
     },
     {
       "title": "Shrinking the trusted computing base for sensitive cloud workloads",
@@ -2280,15 +2361,6 @@
       "author": "apwestgarth"
     },
     {
-      "title": "Modernize more Windows applications with Managed Instance on Azure App Service",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/modernize-more-windows-applications-with-managed-instance-on/ba-p/4573885",
-      "published": "2026-11-17T20:06:41+00:00",
-      "summary": "For many organizations, the hardest part of modernizing a Windows web application isn't moving the code. It's understanding the dependencies that tie the application to its current server: installed components, registry settings, Windows services, network shares, and other operating system...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "apwestgarth"
-    },
-    {
       "title": "You can't code-review a prompt: redact PII in Azure Monitor logs",
       "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/you-can-t-code-review-a-prompt-redact-pii-in-azure-monitor-logs/ba-p/4572693",
       "published": "2026-11-17T20:06:25+00:00",
@@ -2314,15 +2386,6 @@
       "blog": "Azure Dev Community",
       "blogId": "azuredevcommunityblog",
       "author": "dushantharmal"
-    },
-    {
-      "title": "App Service Ignite 2026 Updates",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/app-service-ignite-2026-updates/ba-p/4572673",
-      "published": "2026-11-17T20:00:00+00:00",
-      "summary": "Building an app is only part of the job. Keeping it current, making it useful to agents, and figuring out what went wrong should not mean taking on more infrastructure work. The latest Azure App Service updates carry that thread from your first deployment to everyday production operations. Here are...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Byron Tardif"
     },
     {
       "title": "Announcing General Availability of Azure Ebsv6 VMs powered by Intel® Xeon® processor and Azure Boost",
@@ -2872,15 +2935,6 @@
       "blog": "High Performance Computing",
       "blogId": "azurehighperformancecomputingblog",
       "author": "wolfgangdesalvador"
-    },
-    {
-      "title": "From Purview Data Governance to the Fabric OneLake Catalog",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/from-purview-data-governance-to-the-fabric-onelake-catalog/ba-p/4573422",
-      "published": "2026-11-16T13:38:38+00:00",
-      "summary": "Paul Singh: PaulSingh and Rafia Aqil: Rafia_Aqil What is changing, What is available today, and How to transition without losing GOVERNANCE outcomes! Microsoft's data governance story is moving closer to the data. In Microsoft Fabric, the OneLake catalog is now the primary experience for...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil"
     },
     {
       "title": "Designing a Reliable AI Workflow on Azure: Production Lessons from Translation Automation",
