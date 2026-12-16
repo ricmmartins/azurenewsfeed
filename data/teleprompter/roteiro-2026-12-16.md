@@ -13,15 +13,46 @@ Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
+[BLOCO: Integrations on Azure]
+
+  ► Announcing the public preview of the NMS connector for Azure Logic Apps Standard
+    When you modernize an integration, you don’t always want to replace the message broker that applications already depend on. For instance, you might wa
+    Link: https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-the-nms-connector-for-azure/ba-p/4582429
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Azure Dev Community]
+
+  ► Interactive MCP Apps, now in the GitHub Copilot app
+    Developers love connecting the GitHub Copilot app to MCP servers, whether to search docs, query databases, file issues, or reach into the rest of thei
+    Link: https://techcommunity.microsoft.com/t5/microsoft-developer-community/interactive-mcp-apps-now-in-the-github-copilot-app/ba-p/4582202
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Azure AI Foundry]
+
+  ► GPT-6.3 Astra is broadly available in Microsoft Foundry
+    For teams looking to take full advantage of OpenAI's GPT-6.3 Astra, Microsoft Foundry is where you can put it to work in production, with the security
+    Link: https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/ba-p/4582566
+
+  ► Put Your Voice Agent on the Phone in Minutes with Microsoft Foundry
+    Voice agents in Microsoft Foundry now support telephony. You can connect an existing number from a cloud provider such as Twilio, use a Microsoft Team
+    Link: https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/put-your-voice-agent-on-the-phone-in-minutes-with-microsoft/ba-p/4577857
+
+  ► How Microsoft Foundry observes, evaluates and improves your agents, wherever they run
+    Everything in this post rests on one rule: no traces, nothing to watch, grade or improve. To make it concrete, I tested the full loop with 2 agents, o
+    Link: https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/how-microsoft-foundry-observes-evaluates-and-improves-your/ba-p/4581511
+
+[PAUSA]
+
+----------------------------------------
 [BLOCO: Apps on Azure]
 
   ► Inside ACR Artifact Cache: Minimizing Upstream Work
     By: Akash Singhal, Kiran Challa, Luis Dieguez, Nathan Anderson Introduction When a customer pulls an image directly from an upstream registry, the ups
     Link: https://techcommunity.microsoft.com/t5/apps-on-azure-blog/inside-acr-artifact-cache-minimizing-upstream-work/ba-p/4582548
-
-  ► From On-Premises to AKS: A GitOps Playbook for Modernizing Apps on Azure
-    Why this post: Moving an application from an on-premises Kubernetes cluster or a set of virtual machines to Azure Kubernetes Service (AKS) is rarely a
-    Link: https://techcommunity.microsoft.com/t5/apps-on-azure-blog/from-on-premises-to-aks-a-gitops-playbook-for-modernizing-apps/ba-p/4582360
 
 [PAUSA]
 
@@ -53,42 +84,6 @@ Vamos direto ao ponto.
   ► What’s New in Azure Boost — Ignite 2026
     AI applications thrive on fast networking, storage, and efficient data movement alongside powerful compute. Azure Boost provides a foundational layer 
     Link: https://techcommunity.microsoft.com/t5/azure-compute-blog/what-s-new-in-azure-boost-ignite-2026/ba-p/4582230
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Microsoft Foundry Blog]
-
-  ► CI/CD for prompt agents in Microsoft Foundry
-    Set up CI/CD for prompt agents in Microsoft Foundry. Use GitHub Actions to deploy changes, test each version, and choose when it goes live. The post C
-    Link: https://devblogs.microsoft.com/foundry/cicd-for-microsoft-foundry-prompt-agents/
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Networking]
-
-  ► Hollow Core Fiber in Azure’s network: Delivering in 2026 and scaling what’s next
-    Meeting the next wave of cloud and AI demand requires more than adding compute. Customers need a network with the capacity to grow alongside them and 
-    Link: https://techcommunity.microsoft.com/t5/azure-networking-blog/hollow-core-fiber-in-azure-s-network-delivering-in-2026-and/ba-p/4582365
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Storage]
-
-  ► Dynamic scale-out for massive object stores and growing workloads
-    Cloud workloads rarely grow predictably. Data platforms expand, traffic shifts, and AI pipelines can move rapidly from experimentation to production. 
-    Link: https://techcommunity.microsoft.com/t5/azure-storage-blog/dynamic-scale-out-for-massive-object-stores-and-growing/ba-p/4580028
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Linux & Open Source]
-
-  ► Project Pavilion Presence at KubeCon NA 2026
-    KubeCon + CloudNativeCon North America 2026 brought the cloud native community together in Salt Lake City from November 9 to 12. Microsoft-supported o
-    Link: https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/project-pavilion-presence-at-kubecon-na-2026/ba-p/4582343
 
 [PAUSA]
 

@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-16T05:57:59.230694+00:00",
-  "totalArticles": 327,
+  "lastUpdated": "2026-12-16T17:15:03.345649+00:00",
+  "totalArticles": 325,
   "articles": [
+    {
+      "title": "Announcing the public preview of the NMS connector for Azure Logic Apps Standard",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-the-nms-connector-for-azure/ba-p/4582429",
+      "published": "2026-12-16T17:11:45+00:00",
+      "summary": "When you modernize an integration, you don’t always want to replace the message broker that applications already depend on. For instance, you might want to move order processing to Azure while keeping an existing ActiveMQ Classic queue or build a new workflow that consumes messages from an AMQP 1.0...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "hcamposu"
+    },
+    {
+      "title": "Interactive MCP Apps, now in the GitHub Copilot app",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/interactive-mcp-apps-now-in-the-github-copilot-app/ba-p/4582202",
+      "published": "2026-12-16T05:30:00+00:00",
+      "summary": "Developers love connecting the GitHub Copilot app to MCP servers, whether to search docs, query databases, file issues, or reach into the rest of their workflow, and the app keeps adding support for new MCP features. The latest: MCP Apps! An MCP server can now return an interactive UI that renders...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "Pamela_Fox"
+    },
+    {
+      "title": "GPT-6.3 Astra is broadly available in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/ba-p/4582566",
+      "published": "2026-12-16T03:11:03+00:00",
+      "summary": "For teams looking to take full advantage of OpenAI's GPT-6.3 Astra, Microsoft Foundry is where you can put it to work in production, with the security, governance and deployment choices enterprise workloads need. Every model in Foundry meets Azure's bar for safety and security, and GPT-6.3 Astra is...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "Naomi Moneypenny"
+    },
     {
       "title": "Inside ACR Artifact Cache: Minimizing Upstream Work",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/inside-acr-artifact-cache-minimizing-upstream-work/ba-p/4582548",
@@ -30,6 +57,15 @@
       "author": "Rafia_Aqil"
     },
     {
+      "title": "Put Your Voice Agent on the Phone in Minutes with Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/put-your-voice-agent-on-the-phone-in-minutes-with-microsoft/ba-p/4577857",
+      "published": "2026-12-15T19:00:00+00:00",
+      "summary": "Voice agents in Microsoft Foundry now support telephony. You can connect an existing number from a cloud provider such as Twilio, use a Microsoft Teams Phone line, or connect your own SIP trunk through Direct SIP (preview). Foundry handles the call audio, so you don’t need to build a bridge between...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "LiangXu"
+    },
+    {
       "title": "Microsoft Entra ID in Aspire 17: No secrets, no hard-coded redirect URIs",
       "link": "https://devblogs.microsoft.com/aspire/aspire-entra-id-integration/",
       "published": "2026-12-15T18:05:00+00:00",
@@ -46,6 +82,15 @@
       "blog": "Azure Compute",
       "blogId": "azurecompute",
       "author": "Max_Uritsky"
+    },
+    {
+      "title": "How Microsoft Foundry observes, evaluates and improves your agents, wherever they run",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/how-microsoft-foundry-observes-evaluates-and-improves-your/ba-p/4581511",
+      "published": "2026-12-15T17:31:00+00:00",
+      "summary": "Everything in this post rests on one rule: no traces, nothing to watch, grade or improve. To make it concrete, I tested the full loop with 2 agents, one running on Foundry and another one running locally. Here is how the loop works, what changes when an agent lives outside Foundry, and the few...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "throtta"
     },
     {
       "title": "CI/CD for prompt agents in Microsoft Foundry",
@@ -127,6 +172,15 @@
       "blog": "Microsoft Foundry Blog",
       "blogId": "foundryblog",
       "author": "Natalie Kershaw, Emma Ning"
+    },
+    {
+      "title": "Introducing GPT-image-2.6 Flare and Sunburst in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/introducing-gpt-image-2-6-flare-and-sunburst-in-microsoft/ba-p/4582107",
+      "published": "2026-12-14T23:29:08+00:00",
+      "summary": "Today, Azure OpenAI GPT-image-2.6 Flare and GPT-image-2.6 Sunburst are rolling out in Microsoft Foundry. GPT-image-2.6 is the next iteration of OpenAI's image generation models, building on the GPT-Image-2.5 generation already available in Foundry. It gives developers and creative teams two...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "alexanderhughes"
     },
     {
       "title": "Introducing ingest-time normalization in Microsoft Sentinel with managed parsers",
@@ -921,15 +975,6 @@
       "author": "SapnaGiddegowda"
     },
     {
-      "title": "Gulf Air's Continuous Improvement Journey with Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gulf-air-s-continuous-improvement-journey-with-microsoft-foundry/ba-p/4574913",
-      "published": "2026-12-01T20:26:48+00:00",
-      "summary": "On November 9, Gulf Air reached a milestone: two AI agents in its Falcon Eye application—a voice agent and a chat agent—went live for users. The milestone did not come from finding one perfect prompt. Gulf Air had spent weeks building a demanding pool of evaluation questions, studying traces,...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "hanch"
-    },
-    {
       "title": "One Invoice Workflow, Three Ways to Run It in Microsoft Foundry",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/one-invoice-workflow-three-ways-to-run-it-in-microsoft-foundry/ba-p/4576431",
       "published": "2026-12-01T20:17:21+00:00",
@@ -1072,15 +1117,6 @@
       "blog": "Azure Architecture",
       "blogId": "azurearchitectureblog",
       "author": "abigi"
-    },
-    {
-      "title": "Turn Human Feedback into a Reusable Quality Bar for AI Agents",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/turn-human-feedback-into-a-reusable-quality-bar-for-ai-agents/ba-p/4574554",
-      "published": "2026-11-30T17:34:11+00:00",
-      "summary": "Human-in-the-loop for evaluation quality is now in public preview in Microsoft Foundry, announced at Microsoft Ignite on November 17, 2026. Your agent handled 10,000 conversations last week. Your team reviewed 50 and uncovered critical issues. But what happens to those findings? Too often, they end...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "YanChen"
     },
     {
       "title": "Ignite 2026: The next era of AI starts with the infrastructure beneath it",
@@ -1515,15 +1551,6 @@
       "author": "Artur Karachev"
     },
     {
-      "title": "Turn Agent Insights into Improvements",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/turn-agent-insights-into-improvements/ba-p/4575204",
-      "published": "2026-11-23T18:00:00+00:00",
-      "summary": "What insight optimization does A retail assistant can answer quickly, call its tools successfully, and still skip a step that matters. Perhaps it recommends an order change before checking eligibility. The request returns no infrastructure error, but the conversation does not meet the team's...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "jcasantos"
-    },
-    {
       "title": "Evidence before autonomy: Designing multi-agent battery passports on Azure",
       "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/evidence-before-autonomy-designing-multi-agent-battery-passports/ba-p/4575061",
       "published": "2026-11-23T17:37:56+00:00",
@@ -1567,15 +1594,6 @@
       "blog": "Linux & Open Source",
       "blogId": "linuxandopensourceblog",
       "author": "jimperrin"
-    },
-    {
-      "title": "Autonomous AI Cyberattacks: Architecting Cyber Defense with Azure",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/autonomous-ai-cyberattacks-architecting-cyber-defense-with-azure/ba-p/4574658",
-      "published": "2026-11-23T15:00:00+00:00",
-      "summary": "Attackers do not need a new vulnerability to change the economics of cyber defense. They can use AI agents to compare patches, identify likely weaknesses, generate candidate exploits, test them, and repeat the loop at machine speed. A recent NDTV report highlighted Google Threat Intelligence...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "PavanKalyanChilakalapalli"
     },
     {
       "title": "Control hybrid path selection with route maps in Azure Route Server",
@@ -2505,15 +2523,6 @@
       "author": "lily-ma"
     },
     {
-      "title": "Azure API Management Applications feature now available in public preview to all customers",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-api-management-applications-feature-now-available-in/ba-p/4573993",
-      "published": "2026-11-17T19:03:29+00:00",
-      "summary": "We are excited to announce that the Applications feature in Azure API Management is now available in public preview to all customers, with no sign-up or registration required. Applications introduce a streamlined, application-centric approach to managing API consumption, helping organizations...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Sreekanth_Thirthala"
-    },
-    {
       "title": "Announcing the Configuration Manager connector for Azure Arc (preview)",
       "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/announcing-the-configuration-manager-connector-for-azure-arc/ba-p/4569994",
       "published": "2026-11-17T18:52:52+00:00",
@@ -2917,33 +2926,6 @@
       "blog": "Governance & Management",
       "blogId": "azuregovernanceandmanagementblog",
       "author": "torreyt"
-    },
-    {
-      "title": "Engineering an Agentic Scheduler",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/engineering-an-agentic-scheduler/ba-p/4564637",
-      "published": "2026-11-16T15:05:10+00:00",
-      "summary": "Authors: Gabriel Sze and Weixian Zhang 1. Engineering an Agentic Scheduler Moving from low-code to pro-code AI development brings greater flexibility and control, but also raises an important engineering question: how do we give AI the freedom to reason while ensuring its decisions remain reliable,...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "gabrielsze"
-    },
-    {
-      "title": "Unlock multi-region HPC capabilities with Azure CycleCloud",
-      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/unlock-multi-region-hpc-capabilities-with-azure-cyclecloud/ba-p/4573517",
-      "published": "2026-11-16T14:03:28+00:00",
-      "summary": "As HPC workloads grow, organizations need the flexibility to access more compute capacity without adding complexity to how they manage data. Expanding across regions can unlock new resources, but moving data between environments often introduces additional operational overhead. The Azure CycleCloud...",
-      "blog": "High Performance Computing",
-      "blogId": "azurehighperformancecomputingblog",
-      "author": "wolfgangdesalvador"
-    },
-    {
-      "title": "Designing a Reliable AI Workflow on Azure: Production Lessons from Translation Automation",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/designing-a-reliable-ai-workflow-on-azure-production-lessons/ba-p/4571175",
-      "published": "2026-11-16T08:00:00+00:00",
-      "summary": "Many teams can build an AI prototype that works. A trigger arrives, the model produces a plausible response, and the demo ends with the expected file or message. But what happens when that prototype becomes a workflow that other people depend on? Imagine an AI-assisted process that prepares a...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "MinseokSong"
     }
   ]
 }
