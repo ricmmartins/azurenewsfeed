@@ -1,33 +1,15 @@
 {
-  "lastUpdated": "2026-12-17T13:03:46.166242+00:00",
-  "totalArticles": 314,
+  "lastUpdated": "2026-12-17T19:01:00.329158+00:00",
+  "totalArticles": 282,
   "articles": [
     {
-      "title": "Agentic ITOps in Practice: Morning CVE Checks with Azure SRE Agent",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/agentic-itops-in-practice-morning-cve-checks-with-azure-sre/ba-p/4583217",
-      "published": "2026-12-17T10:44:52+00:00",
-      "summary": "Whenever a critical CVSS 10.0 vulnerability drops overnight (like CVE-2026-125690), my morning starts with the same questions. Did we install that package on any of our Azure VMs? What about VMs that are currently stopped? And if the vendor ships separate fixes per release branch (15.84.7 for 15.x,...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "yama_pan"
-    },
-    {
-      "title": "From Sentinel Analytics Rules to Defender Custom Detections",
-      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/from-sentinel-analytics-rules-to-defender-custom-detections/ba-p/4583140",
-      "published": "2026-12-17T04:06:15+00:00",
-      "summary": "The problem: paying twice for the same telemetry Many organisations that onboarded Microsoft Sentinel to the Microsoft Defender portal still ingest Defender XDR Advanced Hunting tables such as DeviceProcessEvents, DeviceNetworkEvents and EmailEvents into their Log Analytics workspace. Often the...",
-      "blog": "Core Infrastructure & Security",
-      "blogId": "coreinfrastructureandsecurityblog",
-      "author": "absharan"
-    },
-    {
-      "title": "Planning your IPv6 journey on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/planning-your-ipv6-journey-on-azure/ba-p/4582547",
-      "published": "2026-12-16T22:48:37+00:00",
-      "summary": "IPv4 address space is a finite resource, with well-known constraints on public IPv4 inventory. For many enterprises, the immediate constraint has become private IPv4: the RFC 1918 ranges allocated across cloud environments, datacenters, branch offices, and acquired environments. Every new workload...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "nleut"
+      "title": "Keyless SMB access to Azure Files for Windows workloads on Azure Batch",
+      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/keyless-smb-access-to-azure-files-for-windows-workloads-on-azure/ba-p/4583277",
+      "published": "2026-12-17T18:08:47+00:00",
+      "summary": "Many traditional Windows HPC applications rely on shared file storage to read input data and write results. When moving these workloads to Azure Batch, we often want to preserve this behavior without modifying the application, while complying with organizational security and governance policies...",
+      "blog": "High Performance Computing",
+      "blogId": "azurehighperformancecomputingblog",
+      "author": "damocelj"
     },
     {
       "title": "From Purview Data Governance to the Fabric OneLake Catalog",
@@ -46,15 +28,6 @@
       "blog": "Azure Infrastructure",
       "blogId": "azureinfrastructureblog",
       "author": "ohadjas"
-    },
-    {
-      "title": "Expanding Microsoft Sentinel CCF Support to Azure Government (Public Preview)",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/expanding-microsoft-sentinel-ccf-support-to-azure-government/ba-p/4580104",
-      "published": "2026-12-16T18:00:00+00:00",
-      "summary": "Microsoft Sentinel continues to expand its data integration capabilities to help organizations access the security solutions and telemetry they need across their environments. For government and public-sector organizations, that means making more of the Microsoft Sentinel connector ecosystem...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "Hicham Fikri"
     },
     {
       "title": "Interactive MCP Apps, now in the GitHub Copilot app",
@@ -2415,6 +2388,15 @@
       "author": "Ivan_Varnitski"
     },
     {
+      "title": "Introducing Geo-redundancy in Azure App Service: Simplify multi-region application resilience",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-geo-redundancy-in-azure-app-service-simplify-multi/ba-p/4573896",
+      "published": "2026-11-17T20:06:43+00:00",
+      "summary": "Building resilient applications across Azure regions has traditionally required teams to deploy and maintain separate applications, coordinate application updates and configuration, and manage traffic routing and failover. While these capabilities are essential for business-critical applications,...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "apwestgarth"
+    },
+    {
       "title": "You can't code-review a prompt: redact PII in Azure Monitor logs",
       "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/you-can-t-code-review-a-prompt-redact-pii-in-azure-monitor-logs/ba-p/4572693",
       "published": "2026-11-17T20:06:25+00:00",
@@ -2557,276 +2539,6 @@
       "blog": "Integrations on Azure",
       "blogId": "integrationsonazureblog",
       "author": "lily-ma"
-    },
-    {
-      "title": "Announcing the Configuration Manager connector for Azure Arc (preview)",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/announcing-the-configuration-manager-connector-for-azure-arc/ba-p/4569994",
-      "published": "2026-11-17T18:52:52+00:00",
-      "summary": "If you run Microsoft Configuration Manager, you already have one of the best records of your servers: what's deployed, which roles are running and which applications are installed. Until now, getting that picture into Azure meant installing the Azure Connected Machine agent on every machine. For...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "Mason_Torres"
-    },
-    {
-      "title": "Get your Arc-enabled Windows servers back online faster with Windows Recovery Environment (preview)",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/get-your-arc-enabled-windows-servers-back-online-faster-with/ba-p/4572573",
-      "published": "2026-11-17T18:52:31+00:00",
-      "summary": "When a server hits a critical failure like a stop error, every minute offline counts, and getting to a machine in a remote datacenter or branch office is rarely quick. That's where Windows Recovery Environment (WinRE) comes in. This built-in recovery environment starts automatically when Windows...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "yunishussein"
-    },
-    {
-      "title": "Building Linux Innovations in the AI Era and Community Contributions",
-      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/building-linux-innovations-in-the-ai-era-and-community/ba-p/4573973",
-      "published": "2026-11-17T18:52:00+00:00",
-      "summary": "At this time of Ignite, the spotlight is on innovations. New AI infrastructure, new silicon, and new services take center stage. This is also the right moment to highlight a different kind of innovation. It is the work Microsoft contributes to the open-source community, the work that rarely makes...",
-      "blog": "Linux & Open Source",
-      "blogId": "linuxandopensourceblog",
-      "author": "KashanK"
-    },
-    {
-      "title": "Accelerate development and AI agent integration with Azure Cosmos DB",
-      "link": "https://devblogs.microsoft.com/cosmosdb/azure-cosmos-db-ai-agent-developer-tools/",
-      "published": "2026-11-17T18:45:56+00:00",
-      "summary": "Building applications with Azure Cosmos DB involves more than writing queries. Developers need to make data-modeling decisions, understand how their workloads behave, and connect application data to emerging AI experiences. They also need the flexibility to work in their preferred environment,...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Sajeetharan Sinnathurai"
-    },
-    {
-      "title": "Announcing the General Availability of the Azure Cosmos DB SDK for Rust!",
-      "link": "https://devblogs.microsoft.com/cosmosdb/announcing-the-general-availability-of-the-azure-cosmos-db-sdk-for-rust/",
-      "published": "2026-11-17T18:45:35+00:00",
-      "summary": "The Azure Cosmos DB SDK for Rust is now generally available. It is a native client for Azure Cosmos DB for NoSQL, built for production workloads, and it builds on the public preview we shipped earlier this year. The theme of this release is simple: the SDK comes with the right defaults for...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Theo van Kraay"
-    },
-    {
-      "title": "Generally available: Control shared workloads with throughput buckets in Azure Cosmos DB",
-      "link": "https://devblogs.microsoft.com/cosmosdb/generally-available-control-shared-workloads-with-throughput-buckets-in-azure-cosmos-db/",
-      "published": "2026-11-17T18:45:20+00:00",
-      "summary": "Today, we’re excited to announce the general availability of throughput buckets in Azure Cosmos DB for NoSQL. You can now set workload-level throughput limits within a shared container, so background work has a clear boundary without requiring a separate copy of your data. The challenge: competing...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Richa Gaur"
-    },
-    {
-      "title": "Improve search relevance with semantic reranking and BM25 score projection in Azure Cosmos DB",
-      "link": "https://devblogs.microsoft.com/cosmosdb/improve-search-relevance-with-semantic-reranking-and-bm25-score-projection-in-azure-cosmos-db/",
-      "published": "2026-11-17T18:45:12+00:00",
-      "summary": "At Ignite 2026 on November 17, we are announcing two generally available capabilities in Azure Cosmos DB to help you build better search experiences: Semantic reranker in Azure Cosmos DB Score projection for full-text ranking These capabilities let you improve result quality and make ranking...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Madeline Egan"
-    },
-    {
-      "title": "Simplify AI retrieval with embedding generation using Microsoft-Embedding-1",
-      "link": "https://devblogs.microsoft.com/cosmosdb/microsoft-embedding-one/",
-      "published": "2026-11-17T18:45:11+00:00",
-      "summary": "Most enterprise knowledge doesn’t live in clean text. It lives in charts, tables, scanned pages, and diagrams, where text-only search often misses it: Financial reports: An analyst asks, “Which region’s revenue fell in Q3?” The answer is a bar in a chart on page 14, and no sentence on the page says...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Khelan Modi"
-    },
-    {
-      "title": "Simplify Kubernetes operations with Upgrade Insights and GitOps with Azure Kubernetes Fleet Manager",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/simplify-kubernetes-operations-with-upgrade-insights-and-gitops/ba-p/4569134",
-      "published": "2026-11-17T18:45:00+00:00",
-      "summary": "As organizations expand their Kubernetes environments, operating clusters consistently becomes increasingly challenging. Platform teams may be responsible for hundreds or even thousands of clusters distributed across Azure, on-premises datacenters, edge locations, and other clouds. At this scale,...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "Poornima99"
-    },
-    {
-      "title": "Announcing General Availability of GCP support in the Azure Arc Multicloud Connector",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/announcing-general-availability-of-gcp-support-in-the-azure-arc/ba-p/4571208",
-      "published": "2026-11-17T18:45:00+00:00",
-      "summary": "We're excited to announce the general availability of Google Cloud Platform (GCP) support in the Multicloud Connector enabled by Azure Arc! For teams that have been evaluating the GCP connector in Public Preview, you can build on the experience you already know: discover supported Google Cloud...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "jalenmcg"
-    },
-    {
-      "title": "Build intelligent physical systems with Azure Local (preview) on NVIDIA Jetson",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/build-intelligent-physical-systems-with-azure-local-preview-on/ba-p/4574150",
-      "published": "2026-11-17T18:45:00+00:00",
-      "summary": "In factories, warehouses, retail stores, and field sites, a new generation of systems can perceive what's in front of them, reason about it, and act: a robot arm that adapts to each part it handles, a camera that catches a defect before it ships, a sensor that hears a failing bearing before it...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "Cosmos_Darwin"
-    },
-    {
-      "title": "Azure VM Applications for Azure Arc-enabled servers now in Public Preview",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/azure-vm-applications-for-azure-arc-enabled-servers-now-in/ba-p/4574065",
-      "published": "2026-11-17T18:45:00+00:00",
-      "summary": "VM Applications let organizations package, version, share, deploy and manage applications on VMs using Azure Compute Gallery. Today, we’re announcing the Public Preview of VM Applications for Azure Arc-enabled servers, extending these capabilities beyond Azure VMs to servers running on-premises, at...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "yunishussein"
-    },
-    {
-      "title": "Expanding Multicloud Management with Azure Arc",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/expanding-multicloud-management-with-azure-arc/ba-p/4571205",
-      "published": "2026-11-17T18:45:00+00:00",
-      "summary": "For many organizations, applications run across Azure, AWS, and Google Cloud. Across that environment, teams face familiar questions: What resources do we have? Are they connected to our management tools? How do we assess their security configuration? And how do we take action without constantly...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "jalenmcg"
-    },
-    {
-      "title": "Securing Azure Arc-enabled servers with TPM-backed identity and user-assigned identities (preview)",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/securing-azure-arc-enabled-servers-with-tpm-backed-identity-and/ba-p/4570025",
-      "published": "2026-11-17T18:45:00+00:00",
-      "summary": "As organizations expand their hybrid environments, protecting server identities becomes increasingly critical. Azure Arc-enabled servers use managed identities to securely access Azure services, and until now those identity credentials have been stored on disk and protected by local access...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "yunishussein"
-    },
-    {
-      "title": "Blob Storage Turbo Tier: High performance with object storage scale and economics",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/blob-storage-turbo-tier-high-performance-with-object-storage/ba-p/4573491",
-      "published": "2026-11-17T18:45:00+00:00",
-      "summary": "At Microsoft Ignite, we are introducing the preview of Turbo tier for Azure Blob Storage, built for AI and other data-intensive workloads that increasingly put storage on the critical path of compute. Training pipelines need to continuously feed data to GPUs. Inference services need fast access to...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "BenedictBerger"
-    },
-    {
-      "title": "Redefining application load balancing in Azure Application Gateway",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/redefining-application-load-balancing-in-azure-application/ba-p/4572687",
-      "published": "2026-11-17T18:44:47+00:00",
-      "summary": "By Jay Soni (Senior Product Manager) and Jordi Rey (Product Manager), Azure Application Gateway Modern applications change quickly. Teams run A/B experiments, version their APIs, tailor experiences by client and tenant, and serve AI models across reserved and pay-as-you-go capacity. Azure...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "vnamani"
-    },
-    {
-      "title": "Secure AI. Secure with AI. Introducing the next chapter of Azure Firewall.",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/secure-ai-secure-with-ai-introducing-the-next-chapter-of-azure/ba-p/4573399",
-      "published": "2026-11-17T18:42:28+00:00",
-      "summary": "Author(s): Ashish Jain, Partner Group Product Manager, Network & AI Security, with Pankaj Garg, Corporate Vice President (CVP), & Vijayan Ramakrishnan, Vice-President (VP), Azure Core Networking. AI is changing how enterprises build applications, empower employees, and deliver value. It is also...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "Ashish__Jain"
-    },
-    {
-      "title": "Introducing Agent Grid",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/introducing-agent-grid/ba-p/4573407",
-      "published": "2026-11-17T18:42:08+00:00",
-      "summary": "A single request to an AI agent can set an entire network in motion. To prepare a customer briefing, an agent might consult a large language model, delegate research to another agent, invoke an MCP tool, query a platform service, retrieve records from a SaaS application, and search the internet....",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "Ashish__Jain"
-    },
-    {
-      "title": "From recordings to insights: Azure Bastion brings AI to privileged session review",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/from-recordings-to-insights-azure-bastion-brings-ai-to/ba-p/4573409",
-      "published": "2026-11-17T18:41:56+00:00",
-      "summary": "A privileged session can last an hour. A risky action can take seconds. For security teams, finding those seconds has often meant watching the entire recording. Multiply that effort across administrators, virtual machines, and daily operations, and even a small or midsize enterprise can accumulate...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "Ashish__Jain"
-    },
-    {
-      "title": "Connecting clouds and the last mile with Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/connecting-clouds-and-the-last-mile-with-azure/ba-p/4573283",
-      "published": "2026-11-17T18:41:38+00:00",
-      "summary": "By Sudha Mahajan, Partner PM, Azure Networking, and Pankaj Garg, CVP, Azure Networking In August, we introduced the public preview of Azure Multicloud Interconnect with Amazon Web Services (AWS) and described a simple goal: making the network the easiest part of a multicloud strategy, not the...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "Sudha_Mahajan"
-    },
-    {
-      "title": "What’s new in Azure Cosmos DB at Microsoft Ignite 2026",
-      "link": "https://devblogs.microsoft.com/cosmosdb/whats-new-azure-cosmos-db-ignite-2026/",
-      "published": "2026-11-17T18:33:17+00:00",
-      "summary": "At Microsoft Ignite 2026, we’re introducing new Azure Cosmos DB capabilities that help developers accelerate application development, build intelligent AI-powered experiences, and run production workloads with greater confidence. From AI-assisted development and agent tooling to improved search...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Kirill Gavrylyuk"
-    },
-    {
-      "title": "Ignite 2026: What's new in Microsoft Sentinel",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/ignite-2026-what-s-new-in-microsoft-sentinel/ba-p/4571174",
-      "published": "2026-11-17T18:15:00+00:00",
-      "summary": "Co-author: Vivek Kokkengada Microsoft Ignite 2026 is here, and we're excited to share what's new in Microsoft Sentinel. We’re making it easier for security teams to unify operations, connect and use more security data, and accelerate detection and response, all within the Microsoft Defender portal....",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "Dana_Bargury"
-    },
-    {
-      "title": "Azure Databricks delivers new integrations for enterprise intelligence to use, build, and govern AI",
-      "link": "https://techcommunity.microsoft.com/t5/azure-databricks/azure-databricks-delivers-new-integrations-for-enterprise/ba-p/4574157",
-      "published": "2026-11-17T18:11:54+00:00",
-      "summary": "At Microsoft Ignite 2026, we are announcing new integrations that bring Azure Databricks intelligence into Microsoft 365 Copilot and Copilot Cowork, connect business meaning through Genie Ontology alongside Microsoft IQ, and bring Genie agents into enterprise agent oversight. The goal is to help...",
-      "blog": "Azure Databricks",
-      "blogId": "azure-databricks",
-      "author": "AnaviNahar"
-    },
-    {
-      "title": "Simplify server management at scale with the new Essential Machine Management dashboard",
-      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/simplify-server-management-at-scale-with-the-new-essential/ba-p/4573934",
-      "published": "2026-11-17T17:38:10+00:00",
-      "summary": "We are excited to announce the new Essential Machine Management dashboard, a single place to discover issues such as extension failures and policy compliance, track coverage of management services across your Azure subscriptions, and simplify operations across your infrastructure. Essential Machine...",
-      "blog": "Governance & Management",
-      "blogId": "azuregovernanceandmanagementblog",
-      "author": "Meagan McCrory"
-    },
-    {
-      "title": "Machine Configuration @ Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/machine-configuration-ignite-2026/ba-p/4573872",
-      "published": "2026-11-17T17:08:14+00:00",
-      "summary": "This year at Microsoft Ignite, we are excited to share some big updates to Azure Machine Configuration that will allow you to more efficiently understand and govern your machines in Azure. In this blog, we will share details of the new Machine Configuration hub in Azure Portal and the new features...",
-      "blog": "Governance & Management",
-      "blogId": "azuregovernanceandmanagementblog",
-      "author": "sydneykarimi"
-    },
-    {
-      "title": "Announcing gated preview of next-gen Azure confidential VMs with 5th Generation AMD EPYC™ processor",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/announcing-gated-preview-of-next-gen-azure-confidential-vms-with/ba-p/4570276",
-      "published": "2026-11-17T17:05:51+00:00",
-      "summary": "Today, we’re announcing the gated preview of Azure’s next generation v7 confidential virtual machines (CVMs), powered by 5th Generation AMD EPYC™ (“Turin”) processor with Secure Encrypted Virtualization (SEV). The gated preview includes six new VM series spanning general-purpose and...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "Krishnaprasad_Hande"
-    },
-    {
-      "title": "What’s New in Azure Confidential Computing — Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/what-s-new-in-azure-confidential-computing-ignite-2026/ba-p/4573909",
-      "published": "2026-11-17T17:05:44+00:00",
-      "summary": "Protecting the workloads that matter most Useful AI depends on the records and expertise that organizations work hardest to protect such as patient information, financial histories, proprietary models and the context an agent uses to act. Customers want to put that information to work without...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "VikasBhatia"
-    },
-    {
-      "title": "Now in public preview: DISA STIG benchmarks and per-rule auto-remediation for Linux",
-      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/now-in-public-preview-disa-stig-benchmarks-and-per-rule-auto/ba-p/4570619",
-      "published": "2026-11-17T16:30:00+00:00",
-      "summary": "In our previous announcement, we shared that built-in CIS Benchmark auditing for Linux was now Generally Available. We also said that STIG benchmarks and granular auto-remediation were coming next. Today we're excited to bring both into Public Preview: per-rule auto-remediation for CIS Benchmarks,...",
-      "blog": "Linux & Open Source",
-      "blogId": "linuxandopensourceblog",
-      "author": "pallakatos"
-    },
-    {
-      "title": "From 50 VMs to Fully Managed: Moving 1 PB from Amazon S3 to Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-migration-and/from-50-vms-to-fully-managed-moving-1-pb-from-amazon-s3-to-azure/ba-p/4537165",
-      "published": "2026-11-17T15:40:19+00:00",
-      "summary": "Every wedding, every newborn session, every graduation portrait a professional photographer delivers has to live somewhere safe, fast, and affordable—often for years. For one leading professional-photography SaaS platform—which powers galleries, client proofing, and print sales for tens of...",
-      "blog": "Azure Migration",
-      "blogId": "azuremigrationblog",
-      "author": "ohadsenior"
-    },
-    {
-      "title": "Confidential AI on AKS: Running Phi-4-mini with KAITO and Azure NCC H100 GPUs",
-      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/confidential-ai-on-aks-running-phi-4-mini-with-kaito-and-azure/ba-p/4573943",
-      "published": "2026-11-17T14:00:00+00:00",
-      "summary": "Why confidential GPUs matter For organizations working with sensitive data, securing AI means more than encrypting storage and network traffic. During inference, applications must process prompts, model weights, intermediate calculations, and generated tokens in memory. Confidential computing...",
-      "blog": "High Performance Computing",
-      "blogId": "azurehighperformancecomputingblog",
-      "author": "KentAltena12"
     }
   ]
 }
