@@ -1,15 +1,96 @@
 {
-  "lastUpdated": "2026-12-17T05:52:07.471433+00:00",
-  "totalArticles": 312,
+  "lastUpdated": "2026-12-17T13:03:46.166242+00:00",
+  "totalArticles": 314,
   "articles": [
+    {
+      "title": "Agentic ITOps in Practice: Morning CVE Checks with Azure SRE Agent",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/agentic-itops-in-practice-morning-cve-checks-with-azure-sre/ba-p/4583217",
+      "published": "2026-12-17T10:44:52+00:00",
+      "summary": "Whenever a critical CVSS 10.0 vulnerability drops overnight (like CVE-2026-125690), my morning starts with the same questions. Did we install that package on any of our Azure VMs? What about VMs that are currently stopped? And if the vendor ships separate fixes per release branch (15.84.7 for 15.x,...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "yama_pan"
+    },
+    {
+      "title": "From Sentinel Analytics Rules to Defender Custom Detections",
+      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/from-sentinel-analytics-rules-to-defender-custom-detections/ba-p/4583140",
+      "published": "2026-12-17T04:06:15+00:00",
+      "summary": "The problem: paying twice for the same telemetry Many organisations that onboarded Microsoft Sentinel to the Microsoft Defender portal still ingest Defender XDR Advanced Hunting tables such as DeviceProcessEvents, DeviceNetworkEvents and EmailEvents into their Log Analytics workspace. Often the...",
+      "blog": "Core Infrastructure & Security",
+      "blogId": "coreinfrastructureandsecurityblog",
+      "author": "absharan"
+    },
+    {
+      "title": "Planning your IPv6 journey on Azure",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/planning-your-ipv6-journey-on-azure/ba-p/4582547",
+      "published": "2026-12-16T22:48:37+00:00",
+      "summary": "IPv4 address space is a finite resource, with well-known constraints on public IPv4 inventory. For many enterprises, the immediate constraint has become private IPv4: the RFC 1918 ranges allocated across cloud environments, datacenters, branch offices, and acquired environments. Every new workload...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "nleut"
+    },
+    {
+      "title": "From Purview Data Governance to the Fabric OneLake Catalog",
+      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/from-purview-data-governance-to-the-fabric-onelake-catalog/ba-p/4573422",
+      "published": "2026-12-16T19:30:49+00:00",
+      "summary": "Paul Singh: PaulSingh and Rafia Aqil: Rafia_Aqil What is changing, What is available today, and How to transition without losing GOVERNANCE outcomes! Microsoft's data governance story is moving closer to the data. In Microsoft Fabric, the OneLake catalog is now the primary experience for...",
+      "blog": "Analytics on Azure",
+      "blogId": "analyticsonazure",
+      "author": "Rafia_Aqil"
+    },
+    {
+      "title": "What Customers Asked of Sovereignty in 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/what-customers-asked-of-sovereignty-in-2026/ba-p/4582776",
+      "published": "2026-12-16T18:56:18+00:00",
+      "summary": "At our Frontier Tour event in Paris this fall, a public-sector leader asked us a question I heard frequently over the year: how can you demonstrate that our AI data does not leave the sovereign boundary? Not \"do you promise.\" Demonstrate That one word sums up 2026 for me. Banks, public agencies and...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "ohadjas"
+    },
+    {
+      "title": "Expanding Microsoft Sentinel CCF Support to Azure Government (Public Preview)",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/expanding-microsoft-sentinel-ccf-support-to-azure-government/ba-p/4580104",
+      "published": "2026-12-16T18:00:00+00:00",
+      "summary": "Microsoft Sentinel continues to expand its data integration capabilities to help organizations access the security solutions and telemetry they need across their environments. For government and public-sector organizations, that means making more of the Microsoft Sentinel connector ecosystem...",
+      "blog": "Microsoft Sentinel",
+      "blogId": "microsoftsentinelblog",
+      "author": "Hicham Fikri"
+    },
     {
       "title": "Interactive MCP Apps, now in the GitHub Copilot app",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/interactive-mcp-apps-now-in-the-github-copilot-app/ba-p/4582202",
-      "published": "2026-12-16T05:30:00+00:00",
+      "published": "2026-12-16T17:55:23+00:00",
       "summary": "Developers love connecting the GitHub Copilot app to MCP servers, whether to search docs, query databases, file issues, or reach into the rest of their workflow, and the app keeps adding support for new MCP features. The latest: MCP Apps! An MCP server can now return an interactive UI that renders...",
       "blog": "Azure Dev Community",
       "blogId": "azuredevcommunityblog",
       "author": "Pamela_Fox"
+    },
+    {
+      "title": "Announcing the public preview of the NMS connector for Azure Logic Apps Standard",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-the-nms-connector-for-azure/ba-p/4582429",
+      "published": "2026-12-16T17:11:45+00:00",
+      "summary": "When you modernize an integration, you don’t always want to replace the message broker that applications already depend on. For instance, you might want to move order processing to Azure while keeping an existing ActiveMQ Classic queue or build a new workflow that consumes messages from an AMQP 1.0...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "hcamposu"
+    },
+    {
+      "title": "Centralized Gateway Governance and User Delegation for Microsoft Foundry Hosted Agents",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/centralized-gateway-governance-and-user-delegation-for-microsoft/ba-p/4581893",
+      "published": "2026-12-16T16:00:00+00:00",
+      "summary": "When your enterprise agent calls a downstream API, whose identity should it use: the user’s, the application’s, or its own? Get it wrong, and you will either block legitimate requests or create security gaps that bypass your governance controls. This article presents a three-token architecture that...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "neaga"
+    },
+    {
+      "title": "Inside Azure Linux 4: how we approach security from source to runtime",
+      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/inside-azure-linux-4-how-we-approach-security-from-source-to/ba-p/4562521",
+      "published": "2026-12-16T13:15:15+00:00",
+      "summary": "Azure Linux 4 is generally available. We build, test, sign, and service its operating system packages. On a general-purpose virtual machine (VM), you decide which services are reachable, what activity to audit, and when to apply updates. From upstream source to a running, serviced system. View the...",
+      "blog": "Linux & Open Source",
+      "blogId": "linuxandopensourceblog",
+      "author": "pallakatos"
     },
     {
       "title": "GPT-6.3 Astra is broadly available in Microsoft Foundry",
@@ -34,15 +115,6 @@
       "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/after-the-semantic-model-next-steps-to-ai-in-microsoft-fabric/ba-p/4581645",
       "published": "2026-12-15T21:04:28+00:00",
       "summary": "A clean semantic model is not the finish line. It is the foundation that every AI experience in Fabric reads from. Copilot, ontologies, data agents and apps all lean on the same tables, relationships and measures. If the model is ambiguous, every one of them inherits the ambiguity. If the model is...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Rafia_Aqil"
-    },
-    {
-      "title": "From Purview Data Governance to the Fabric OneLake Catalog",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/from-purview-data-governance-to-the-fabric-onelake-catalog/ba-p/4573422",
-      "published": "2026-12-15T20:39:19+00:00",
-      "summary": "Paul Singh: PaulSingh and Rafia Aqil: Rafia_Aqil What is changing, What is available today, and How to transition without losing GOVERNANCE outcomes! Microsoft's data governance story is moving closer to the data. In Microsoft Fabric, the OneLake catalog is now the primary experience for...",
       "blog": "Analytics on Azure",
       "blogId": "analyticsonazure",
       "author": "Rafia_Aqil"
@@ -604,15 +676,6 @@
       "blog": "Core Infrastructure & Security",
       "blogId": "coreinfrastructureandsecurityblog",
       "author": "TysonPaul"
-    },
-    {
-      "title": "Let the LLM Judge, Let Code Do the Math: Using a Rubric to Size Work Consistently",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/let-the-llm-judge-let-code-do-the-math-using-a-rubric-to-size/ba-p/4575343",
-      "published": "2026-12-07T22:15:00+00:00",
-      "summary": "Introduction Many AI workflows end with the same request: \"Give this item a score.\" A priority, a risk level, a quality grade, an effort estimate. The model reads something, and you need a number or a label back. Take work estimation. Requirements for a piece of work arrive, and each one needs an...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "paggarwal"
     },
     {
       "title": "Hosted agents on your own AKS cluster, in public preview",
@@ -2280,15 +2343,6 @@
       "author": "beenamore"
     },
     {
-      "title": "Drift detection with Stacks What-If",
-      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/drift-detection-with-stacks-what-if/ba-p/4571779",
-      "published": "2026-11-17T20:28:10+00:00",
-      "summary": "Following A closer look at noise reduction in Stacks What-If, this article covers how to use Stacks What-If to find configuration drift in a deployment stack. Drift detection has been a feature ask from Deployment Stacks customers since 2023 (Azure/deployment-stacks#117). In this article, we will...",
-      "blog": "Governance & Management",
-      "blogId": "azuregovernanceandmanagementblog",
-      "author": "torreyt"
-    },
-    {
       "title": "Visit Azure and AMD at Microsoft Ignite and SC26",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/visit-azure-and-amd-at-microsoft-ignite-and-sc26/ba-p/4570345",
       "published": "2026-11-17T20:27:35+00:00",
@@ -2359,15 +2413,6 @@
       "blog": "Azure Observability",
       "blogId": "azureobservabilityblog",
       "author": "Ivan_Varnitski"
-    },
-    {
-      "title": "Introducing Geo-redundancy in Azure App Service: Simplify multi-region application resilience",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-geo-redundancy-in-azure-app-service-simplify-multi/ba-p/4573896",
-      "published": "2026-11-17T20:06:43+00:00",
-      "summary": "Building resilient applications across Azure regions has traditionally required teams to deploy and maintain separate applications, coordinate application updates and configuration, and manage traffic routing and failover. While these capabilities are essential for business-critical applications,...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "apwestgarth"
     },
     {
       "title": "You can't code-review a prompt: redact PII in Azure Monitor logs",
@@ -2512,15 +2557,6 @@
       "blog": "Integrations on Azure",
       "blogId": "integrationsonazureblog",
       "author": "lily-ma"
-    },
-    {
-      "title": "Azure API Management Applications feature now available in public preview to all customers",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-api-management-applications-feature-now-available-in/ba-p/4573993",
-      "published": "2026-11-17T19:03:29+00:00",
-      "summary": "We are excited to announce that the Applications feature in Azure API Management is now available in public preview to all customers, with no sign-up or registration required. Applications introduce a streamlined, application-centric approach to managing API consumption, helping organizations...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Sreekanth_Thirthala"
     },
     {
       "title": "Announcing the Configuration Manager connector for Azure Arc (preview)",
@@ -2791,24 +2827,6 @@
       "blog": "High Performance Computing",
       "blogId": "azurehighperformancecomputingblog",
       "author": "KentAltena12"
-    },
-    {
-      "title": "Exempting Identities from Azure Policy Enforcement",
-      "link": "https://techcommunity.microsoft.com/t5/azure-paas-blog/exempting-identities-from-azure-policy-enforcement/ba-p/4566183",
-      "published": "2026-11-17T10:36:35+00:00",
-      "summary": "Introduction Azure Policy is one of the core governance services in Azure that helps organisations enforce standards, maintain security, and ensure regulatory compliance across their environments. Unlike Azure RBAC, which controls who can perform an action, Azure Policy controls what can be...",
-      "blog": "Azure PaaS",
-      "blogId": "azurepaasblog",
-      "author": "cbadvel"
-    },
-    {
-      "title": "Announcing Public Preview of the next generation of Azure CLI and Azure PowerShell",
-      "link": "https://techcommunity.microsoft.com/t5/azure-tools-blog/announcing-public-preview-of-the-next-generation-of-azure-cli/ba-p/4573824",
-      "published": "2026-11-17T06:16:49+00:00",
-      "summary": "Today, we are announcing the public preview of the next generation of Azure CLI and Azure PowerShell: a shared command engine with new experiences for discovering commands, managing sign-in contexts and troubleshooting failures. Whether you are managing Azure resources from the terminal or...",
-      "blog": "Azure Tools",
-      "blogId": "azuretoolsblog",
-      "author": "AakashBasavaraj"
     }
   ]
 }
