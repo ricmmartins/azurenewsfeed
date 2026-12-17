@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-16T17:15:03.345649+00:00",
-  "totalArticles": 325,
+  "lastUpdated": "2026-12-17T00:04:46.499960+00:00",
+  "totalArticles": 316,
   "articles": [
+    {
+      "title": "Planning your IPv6 journey on Azure",
+      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/planning-your-ipv6-journey-on-azure/ba-p/4582547",
+      "published": "2026-12-16T22:48:37+00:00",
+      "summary": "IPv4 address space is a finite resource, with well-known constraints on public IPv4 inventory. For many enterprises, the immediate constraint has become private IPv4: the RFC 1918 ranges allocated across cloud environments, datacenters, branch offices, and acquired environments. Every new workload...",
+      "blog": "Azure Networking",
+      "blogId": "azurenetworkingblog",
+      "author": "nleut"
+    },
+    {
+      "title": "What Customers Asked of Sovereignty in 2026",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/what-customers-asked-of-sovereignty-in-2026/ba-p/4582776",
+      "published": "2026-12-16T18:56:18+00:00",
+      "summary": "At our Frontier Tour event in Paris this fall, a public-sector leader asked us a question I heard frequently over the year: how can you demonstrate that our AI data does not leave the sovereign boundary? Not \"do you promise.\" Demonstrate That one word sums up 2026 for me. Banks, public agencies and...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "ohadjas"
+    },
     {
       "title": "Announcing the public preview of the NMS connector for Azure Logic Apps Standard",
       "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-the-nms-connector-for-azure/ba-p/4582429",
@@ -10,24 +28,6 @@
       "blog": "Integrations on Azure",
       "blogId": "integrationsonazureblog",
       "author": "hcamposu"
-    },
-    {
-      "title": "Interactive MCP Apps, now in the GitHub Copilot app",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/interactive-mcp-apps-now-in-the-github-copilot-app/ba-p/4582202",
-      "published": "2026-12-16T05:30:00+00:00",
-      "summary": "Developers love connecting the GitHub Copilot app to MCP servers, whether to search docs, query databases, file issues, or reach into the rest of their workflow, and the app keeps adding support for new MCP features. The latest: MCP Apps! An MCP server can now return an interactive UI that renders...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "Pamela_Fox"
-    },
-    {
-      "title": "GPT-6.3 Astra is broadly available in Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/ba-p/4582566",
-      "published": "2026-12-16T03:11:03+00:00",
-      "summary": "For teams looking to take full advantage of OpenAI's GPT-6.3 Astra, Microsoft Foundry is where you can put it to work in production, with the security, governance and deployment choices enterprise workloads need. Every model in Foundry meets Azure's bar for safety and security, and GPT-6.3 Astra is...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "Naomi Moneypenny"
     },
     {
       "title": "Inside ACR Artifact Cache: Minimizing Upstream Work",
@@ -1551,6 +1551,15 @@
       "author": "Artur Karachev"
     },
     {
+      "title": "Turn Agent Insights into Improvements",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/turn-agent-insights-into-improvements/ba-p/4575204",
+      "published": "2026-11-23T18:00:00+00:00",
+      "summary": "What insight optimization does A retail assistant can answer quickly, call its tools successfully, and still skip a step that matters. Perhaps it recommends an order change before checking eligibility. The request returns no infrastructure error, but the conversation does not meet the team's...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "jcasantos"
+    },
+    {
       "title": "Evidence before autonomy: Designing multi-agent battery passports on Azure",
       "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/evidence-before-autonomy-designing-multi-agent-battery-passports/ba-p/4575061",
       "published": "2026-11-23T17:37:56+00:00",
@@ -2289,15 +2298,6 @@
       "author": "beenamore"
     },
     {
-      "title": "Drift detection with Stacks What-If",
-      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/drift-detection-with-stacks-what-if/ba-p/4571779",
-      "published": "2026-11-17T20:28:10+00:00",
-      "summary": "Following A closer look at noise reduction in Stacks What-If, this article covers how to use Stacks What-If to find configuration drift in a deployment stack. Drift detection has been a feature ask from Deployment Stacks customers since 2023 (Azure/deployment-stacks#117). In this article, we will...",
-      "blog": "Governance & Management",
-      "blogId": "azuregovernanceandmanagementblog",
-      "author": "torreyt"
-    },
-    {
       "title": "Visit Azure and AMD at Microsoft Ignite and SC26",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/visit-azure-and-amd-at-microsoft-ignite-and-sc26/ba-p/4570345",
       "published": "2026-11-17T20:27:35+00:00",
@@ -2845,87 +2845,6 @@
       "blog": "Azure Observability",
       "blogId": "azureobservabilityblog",
       "author": "KayodePrince"
-    },
-    {
-      "title": "Strengthening AKS security with platform-initiated upgrades",
-      "link": "https://blog.aks.azure.com/2026/11/17/platform-initiated-upgrades",
-      "published": "2026-11-17T00:00:00+00:00",
-      "summary": "AKS platform-initiated upgrades begin June 1, 2027. Find unsupported clusters and pick an upgrade plan that fits your workloads with Fleet Manager and LTS.",
-      "blog": "AKS Blog",
-      "blogId": "aksblog",
-      "author": "Microsoft"
-    },
-    {
-      "title": "Introducing Azure App Service Builder: From code to a running app",
-      "summary": "Announcing the public preview of App Service Builder: a code-to-app workflow, how it fits alongside existing App Service experiences, and what to expect.",
-      "blog": "App Service Builder Blog",
-      "blogId": "appservicebuilderblog",
-      "author": "",
-      "link": "https://builder.appservice.azure.com/blog/posts/introducing-app-service-builder.html",
-      "published": "2026-11-17T00:00:00+00:00"
-    },
-    {
-      "title": "What’s new across Microsoft SQL at Microsoft Ignite 2026",
-      "link": "https://devblogs.microsoft.com/azure-sql/whats-new-across-microsoft-sql-at-microsoft-ignite-2026/",
-      "published": "2026-11-16T23:40:42+00:00",
-      "summary": "From Microsoft Ignite I’m here in San Francisco enjoying specialty lattes, fall-ish weather (I guess?), and all the excitement around Microsoft announcements at Ignite 2026. It’s a cool energy to be surrounded by so many people at organizations that are trying to innovate with AI for the era of AI....",
-      "blog": "Azure SQL Dev Corner",
-      "blogId": "azuresqlblog",
-      "author": "Anna Hoffman"
-    },
-    {
-      "title": "DDoS Support for NATGWv2 IP - Public Preview",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/ddos-support-for-natgwv2-ip-public-preview/ba-p/4573913",
-      "published": "2026-11-16T22:52:35+00:00",
-      "summary": "Introduction Azure DDoS Protection now covers the public IP addresses used by Azure NAT Gateway StandardV2, in public preview. Customers can protect the StandardV2 IPv4 and IPv6 public IPs that carry their outbound internet traffic from network-layer DDoS attacks, using the same DDoS Network...",
-      "blog": "Azure Network Security",
-      "blogId": "azurenetworksecurityblog",
-      "author": "Jdasari"
-    },
-    {
-      "title": "Accelerating AI Data Processing, HPC, and Agentic Workloads with Azure HDv2 Virtual Machines",
-      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/accelerating-ai-data-processing-hpc-and-agentic-workloads-with/ba-p/4567877",
-      "published": "2026-11-16T22:41:12+00:00",
-      "summary": "Advancing model intelligence starts with training, and training starts with data. Before GPU supercomputers can train a model, enormous fleets of CPUs must collect, clean, filter, and format that data. If CPUs fall behind, expensive GPU capacity becomes underutilized and delays the delivery of...",
-      "blog": "High Performance Computing",
-      "blogId": "azurehighperformancecomputingblog",
-      "author": "jvenkatesh"
-    },
-    {
-      "title": "Azure DDoS Custom Policy GA",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/azure-ddos-custom-policy-ga/ba-p/4573866",
-      "published": "2026-11-16T22:30:24+00:00",
-      "summary": "More control, broader coverage with Azure DDoS Protection custom policy Fine-tune protocol-specific DDoS detection for internet-facing workloads while keeping Azure’s adaptive protection as the default. Organizations depend on Azure DDoS Protection to monitor traffic continuously and mitigate...",
-      "blog": "Azure Network Security",
-      "blogId": "azurenetworksecurityblog",
-      "author": "Jdasari"
-    },
-    {
-      "title": "Unlock trusted data collaboration in financial services with Azure Confidential Clean Rooms",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/unlock-trusted-data-collaboration-in-financial-services-with/ba-p/4570666",
-      "published": "2026-11-16T21:54:05+00:00",
-      "summary": "Why trusted data collaboration is now a business imperative Financial institutions increasingly need insights that no organization can produce alone. A bank may need another institution’s signals to detect a fraud network; prime brokers may need a consolidated view of counterparty exposure; and...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "Deepak_JV"
-    },
-    {
-      "title": "Using AI to help forestry planners prioritise fuel-reduction work",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/using-ai-to-help-forestry-planners-prioritise-fuel-reduction/ba-p/4573152",
-      "published": "2026-11-16T20:54:26+00:00",
-      "summary": "Print / save as PDF Using AI to help forestry planners prioritise fuel-reduction work By Eneko Vallecillo, Principal Solution Engineer, Microsoft UK Forestry companies, including pulp and paper producers, can manage thousands of plantation parcels. EU wildfire-prevention policy promotes reducing...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Enekovb"
-    },
-    {
-      "title": "A year of Azure Deployments: highlights from 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/a-year-of-azure-deployments-highlights-from-2026/ba-p/4571780",
-      "published": "2026-11-16T20:52:58+00:00",
-      "summary": "This year we had a lot of highlights to celebrate - we put out more than ten Bicep releases, What-If for Deployment Stacks went GA, the Bicep MCP server got new tools, and the Azure Verified Modules team joined us. A lot of these features started as GitHub issues, community call questions, or \"why...",
-      "blog": "Governance & Management",
-      "blogId": "azuregovernanceandmanagementblog",
-      "author": "torreyt"
     }
   ]
 }
