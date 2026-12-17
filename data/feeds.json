@@ -1,33 +1,24 @@
 {
-  "lastUpdated": "2026-12-17T00:04:46.499960+00:00",
-  "totalArticles": 316,
+  "lastUpdated": "2026-12-17T05:52:07.471433+00:00",
+  "totalArticles": 312,
   "articles": [
     {
-      "title": "Planning your IPv6 journey on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/planning-your-ipv6-journey-on-azure/ba-p/4582547",
-      "published": "2026-12-16T22:48:37+00:00",
-      "summary": "IPv4 address space is a finite resource, with well-known constraints on public IPv4 inventory. For many enterprises, the immediate constraint has become private IPv4: the RFC 1918 ranges allocated across cloud environments, datacenters, branch offices, and acquired environments. Every new workload...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "nleut"
+      "title": "Interactive MCP Apps, now in the GitHub Copilot app",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/interactive-mcp-apps-now-in-the-github-copilot-app/ba-p/4582202",
+      "published": "2026-12-16T05:30:00+00:00",
+      "summary": "Developers love connecting the GitHub Copilot app to MCP servers, whether to search docs, query databases, file issues, or reach into the rest of their workflow, and the app keeps adding support for new MCP features. The latest: MCP Apps! An MCP server can now return an interactive UI that renders...",
+      "blog": "Azure Dev Community",
+      "blogId": "azuredevcommunityblog",
+      "author": "Pamela_Fox"
     },
     {
-      "title": "What Customers Asked of Sovereignty in 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/what-customers-asked-of-sovereignty-in-2026/ba-p/4582776",
-      "published": "2026-12-16T18:56:18+00:00",
-      "summary": "At our Frontier Tour event in Paris this fall, a public-sector leader asked us a question I heard frequently over the year: how can you demonstrate that our AI data does not leave the sovereign boundary? Not \"do you promise.\" Demonstrate That one word sums up 2026 for me. Banks, public agencies and...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "ohadjas"
-    },
-    {
-      "title": "Announcing the public preview of the NMS connector for Azure Logic Apps Standard",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-public-preview-of-the-nms-connector-for-azure/ba-p/4582429",
-      "published": "2026-12-16T17:11:45+00:00",
-      "summary": "When you modernize an integration, you don’t always want to replace the message broker that applications already depend on. For instance, you might want to move order processing to Azure while keeping an existing ActiveMQ Classic queue or build a new workflow that consumes messages from an AMQP 1.0...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "hcamposu"
+      "title": "GPT-6.3 Astra is broadly available in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-6-3-astra-is-broadly-available-in-microsoft-foundry/ba-p/4582566",
+      "published": "2026-12-16T03:11:03+00:00",
+      "summary": "For teams looking to take full advantage of OpenAI's GPT-6.3 Astra, Microsoft Foundry is where you can put it to work in production, with the security, governance and deployment choices enterprise workloads need. Every model in Foundry meets Azure's bar for safety and security, and GPT-6.3 Astra is...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "Naomi Moneypenny"
     },
     {
       "title": "Inside ACR Artifact Cache: Minimizing Upstream Work",
@@ -1551,15 +1542,6 @@
       "author": "Artur Karachev"
     },
     {
-      "title": "Turn Agent Insights into Improvements",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/turn-agent-insights-into-improvements/ba-p/4575204",
-      "published": "2026-11-23T18:00:00+00:00",
-      "summary": "What insight optimization does A retail assistant can answer quickly, call its tools successfully, and still skip a step that matters. Perhaps it recommends an order change before checking eligibility. The request returns no infrastructure error, but the conversation does not meet the team's...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "jcasantos"
-    },
-    {
       "title": "Evidence before autonomy: Designing multi-agent battery passports on Azure",
       "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/evidence-before-autonomy-designing-multi-agent-battery-passports/ba-p/4575061",
       "published": "2026-11-23T17:37:56+00:00",
@@ -2298,6 +2280,15 @@
       "author": "beenamore"
     },
     {
+      "title": "Drift detection with Stacks What-If",
+      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/drift-detection-with-stacks-what-if/ba-p/4571779",
+      "published": "2026-11-17T20:28:10+00:00",
+      "summary": "Following A closer look at noise reduction in Stacks What-If, this article covers how to use Stacks What-If to find configuration drift in a deployment stack. Drift detection has been a feature ask from Deployment Stacks customers since 2023 (Azure/deployment-stacks#117). In this article, we will...",
+      "blog": "Governance & Management",
+      "blogId": "azuregovernanceandmanagementblog",
+      "author": "torreyt"
+    },
+    {
       "title": "Visit Azure and AMD at Microsoft Ignite and SC26",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/visit-azure-and-amd-at-microsoft-ignite-and-sc26/ba-p/4570345",
       "published": "2026-11-17T20:27:35+00:00",
@@ -2521,6 +2512,15 @@
       "blog": "Integrations on Azure",
       "blogId": "integrationsonazureblog",
       "author": "lily-ma"
+    },
+    {
+      "title": "Azure API Management Applications feature now available in public preview to all customers",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-api-management-applications-feature-now-available-in/ba-p/4573993",
+      "published": "2026-11-17T19:03:29+00:00",
+      "summary": "We are excited to announce that the Applications feature in Azure API Management is now available in public preview to all customers, with no sign-up or registration required. Applications introduce a streamlined, application-centric approach to managing API consumption, helping organizations...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "Sreekanth_Thirthala"
     },
     {
       "title": "Announcing the Configuration Manager connector for Azure Arc (preview)",
@@ -2809,42 +2809,6 @@
       "blog": "Azure Tools",
       "blogId": "azuretoolsblog",
       "author": "AakashBasavaraj"
-    },
-    {
-      "title": "SqlPackage Deployment History and Fast Comparison Preview",
-      "link": "https://devblogs.microsoft.com/azure-sql/sqlpackage-deployment-history-and-fast-comparison-preview/",
-      "published": "2026-11-17T03:11:04+00:00",
-      "summary": "Database deployments should be repeatable. A SQL database project describes the desired schema, its build produces a .dacpac, and SqlPackage compares that model with a target database to work out the changes to apply. But what happens when a pipeline publishes the same database model again? Even...",
-      "blog": "Azure SQL Dev Corner",
-      "blogId": "azuresqlblog",
-      "author": "Matt Hyon"
-    },
-    {
-      "title": "Introducing new experiences in Kubernetes Center at Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/introducing-new-experiences-in-kubernetes-center-at-microsoft/ba-p/4569688",
-      "published": "2026-11-17T01:02:26+00:00",
-      "summary": "We are thrilled to announce new Kubernetes Center experiences designed to help you understand your Kubernetes estate and act across clusters from unified management experience. Building on the Security capabilities already available, these additions bring Multicluster update and insights,...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Harsha_Nair"
-    },
-    {
-      "title": "See the Patterns, Then the Trace: Distributed Tracing at Scale with Azure Monitor",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/see-the-patterns-then-the-trace-distributed-tracing-at-scale/ba-p/4573318",
-      "published": "2026-11-17T01:00:00+00:00",
-      "summary": "Analyze distributed traces at scale We are excited to announce the public preview of Azure Monitor traces. You can now analyze application transactions at-scale using end-to-end traces and their derived metrics to identify patterns in usage, performance, and failures. Trace-based metrics...",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "KayodePrince"
-    },
-    {
-      "title": "Troubleshoot with OpenTelemetry in Azure Monitor – Now Generally Available",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/troubleshoot-with-opentelemetry-in-azure-monitor-now-generally/ba-p/4573810",
-      "published": "2026-11-17T01:00:00+00:00",
-      "summary": "OpenTelemetry is fast becoming the industry standard for modern telemetry pipelines. Now Azure Monitor speaks it natively. With OpenTelemetry Protocol (OTLP) support generally available, you can ship logs, metrics, and traces from wherever your workloads run to analyze and act on it in one place....",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "KayodePrince"
     }
   ]
 }
