@@ -13,15 +13,19 @@ Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Azure Network Security]
+[BLOCO: Azure AI Foundry]
 
-  ► Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations
-    Written in collaboration with yuvalpery​ Introduction On December 8, 2026, CVE-2026-142748, a critical remote code execution (RCE) vulnerability affec
-    Link: https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359
+  ► Azure AI Gateway for Foundry Models with AzAPI
+    Azure AI Gateway for Foundry Models with AzAPI At Ignite, Azure AI Gateway was announced as generally available. Azure AI Gateway provides a way to “c
+    Link: https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/azure-ai-gateway-for-foundry-models-with-azapi/ba-p/4582442
 
-  ► Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations
-    Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet 
-    Link: https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166
+  ► Flash Model, Frontier Results: Training a Shopping Agent with Agentic RFT on Microsoft Foundry
+    Authors: Shih-Yao Lin (Microsoft) and Wei He (Rakuten) TL;DR We fine-tuned MAI-Code-1.1-Flash [12], a fast, low-cost Mixture-of-Experts (MoE) model wi
+    Link: https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/flash-model-frontier-results-training-a-shopping-agent-with/ba-p/4581967
+
+  ► Enterprise approach to Hosted Agents
+    Abstract Enterprises can use the AI Citadel architecture to govern shared model access across teams. Foundry Hosted Agents raise a different design qu
+    Link: https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/enterprise-approach-to-hosted-agents/ba-p/4582108
 
 [PAUSA]
 
@@ -40,15 +44,6 @@ Vamos direto ao ponto.
   ► Calculate Security Copilot SCU Usage
     Before you start Export or download the Security Copilot usage workbook as an .xlsx file. This is the usage monitoring report you can download from th
     Link: https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/calculate-security-copilot-scu-usage/ba-p/4578788
-
-[PAUSA]
-
-----------------------------------------
-[BLOCO: Azure Observability]
-
-  ► From Application Traces to Actionable Evidence
-    AI agents are becoming part of how teams investigate production issues. But connecting an agent to telemetry is only the first step. A distributed app
-    Link: https://techcommunity.microsoft.com/t5/azure-observability-blog/from-application-traces-to-actionable-evidence/ba-p/4583322
 
 [PAUSA]
 
