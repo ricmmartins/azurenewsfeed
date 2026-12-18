@@ -1,16 +1,7 @@
 {
-  "lastUpdated": "2026-12-18T18:54:59.799754+00:00",
-  "totalArticles": 229,
+  "lastUpdated": "2026-12-18T23:43:17.019638+00:00",
+  "totalArticles": 220,
   "articles": [
-    {
-      "title": "Self-Aware Apps: What Happens When Your Team Can See the Whole Application",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/self-aware-apps-what-happens-when-your-team-can-see-the-whole/ba-p/4583473",
-      "published": "2026-12-18T04:31:29+00:00",
-      "summary": "Ask a simple question in a planning meeting: \"Which bugs made users leave our platform?\" Watch what happens. One person gets the job. They pull the churn numbers from the revenue system, then search the support tickets, then scroll through GitHub issues, then open the telemetry to see whether...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Nir_Mashkowski"
-    },
     {
       "title": "Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations",
       "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359",
@@ -30,15 +21,6 @@
       "author": "yuvalpery"
     },
     {
-      "title": "Azure AI Gateway for Foundry Models with AzAPI",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/azure-ai-gateway-for-foundry-models-with-azapi/ba-p/4582442",
-      "published": "2026-12-17T19:24:46+00:00",
-      "summary": "Azure AI Gateway for Foundry Models with AzAPI At Ignite, Azure AI Gateway was announced as generally available. Azure AI Gateway provides a way to “connect apps and agents to models and MCP servers with centralized authentication, policies, private networking, and observability.” Azure AI Gateway...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "j_folberth"
-    },
-    {
       "title": "Keyless SMB access to Azure Files for Windows workloads on Azure Batch",
       "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/keyless-smb-access-to-azure-files-for-windows-workloads-on-azure/ba-p/4583277",
       "published": "2026-12-17T18:08:47+00:00",
@@ -48,15 +30,6 @@
       "author": "damocelj"
     },
     {
-      "title": "Flash Model, Frontier Results: Training a Shopping Agent with Agentic RFT on Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/flash-model-frontier-results-training-a-shopping-agent-with/ba-p/4581967",
-      "published": "2026-12-17T17:00:00+00:00",
-      "summary": "Authors: Shih-Yao Lin (Microsoft) and Wei He (Rakuten) TL;DR We fine-tuned MAI-Code-1.1-Flash [12], a fast, low-cost Mixture-of-Experts (MoE) model with 138B total and 5B active parameters, to work as a shopping agent. Its success rate on a public shopping benchmark went from 49% to 72.5%. That's...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "shihyaolin"
-    },
-    {
       "title": "A Closed Loop Is Not Enough: The 3+2 Architecture for Agentic Network Operations",
       "link": "https://techcommunity.microsoft.com/t5/telecommunications-media/a-closed-loop-is-not-enough-the-3-2-architecture-for-agentic/ba-p/4581654",
       "published": "2026-12-17T15:07:44+00:00",
@@ -64,15 +37,6 @@
       "blog": "Telecommunications",
       "blogId": "telecommunications-industry-blog",
       "author": "HiroyukiHikino"
-    },
-    {
-      "title": "Enterprise approach to Hosted Agents",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/enterprise-approach-to-hosted-agents/ba-p/4582108",
-      "published": "2026-12-17T15:00:00+00:00",
-      "summary": "Abstract Enterprises can use the AI Citadel architecture to govern shared model access across teams. Foundry Hosted Agents raise a different design question: agents execute code with identities, network access, and state. Architects should align Foundry resource boundaries with the organization's...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "iakovgan"
     },
     {
       "title": "Calculate Security Copilot SCU Usage",
@@ -1065,6 +1029,15 @@
       "author": "hcamposu"
     },
     {
+      "title": "What’s new in Azure SRE Agent at Microsoft Ignite 2026",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/what-s-new-in-azure-sre-agent-at-microsoft-ignite-2026/ba-p/4573607",
+      "published": "2026-12-02T02:19:55+00:00",
+      "summary": "Over the past year, teams have moved Azure SRE Agent from exploratory pilots into the work that keeps their services running: incident response, debugging deployments, triaging new issues, and the routine, proactive work that happens between them. That shift changes what customers ask of us. The...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "sanchitmehta"
+    },
+    {
       "title": "Agents on AKS, part I: Isolated execution with Kata v2",
       "link": "https://blog.aks.azure.com/2026/11/30/kata-v2",
       "published": "2026-12-02T00:00:00+00:00",
@@ -1459,6 +1432,33 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "Bruno Borges"
+    },
+    {
+      "title": "From inline tools to a shared Toolbox in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/from-inline-tools-to-a-shared-toolbox-in-microsoft-foundry/ba-p/4575475",
+      "published": "2026-11-25T18:00:00+00:00",
+      "summary": "A travel agent needs weather forecasts, exchange rates, and local time. When a second agent needs those same capabilities, the team can configure each integration again—or manage them in one place. This article compares two configurations in Microsoft Foundry: one with tools attached directly to...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "SriAishwaryaMasina"
+    },
+    {
+      "title": "Build a multi-model video generation workflow with fal on Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/build-a-multi-model-video-generation-workflow-with-fal-on/ba-p/4573786",
+      "published": "2026-11-25T17:32:16+00:00",
+      "summary": "Building a compelling video experience rarely comes down to finding one model that does everything. Early in the creative process, you may want fast text-to-video generation to explore several directions. Once a composition is established, image-to-video can preserve the starting visual while...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "alexanderhughes"
+    },
+    {
+      "title": "Hosted agents in your own virtual network: five checks when the Agents page times out",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/hosted-agents-in-your-own-virtual-network-five-checks-when-the/ba-p/4575468",
+      "published": "2026-11-25T17:00:00+00:00",
+      "summary": "Over the last few weeks I have worked with several teams moving hosted agents into their own virtual network. Different industries, same five questions. This post answers each one with the commands I use to check it. Picture a financial services team running claims agents in a locked-down network....",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "muzzimam"
     },
     {
       "title": "Do inconsistent docs hurt AI coding agents?",
@@ -1981,87 +1981,6 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "Cary_Chai"
-    },
-    {
-      "title": "Protect Your AI Models and Data at Edge: Confidential Computing on Azure Local",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/protect-your-ai-models-and-data-at-edge-confidential-computing/ba-p/4572241",
-      "published": "2026-11-18T23:14:14+00:00",
-      "summary": "AI is no longer confined to the cloud. It's running on factory floors, in hospitals, at energy sites and in sovereign datacenters, often on hardware far from an Azure region. That's exactly where your most valuable assets, your AI models and your data, need protection the most. At Microsoft Ignite,...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "Dona_Mukherjee"
-    },
-    {
-      "title": "Skills over MCP are now available in VS Code",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/skills-over-mcp-are-now-available-in-vs-code/ba-p/4574580",
-      "published": "2026-11-18T22:41:23+00:00",
-      "summary": "VS Code 1.147+ can now load agent skills straight from an MCP server! If your team runs an MCP server, you can ship skills from the same server as your tools, so every agent reads the same copy and gets updates the moment you deploy. Those skills can help models use your tools optimally and equip...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "Pamela_Fox"
-    },
-    {
-      "title": "Join us in using AI Workflow Preview Feature in Microsoft Planetary Computer Pro",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-planetary-computer/join-us-in-using-ai-workflow-preview-feature-in-microsoft/ba-p/4571817",
-      "published": "2026-11-18T20:56:36+00:00",
-      "summary": "The adoption of models continues to grow across industries. As highlighted in a prior blog post, we’ve released a range of geospatial AI models designed to extract valuable insights from satellite imagery. While these models are accessible through Microsoft Foundry, operationalizing these models...",
-      "blog": "Planetary Computer",
-      "blogId": "microsoft-planetary-computer-blog",
-      "author": "nelsontam"
-    },
-    {
-      "title": "Inside the architecture: How connectors work with Azure Functions",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/inside-the-architecture-how-connectors-work-with-azure-functions/ba-p/4573939",
-      "published": "2026-11-18T20:43:32+00:00",
-      "summary": "Say you run a shared support inbox. Each time a customer writes in, you want a function to read the email, pick out the important parts, and post a summary in your team's Teams channel. The business logic might be twenty lines. The rest is authorization, change detection, event delivery, and a...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "swapnil_nagar"
-    },
-    {
-      "title": "Lantern: agentic AI for records and provenance on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/lantern-agentic-ai-for-records-and-provenance-on-azure/ba-p/4572947",
-      "published": "2026-11-18T20:41:36+00:00",
-      "summary": "Author: Warren Kahn, Senior Solution Engineer, MicrosoftVersion: 3.5.10, 12 November 2026Written for: Architects and technical leaders at museums, libraries and archives, auction houses, banks, land registries and manufacturers with product passports, and the partners who build for themReading...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "WarrenZA"
-    },
-    {
-      "title": "Enable and manage Gateway API on Azure Portal",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/enable-and-manage-gateway-api-on-azure-portal/ba-p/4574567",
-      "published": "2026-11-18T20:32:19+00:00",
-      "summary": "Gateway API is the long-term Kubernetes standard for ingress and L7 traffic management. Compared with the traditional Ingress resource, Gateway API separates infrastructure entry points from routing configuration, giving platform and application teams clearer ownership boundaries and a more...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "mjranda"
-    },
-    {
-      "title": "Advancing agentic operations on Azure at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/advancing-agentic-operations-on-azure-at-ignite-2026/ba-p/4573831",
-      "published": "2026-11-18T20:04:49+00:00",
-      "summary": "AI is fundamentally changing what IT teams operate in the cloud and how they operate it. As organizations put more AI agents to work, IT teams face two challenges. They need to manage workloads that behave differently from traditional applications while finding better ways to keep systems they...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Brendan Burns"
-    },
-    {
-      "title": "Announcing HL7 General Availability and MLLP Connector Public Preview in Azure Logic Apps",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-hl7-general-availability-and-mllp-connector-public/ba-p/4574174",
-      "published": "2026-11-18T19:29:18+00:00",
-      "summary": "Healthcare organizations run on HL7 v2.x. Admissions, lab results, orders and billing still move between EHR, LIS, RIS and HIS systems as pipe-delimited messages over long-lived TCP connections, and many of those interfaces have been running on BizTalk Server and the BizTalk Accelerator for HL7...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "hcamposu"
-    },
-    {
-      "title": "Join us for the GeoStats preview in Microsoft Planetary Computer Pro",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-planetary-computer/join-us-for-the-geostats-preview-in-microsoft-planetary-computer/ba-p/4573856",
-      "published": "2026-11-18T19:02:15+00:00",
-      "summary": "An agricultural lender monitoring a portfolio of farms wants a weekly view of vegetation conditions so its risk team can identify fields that need attention. Satellite imagery contains that signal, but reviewing imagery field by field does not scale. Turning millions of raster pixels into...",
-      "blog": "Planetary Computer",
-      "blogId": "microsoft-planetary-computer-blog",
-      "author": "BrentEHarris"
     }
   ]
 }
