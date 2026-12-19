@@ -1,34 +1,7 @@
 {
-  "lastUpdated": "2026-12-19T05:12:12.169652+00:00",
-  "totalArticles": 219,
+  "lastUpdated": "2026-12-19T12:05:51.445825+00:00",
+  "totalArticles": 216,
   "articles": [
-    {
-      "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops/ba-p/4583731",
-      "published": "2026-12-19T00:03:16+00:00",
-      "summary": "Your Azure SRE Agent already watches the health of your apps. With the new azure-finops plugin, it can also watch what they cost. You install the plugin, type one sentence in chat, and the agent builds a cost dashboard for you and keeps it fresh every day. FinOps (short for \"financial operations\")...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "puneetguptams"
-    },
-    {
-      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700",
-      "published": "2026-12-18T21:17:21+00:00",
-      "summary": "Today, OpenAI GPT-Live-1.2 is available in Microsoft Foundry, joining GPT-Live-1.1, which became available in Foundry last week. The newest Azure OpenAI full-duplex voice model is built to be smarter and more natural-sounding than earlier GPT-Live models, with native live video input over WebRTC....",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "Dave_Jacobs"
-    },
-    {
-      "title": "Announcing availability of Muse models from Meta in Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft/ba-p/4582214",
-      "published": "2026-12-18T20:03:44+00:00",
-      "summary": "Today we're announcing the public preview availability of three models from Meta Superintelligence Labs in Microsoft Foundry: Muse Wonder, Muse Spark 1.3 and Muse Ember 1.1. Each one is built for a different kind of agent work. Muse Wonder is Meta's frontier model for complex, long-running tasks....",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "MaheshBalachandran"
-    },
     {
       "title": "Self-Aware Apps: What Happens When Your Team Can See the Whole Application",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/self-aware-apps-what-happens-when-your-team-can-see-the-whole/ba-p/4583473",
@@ -1110,6 +1083,24 @@
       "author": "Sandeep Sen"
     },
     {
+      "title": "Claude Code Meets Microsoft Foundry: From Terminal to Your First AI-Assisted Coding Session",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-code-meets-microsoft-foundry-from-terminal-to-your-first/ba-p/4577461",
+      "published": "2026-12-01T21:30:00+00:00",
+      "summary": "Claude Code + Microsoft Foundry: a local helper, an Azure connection Imagine asking a coding assistant to explain an unfamiliar repository, trace a bug, or suggest a change without leaving your terminal. Now imagine connecting that experience to a model deployment accessed through your...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "SapnaGiddegowda"
+    },
+    {
+      "title": "One Invoice Workflow, Three Ways to Run It in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/one-invoice-workflow-three-ways-to-run-it-in-microsoft-foundry/ba-p/4576431",
+      "published": "2026-12-01T20:17:21+00:00",
+      "summary": "An agent harness is the software that coordinates a model, its tools, and the context it needs to do the work. If the model asks to look up an invoice, the harness handles the tool call and passes the result back. The model can then answer, ask for missing information, or request another tool. That...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "SriAishwaryaMasina"
+    },
+    {
       "title": "Not All TPMs Are Created Equal: Inside Azure’s Confidential vTPM",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/not-all-tpms-are-created-equal-inside-azure-s-confidential-vtpm/ba-p/4573368",
       "published": "2026-12-01T19:21:33+00:00",
@@ -1954,24 +1945,6 @@
       "blog": "Azure Infrastructure",
       "blogId": "azureinfrastructureblog",
       "author": "abhilashasr"
-    },
-    {
-      "title": "From Events to Decisions: Real-Time Logistics with Microsoft Fabric and Microsoft-Decision-1.1",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/from-events-to-decisions-real-time-logistics-with-microsoft/ba-p/4574666",
-      "published": "2026-11-19T09:44:55+00:00",
-      "summary": "In logistics, every single shipment carries inherent risks. When delivery timelines are tied to contractual outcomes, or regulatory implications, that adds to the complexity of how the shipment provider should handle it. Often, such agencies implement rule-based systems to deal with cases that...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "Dipankan"
-    },
-    {
-      "title": "Citrix DaaS™ Profiles Flex: Profiles that outlive the desktop",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/citrix-daas-profiles-flex-profiles-that-outlive-the-desktop/ba-p/4574224",
-      "published": "2026-11-19T05:27:25+00:00",
-      "summary": "Desktops are temporary, but a user's work shouldn't be. Virtual desktops are routinely reassigned, reimaged, and reprovisioned, yet users still expect their settings, files, and personalized experience to be there every time they sign in. Citrix DaaS Profiles Flex, an add-on to Citrix DaaS Flex,...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "Vybava_Ramadoss"
     }
   ]
 }
