@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T17:04:54.120479+00:00",
-  "totalArticles": 212,
+  "lastUpdated": "2026-12-19T21:18:32.784041+00:00",
+  "totalArticles": 206,
   "articles": [
     {
       "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
@@ -1855,60 +1855,6 @@
       "blog": "Visual Studio Blog",
       "blogId": "visualstudio",
       "author": "James Rempt"
-    },
-    {
-      "title": "Scale Azure Managed Lustre as your AI and HPC workloads grow",
-      "link": "https://techcommunity.microsoft.com/t5/azure-high-performance-computing/scale-azure-managed-lustre-as-your-ai-and-hpc-workloads-grow/ba-p/4573518",
-      "published": "2026-11-19T21:15:19+00:00",
-      "summary": "AI and high-performance computing workloads rarely remain at their originally planned size. New and curated data expands training datasets, larger models generate more checkpoints, and simulation campaigns produce results faster than expected. Adding GPU and CPU resources compounds that growth by...",
-      "blog": "High Performance Computing",
-      "blogId": "azurehighperformancecomputingblog",
-      "author": "sachincsheth"
-    },
-    {
-      "title": "Azure Infrastructure for Agentic AI",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/azure-infrastructure-for-agentic-ai/ba-p/4574616",
-      "published": "2026-11-19T18:29:01+00:00",
-      "summary": "From AI that answers to AI that acts Enterprises didn’t move to the cloud by adopting a turnkey platform on day one. They started with services they could trust, like virtual machines and storage, and expanded from there as new applications and operating models emerged. AI is following a similar...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "DanaCozmei"
-    },
-    {
-      "title": "What's new in Azure Monitor at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/what-s-new-in-azure-monitor-at-ignite-2026/ba-p/4573974",
-      "published": "2026-11-19T18:23:36+00:00",
-      "summary": "Agents now sit at the center of modern applications, calling models, tools and other agents across a stack of APIs, data and infrastructure, so when a customer says the agent is slow, the cause can sit anywhere. At Microsoft Ignite 2026, Azure Monitor gives developers, SREs and IT operations teams...",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "Richa_Thakur"
-    },
-    {
-      "title": "Announcing the Inside the Game Developer Hackathon winners",
-      "link": "https://techcommunity.microsoft.com/t5/azure-events/announcing-the-inside-the-game-developer-hackathon-winners/ba-p/4574639",
-      "published": "2026-11-19T17:58:43+00:00",
-      "summary": "Football stories don't start and end with the scoreline. We’re excited to celebrate the six winning teams, from five countries of Inside the Game: Developer Hackathon, presented by Microsoft and the Premier League. The winners were announced at Microsoft Ignite 2026. During Inside the Game,...",
-      "blog": "Azure Events",
-      "blogId": "azure-events",
-      "author": "natiwo"
-    },
-    {
-      "title": "Azure DevOps integration with the GitHub Copilot app (public preview)",
-      "link": "https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/",
-      "published": "2026-11-19T17:39:09+00:00",
-      "summary": "We’re excited to announce the public preview of Azure DevOps integration in the Copilot app. You can now start agent sessions that work directly with your Azure DevOps repositories to create branches, make code changes, commit changes, and open pull requests. This brings GitHub Copilot’s coding...",
-      "blog": "Azure DevOps Blog",
-      "blogId": "azuredevops",
-      "author": "Dan Hellem"
-    },
-    {
-      "title": "Azure Catalyst expands Webapp target coverage",
-      "link": "https://techcommunity.microsoft.com/t5/azure-migration-and/azure-catalyst-expands-webapp-target-coverage/ba-p/4574689",
-      "published": "2026-11-19T17:04:58+00:00",
-      "summary": "What's new We are excited to announce expanded target coverage for webapps with two new targets: Azure Container Apps and Managed Instance on Azure App Service. Webapps can now be assessed across multiple Azure targets - Azure App Service Code, Azure App Service Containers, Azure App Service...",
-      "blog": "Azure Migration",
-      "blogId": "azuremigrationblog",
-      "author": "Nikita_Bajaj"
     }
   ]
 }
