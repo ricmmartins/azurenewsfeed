@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-19T21:18:32.784041+00:00",
-  "totalArticles": 206,
+  "lastUpdated": "2026-12-20T00:58:52.719404+00:00",
+  "totalArticles": 205,
   "articles": [
     {
       "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
@@ -1846,15 +1846,6 @@
       "blog": "Azure Infrastructure",
       "blogId": "azureinfrastructureblog",
       "author": "Gapandey"
-    },
-    {
-      "title": "Live technical training, wherever you are: A VSLive! benefit for Visual Studio subscribers",
-      "link": "https://devblogs.microsoft.com/visualstudio/live-technical-training-wherever-you-are-a-vslive-benefit-for-visual-studio-subscribers/",
-      "published": "2026-11-19T21:30:48+00:00",
-      "summary": "Developers are constantly speaking to me about how AI tool mastery has become an essential part of their everyday work. But learning how to use these tools effectively takes more than experimenting with a few prompts, and it often requires opportunities to learn that go beyond documentation and...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "James Rempt"
     }
   ]
 }
