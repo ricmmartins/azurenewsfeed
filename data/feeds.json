@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T08:10:19.506027+00:00",
-  "totalArticles": 205,
+  "lastUpdated": "2026-12-20T14:32:32.078881+00:00",
+  "totalArticles": 202,
   "articles": [
     {
       "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
@@ -10,6 +10,24 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "puneetguptams"
+    },
+    {
+      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700",
+      "published": "2026-12-18T21:17:21+00:00",
+      "summary": "Today, OpenAI GPT-Live-1.2 is available in Microsoft Foundry, joining GPT-Live-1.1, which became available in Foundry last week. The newest Azure OpenAI full-duplex voice model is built to be smarter and more natural-sounding than earlier GPT-Live models, with native live video input over WebRTC....",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "Dave_Jacobs"
+    },
+    {
+      "title": "Announcing availability of Muse models from Meta in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft/ba-p/4582214",
+      "published": "2026-12-18T20:03:44+00:00",
+      "summary": "Today we're announcing the public preview availability of three models from Meta Superintelligence Labs in Microsoft Foundry: Muse Wonder, Muse Spark 1.3 and Muse Ember 1.1. Each one is built for a different kind of agent work. Muse Wonder is Meta's frontier model for complex, long-running tasks....",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "MaheshBalachandran"
     },
     {
       "title": "Self-Aware Apps: What Happens When Your Team Can See the Whole Application",
@@ -1092,24 +1110,6 @@
       "author": "Sandeep Sen"
     },
     {
-      "title": "Claude Code Meets Microsoft Foundry: From Terminal to Your First AI-Assisted Coding Session",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-code-meets-microsoft-foundry-from-terminal-to-your-first/ba-p/4577461",
-      "published": "2026-12-01T21:30:00+00:00",
-      "summary": "Claude Code + Microsoft Foundry: a local helper, an Azure connection Imagine asking a coding assistant to explain an unfamiliar repository, trace a bug, or suggest a change without leaving your terminal. Now imagine connecting that experience to a model deployment accessed through your...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "SapnaGiddegowda"
-    },
-    {
-      "title": "One Invoice Workflow, Three Ways to Run It in Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/one-invoice-workflow-three-ways-to-run-it-in-microsoft-foundry/ba-p/4576431",
-      "published": "2026-12-01T20:17:21+00:00",
-      "summary": "An agent harness is the software that coordinates a model, its tools, and the context it needs to do the work. If the model asks to look up an invoice, the harness handles the tool call and passes the result back. The model can then answer, ask for missing information, or request another tool. That...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "SriAishwaryaMasina"
-    },
-    {
       "title": "Not All TPMs Are Created Equal: Inside Azure’s Confidential vTPM",
       "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/not-all-tpms-are-created-equal-inside-azure-s-confidential-vtpm/ba-p/4573368",
       "published": "2026-12-01T19:21:33+00:00",
@@ -1819,33 +1819,6 @@
       "blog": "Microsoft Foundry Blog",
       "blogId": "foundryblog",
       "author": "Manoj Bableshwar"
-    },
-    {
-      "title": "Announcing General Availability of SQL as a Storage Provider for Hybrid Logic Apps",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-general-availability-of-sql-as-a-storage-provider-for/ba-p/4574517",
-      "published": "2026-11-20T13:51:28+00:00",
-      "summary": "Important scope clarification SQL as a storage provider is supported only for Hybrid Logic Apps. It is not supported as a storage provider for regular Azure-hosted Logic Apps Standard. We are excited to announce the general availability of SQL as a storage provider for Hybrid Logic Apps, giving...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Shree_Divya_M_V"
-    },
-    {
-      "title": "Announcing Semi-Connected Integration Account Support for Hybrid Logic Apps",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-semi-connected-integration-account-support-for-hybrid/ba-p/4573784",
-      "published": "2026-11-20T13:43:37+00:00",
-      "summary": "We are excited to introduce semi-connected Integration Account support for Azure Logic Apps Hybrid, helping customers continue running integration workflows when connectivity to Azure is temporarily unavailable. With this capability, Hybrid Logic Apps can cache supported Integration Account...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Shree_Divya_M_V"
-    },
-    {
-      "title": "Designing GitHub Actions Runners on Private AKS with a Secured Azure Virtual WAN Hub",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/designing-github-actions-runners-on-private-aks-with-a-secured/ba-p/4574649",
-      "published": "2026-11-20T09:40:07+00:00",
-      "summary": "Self-hosted GitHub Actions runners can execute workflows close to private deployment targets without making those targets publicly reachable. That network access also makes the runner environment part of the security boundary. A workflow can use the connectivity and credentials available to its...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Gapandey"
     }
   ]
 }
