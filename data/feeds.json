@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T20:05:15.362794+00:00",
-  "totalArticles": 199,
+  "lastUpdated": "2026-12-20T23:34:18.086749+00:00",
+  "totalArticles": 196,
   "articles": [
     {
       "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
@@ -1765,33 +1765,6 @@
       "blog": "Azure Infrastructure",
       "blogId": "azureinfrastructureblog",
       "author": "Seema_gupta"
-    },
-    {
-      "title": "Azure API Management Premium v2 now supports private CNAME records",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-api-management-premium-v2-now-supports-private-cname/ba-p/4575312",
-      "published": "2026-11-20T22:33:28+00:00",
-      "summary": "We’re excited to announce support for private CNAME records in Azure API Management Premium v2, providing greater flexibility for customers deploying API gateways in private network environments. Organizations increasingly rely on private networking to securely expose APIs to internal applications,...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Sreekanth_Thirthala"
-    },
-    {
-      "title": "How to Chunk Documents in Azure SQL Database for RAG",
-      "link": "https://devblogs.microsoft.com/azure-sql/how-to-chunk-documents-in-azure-sql-database-for-rag/",
-      "published": "2026-11-20T22:23:17+00:00",
-      "summary": "Quick answer Azure SQL Database can split text into fixed-size chunks using AI_GENERATE_CHUNKS, with the OVERLAP percentage controlling repeated text between chunks. Store embeddings generated through an external Azure OpenAI endpoint in VECTOR columns, then retrieve passages with VECTOR_DISTANCE...",
-      "blog": "Azure SQL Dev Corner",
-      "blogId": "azuresqlblog",
-      "author": "Dhruv Malik"
-    },
-    {
-      "title": "Advancing confidential computing with Intel TDX: more performance, more resiliency",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/advancing-confidential-computing-with-intel-tdx-more-performance/ba-p/4572307",
-      "published": "2026-11-20T20:42:21+00:00",
-      "summary": "Authored with Simran Parkhe, Nati Alayev, Sarah Stephenson Introduction Today at Ignite, we presented an industry-first demonstration of TEE Device Interface Security Protocol (TDISP) with Azure Boost, showcasing up to 400 Gbps of network bandwidth. We also released improvements across our...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "michamcr"
     }
   ]
 }
