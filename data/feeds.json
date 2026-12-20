@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T00:58:52.719404+00:00",
+  "lastUpdated": "2026-12-20T08:10:19.506027+00:00",
   "totalArticles": 205,
   "articles": [
     {
@@ -10,24 +10,6 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "puneetguptams"
-    },
-    {
-      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700",
-      "published": "2026-12-18T21:17:21+00:00",
-      "summary": "Today, OpenAI GPT-Live-1.2 is available in Microsoft Foundry, joining GPT-Live-1.1, which became available in Foundry last week. The newest Azure OpenAI full-duplex voice model is built to be smarter and more natural-sounding than earlier GPT-Live models, with native live video input over WebRTC....",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "Dave_Jacobs"
-    },
-    {
-      "title": "Announcing availability of Muse models from Meta in Microsoft Foundry",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/announcing-availability-of-muse-models-from-meta-in-microsoft/ba-p/4582214",
-      "published": "2026-12-18T20:03:44+00:00",
-      "summary": "Today we're announcing the public preview availability of three models from Meta Superintelligence Labs in Microsoft Foundry: Muse Wonder, Muse Spark 1.3 and Muse Ember 1.1. Each one is built for a different kind of agent work. Muse Wonder is Meta's frontier model for complex, long-running tasks....",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "MaheshBalachandran"
     },
     {
       "title": "Self-Aware Apps: What Happens When Your Team Can See the Whole Application",
@@ -1108,6 +1090,24 @@
       "blog": "Azure SDK Blog",
       "blogId": "azuresdkblog",
       "author": "Sandeep Sen"
+    },
+    {
+      "title": "Claude Code Meets Microsoft Foundry: From Terminal to Your First AI-Assisted Coding Session",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-code-meets-microsoft-foundry-from-terminal-to-your-first/ba-p/4577461",
+      "published": "2026-12-01T21:30:00+00:00",
+      "summary": "Claude Code + Microsoft Foundry: a local helper, an Azure connection Imagine asking a coding assistant to explain an unfamiliar repository, trace a bug, or suggest a change without leaving your terminal. Now imagine connecting that experience to a model deployment accessed through your...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "SapnaGiddegowda"
+    },
+    {
+      "title": "One Invoice Workflow, Three Ways to Run It in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/one-invoice-workflow-three-ways-to-run-it-in-microsoft-foundry/ba-p/4576431",
+      "published": "2026-12-01T20:17:21+00:00",
+      "summary": "An agent harness is the software that coordinates a model, its tools, and the context it needs to do the work. If the model asks to look up an invoice, the harness handles the tool call and passes the result back. The model can then answer, ask for missing information, or request another tool. That...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "SriAishwaryaMasina"
     },
     {
       "title": "Not All TPMs Are Created Equal: Inside Azure’s Confidential vTPM",
