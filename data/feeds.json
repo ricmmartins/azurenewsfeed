@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-20T14:32:32.078881+00:00",
-  "totalArticles": 202,
+  "lastUpdated": "2026-12-20T20:05:15.362794+00:00",
+  "totalArticles": 199,
   "articles": [
     {
       "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
@@ -1792,33 +1792,6 @@
       "blog": "Confidential Computing",
       "blogId": "azureconfidentialcomputingblog",
       "author": "michamcr"
-    },
-    {
-      "title": "Copilot Code Reviews for Azure Repos is generally available",
-      "link": "https://devblogs.microsoft.com/devops/copilot-code-reviews-for-azure-repos-is-generally-available/",
-      "published": "2026-11-20T18:41:47+00:00",
-      "summary": "Copilot Code Review for Azure Repos is now generally available. Use GitHub Copilot to review pull requests, identify issues, and suggest code changes. The post Copilot Code Reviews for Azure Repos is generally available appeared first on Azure DevOps Blog.",
-      "blog": "Azure DevOps Blog",
-      "blogId": "azuredevops",
-      "author": "Dan Hellem"
-    },
-    {
-      "title": "Introducing Azure SRE Agent in Azure Managed Grafana: The Dashboard as Command Center",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-azure-sre-agent-in-azure-managed-grafana-the/ba-p/4575039",
-      "published": "2026-11-20T16:27:25+00:00",
-      "summary": "We're introducing the Azure SRE Agent integration in Azure Managed Grafana, now in preview. Pair an Azure SRE Agent with your Grafana workspace, and an agent icon appears in the toolbar of your dashboards. Select it, and the agent opens in a pane beside the dashboard you're looking at. It reads...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Wuyi_Weng"
-    },
-    {
-      "title": "Serve open models in production with Foundry Managed Compute",
-      "link": "https://devblogs.microsoft.com/foundry/managed-compute-ga/",
-      "published": "2026-11-20T15:00:44+00:00",
-      "summary": "Managed Compute serves open models on dedicated GPUs in Microsoft Foundry, with Global and US or EU Data Zone deployments. The post Serve open models in production with Foundry Managed Compute appeared first on Microsoft Foundry Blog.",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Manoj Bableshwar"
     }
   ]
 }
