@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-21T15:19:18.381061+00:00",
-  "totalArticles": 196,
+  "lastUpdated": "2026-12-21T23:01:20.961821+00:00",
+  "totalArticles": 204,
   "articles": [
+    {
+      "title": "Azure Functions Hosted Skills, Meet The Squish",
+      "link": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
+      "published": "2026-12-21T20:00:00+00:00",
+      "summary": "Use Azure Functions Hosted Skills to combine LLM intent routing with deterministic, event-driven business logic.",
+      "blog": "Microsoft Developers Blog",
+      "blogId": "msdevblog",
+      "author": "Matt Soucoup"
+    },
     {
       "title": "Inside Azure Linux 4: how we approach security from source to runtime",
       "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/inside-azure-linux-4-how-we-approach-security-from-source-to/ba-p/4562521",
@@ -10,6 +19,24 @@
       "blog": "Linux & Open Source",
       "blogId": "linuxandopensourceblog",
       "author": "pallakatos"
+    },
+    {
+      "title": "Creating an App ID-Scoped Purview DLP Policy and Rule with PowerShell",
+      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/creating-an-app-id-scoped-purview-dlp-policy-and-rule-with/ba-p/4584058",
+      "published": "2026-12-21T06:15:06+00:00",
+      "summary": "Prerequisites Requirement Guidance Purview licensing and billing Confirm the licensing and, where applicable for the Entra-registered app scenario, pay-as-you-go billing requirements for your tenant and integration. Permissions Use an account with permissions to create and manage Microsoft Purview...",
+      "blog": "Core Infrastructure & Security",
+      "blogId": "coreinfrastructureandsecurityblog",
+      "author": "SantoshPargi"
+    },
+    {
+      "title": "Automating Purview Custom Sensitive Information Type Creation from CSV with PowerShell",
+      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/automating-purview-custom-sensitive-information-type-creation/ba-p/4584050",
+      "published": "2026-12-21T05:33:08+00:00",
+      "summary": "Solution overview Import CSV columns: SITName, Description, PrimaryElement, SupportingElement, Proximity, and ConfidenceLevel. Validate mandatory values, duplicate SIT names, proximity, confidence values, and term length. Map Low, Medium, and High to the numeric confidence values used by the...",
+      "blog": "Core Infrastructure & Security",
+      "blogId": "coreinfrastructureandsecurityblog",
+      "author": "SantoshPargi"
     },
     {
       "title": "AS2 messages using a Premium integration account and private access to KeyVault",
@@ -28,6 +55,24 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "puneetguptams"
+    },
+    {
+      "title": "Disable Preview Features on the Foundry Project API",
+      "link": "https://devblogs.microsoft.com/foundry/disable-preview-features-on-the-foundry-project-api/",
+      "published": "2026-12-18T23:55:03+00:00",
+      "summary": "Microsoft Foundry resource administrators can now block preview calls to the Foundry project API. For teams that need to keep production or regulated workloads on GA capabilities, hiding previews in the portal isn’t enough. Applications can still call preview APIs through SDKs, REST clients, or...",
+      "blog": "Microsoft Foundry Blog",
+      "blogId": "foundryblog",
+      "author": "Dan Taylor"
+    },
+    {
+      "title": "Making Plural Words Singular in T-SQL",
+      "link": "https://devblogs.microsoft.com/azure-sql/tsql-singularize/",
+      "published": "2026-12-18T21:28:36+00:00",
+      "summary": "I wanted database in a job description to match databases on a résumé. That one little s led to a 160-line T-SQL function and a few surprises about English. The post Making Plural Words Singular in T-SQL appeared first on Azure SQL Dev Corner.",
+      "blog": "Azure SQL Dev Corner",
+      "blogId": "azuresqlblog",
+      "author": "Jerry Nixon"
     },
     {
       "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice",
@@ -57,6 +102,33 @@
       "author": "Nir_Mashkowski"
     },
     {
+      "title": "When your next development project can’t wait",
+      "link": "https://devblogs.microsoft.com/visualstudio/when-your-next-development-project-cant-wait/",
+      "published": "2026-12-17T23:30:25+00:00",
+      "summary": "It’s late Thursday afternoon when a colleague asks if you can investigate a proposed application enhancement before Monday’s project meeting. You know the codebase well, have a few ideas you’d like to further examine, and could probably put together a proof of concept in just a few hours. But your...",
+      "blog": "Visual Studio Blog",
+      "blogId": "visualstudio",
+      "author": "James Rempt"
+    },
+    {
+      "title": "Announcing database branching for the Azure Cosmos DB Emulator in public preview!",
+      "link": "https://devblogs.microsoft.com/cosmosdb/announcing-database-branching-for-the-azure-cosmos-db-emulator-in-public-preview/",
+      "published": "2026-12-17T21:20:42+00:00",
+      "summary": "In AI Agents: Meet the Azure Cosmos DB vNext Emulator, we looked at how a coding agent can start the emulator, load some data and test its changes. What happens when you have two agents working on the same application at the same time? Suppose you ask one agent to apply a 10% discount to […] The...",
+      "blog": "Azure Cosmos DB Blog",
+      "blogId": "cosmosdbblog",
+      "author": "Theo van Kraay"
+    },
+    {
+      "title": "Containers without Docker Desktop: Podman, WSLc, and Aspire",
+      "link": "https://devblogs.microsoft.com/aspire/aspire-containers-without-docker/",
+      "published": "2026-12-17T21:00:00+00:00",
+      "summary": "You don't need Docker Desktop to run containers. Learn how Podman and WSL containers (WSLc) compare, how to use either one to build containerized apps with Aspire, and how the Aspire dashboard and CLI fill the tooling gap. The post Containers without Docker Desktop: Podman, WSLc, and Aspire...",
+      "blog": "Aspire Blog",
+      "blogId": "aspireblog",
+      "author": "James Newton-King"
+    },
+    {
       "title": "Addressing NemesIIS (CVE-2026-142748): upgrade guidance and Azure WAF mitigations",
       "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-nemesiis-cve-2026-142748-upgrade-guidance-and-azure/ba-p/4580359",
       "published": "2026-12-17T19:34:15+00:00",
@@ -82,6 +154,15 @@
       "blog": "Azure AI Foundry",
       "blogId": "azure-ai-foundry-blog",
       "author": "j_folberth"
+    },
+    {
+      "title": "Hyperscale legacy pricing has ended: all provisioned databases now use current pricing",
+      "link": "https://devblogs.microsoft.com/azure-sql/hyperscale-legacy-pricing-has-ended-all-provisioned-databases-now-use-current-pricing/",
+      "published": "2026-12-17T18:53:03+00:00",
+      "summary": "In November 2023, we announced lower, simplified pricing for Azure SQL Database Hyperscale. As part of that change, Hyperscale single databases with provisioned compute created before December 15, 2023 kept their legacy rates for up to three years. That period ended on December 14, 2026. As of...",
+      "blog": "Azure SQL Dev Corner",
+      "blogId": "azuresqlblog",
+      "author": "Anna Hoffman"
     },
     {
       "title": "Keyless SMB access to Azure Files for Windows workloads on Azure Batch",
@@ -354,10 +435,10 @@
       "author": "Rafia_Aqil"
     },
     {
-      "title": "Foundry Local and ONNX Runtime repository update",
+      "title": "Foundry Local, ONNX Runtime, and Olive repository update",
       "link": "https://devblogs.microsoft.com/foundry/foundry-local-repository-update/",
       "published": "2026-12-15T02:05:21+00:00",
-      "summary": "Foundry Local and ONNX Runtime repositories are restored. The post Foundry Local and ONNX Runtime repository update appeared first on Microsoft Foundry Blog.",
+      "summary": "Foundry Local and ONNX Runtime repositories are restored. The post Foundry Local, ONNX Runtime, and Olive repository update appeared first on Microsoft Foundry Blog.",
       "blog": "Microsoft Foundry Blog",
       "blogId": "foundryblog",
       "author": "Natalie Kershaw, Emma Ning"
@@ -1756,15 +1837,6 @@
       "blog": "Integrations on Azure",
       "blogId": "integrationsonazureblog",
       "author": "vladvino"
-    },
-    {
-      "title": "Hosted agents in your own virtual network: five checks when the Agents page times out",
-      "link": "https://devblogs.microsoft.com/foundry/hosted-agents-private-network-setup/",
-      "published": "2026-11-21T18:12:21+00:00",
-      "summary": "The five questions teams ask most when they run hosted agents in their own virtual network: which subnet is the agent subnet, why listing agents times out, why a TLS-inspecting firewall still breaks after you add your CA, how peered VNets and DNS fit, and why a subnet stays in use after you delete...",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Muzz Imam"
     }
   ]
 }
