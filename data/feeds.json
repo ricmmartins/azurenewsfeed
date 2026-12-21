@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-21T05:40:16.771820+00:00",
+  "lastUpdated": "2026-12-21T15:19:18.381061+00:00",
   "totalArticles": 196,
   "articles": [
+    {
+      "title": "Inside Azure Linux 4: how we approach security from source to runtime",
+      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/inside-azure-linux-4-how-we-approach-security-from-source-to/ba-p/4562521",
+      "published": "2026-12-21T11:09:17+00:00",
+      "summary": "Azure Linux 4 is generally available. We build, test, sign, and service its operating system packages. On a general-purpose virtual machine (VM), you decide which services are reachable, what activity to audit, and when to apply updates. From upstream source to a running, serviced system. View the...",
+      "blog": "Linux & Open Source",
+      "blogId": "linuxandopensourceblog",
+      "author": "pallakatos"
+    },
+    {
+      "title": "AS2 messages using a Premium integration account and private access to KeyVault",
+      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/as2-messages-using-a-premium-integration-account-and-private/ba-p/4583742",
+      "published": "2026-12-21T03:30:09+00:00",
+      "summary": "Why this matters B2B teams that exchange AS2 messages usually want two things: Messages signed with a private certificate whose private key never leaves Azure Key Vault. A locked-down network: Key Vault with public access disabled, and workflows that reach their B2B artifacts over a private...",
+      "blog": "Integrations on Azure",
+      "blogId": "integrationsonazureblog",
+      "author": "praveensri"
+    },
     {
       "title": "Ask your Azure SRE Agent where the money goes: The new FinOps plugin",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/ask-your-azure-sre-agent-where-the-money-goes-the-new-finops/ba-p/4583731",
@@ -199,15 +217,6 @@
       "blog": "Azure AI Foundry",
       "blogId": "azure-ai-foundry-blog",
       "author": "neaga"
-    },
-    {
-      "title": "Inside Azure Linux 4: how we approach security from source to runtime",
-      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/inside-azure-linux-4-how-we-approach-security-from-source-to/ba-p/4562521",
-      "published": "2026-12-16T13:15:15+00:00",
-      "summary": "Azure Linux 4 is generally available. We build, test, sign, and service its operating system packages. On a general-purpose virtual machine (VM), you decide which services are reachable, what activity to audit, and when to apply updates. From upstream source to a running, serviced system. View the...",
-      "blog": "Linux & Open Source",
-      "blogId": "linuxandopensourceblog",
-      "author": "pallakatos"
     },
     {
       "title": "GPT-6.3 Astra is broadly available in Microsoft Foundry",
@@ -1756,15 +1765,6 @@
       "blog": "Microsoft Foundry Blog",
       "blogId": "foundryblog",
       "author": "Muzz Imam"
-    },
-    {
-      "title": "Implement Virtual WAN Secure Hub with Customer-Owned Public IPs for Firewall using AVM",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/implement-virtual-wan-secure-hub-with-customer-owned-public-ips/ba-p/4575390",
-      "published": "2026-11-21T10:27:54+00:00",
-      "summary": "Azure Virtual WAN provides a managed networking architecture that simplifies connectivity between virtual networks, branch locations, VPN connections, and ExpressRoute connections. At the centre of this architecture is the Virtual Hub, which provides managed connectivity and routing. When Azure...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Seema_gupta"
     }
   ]
 }
