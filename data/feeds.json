@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-22T06:44:11.923285+00:00",
+  "lastUpdated": "2026-12-22T15:53:46.841822+00:00",
   "totalArticles": 204,
   "articles": [
+    {
+      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700",
+      "published": "2026-12-22T00:36:03+00:00",
+      "summary": "Today, OpenAI GPT-Live-1.2 is available in Microsoft Foundry, joining GPT-Live-1.1, which became available in Foundry last week. The newest Azure OpenAI full-duplex voice model is built to be smarter and more natural-sounding than earlier GPT-Live models, with native live video input over WebRTC....",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "Dave_Jacobs"
+    },
     {
       "title": "Azure Functions Hosted Skills, Meet The Squish",
       "link": "https://devblogs.microsoft.com/blog/azure-functions-hosted-skills/",
@@ -10,6 +19,33 @@
       "blog": "Microsoft Developers Blog",
       "blogId": "msdevblog",
       "author": "Matt Soucoup"
+    },
+    {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available in Microsoft Foundry",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-in-microsoft/ba-p/4583401",
+      "published": "2026-12-21T19:39:04+00:00",
+      "summary": "Claude Opus 5.6 is the most intelligent Claude Opus model for complex coding and professional work. It can work for hours, understand large code bases, and create higher quality visual artifacts for work. Claude Sonnet 5.6 is a step up for the coding, agent, and knowledge work teams run every day....",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "amar_badal"
+    },
+    {
+      "title": "Hosted agent network egress controls in Foundry, step by step",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/hosted-agent-network-egress-controls-in-foundry-step-by-step/ba-p/4583398",
+      "published": "2026-12-21T19:00:00+00:00",
+      "summary": "Originally published on the Microsoft Foundry devblog: https://devblogs.microsoft.com/foundry/egress-controls-hosted-agent/ Keep destination rules outside your agent code. Observe real calls, then test an explicit outbound boundary. Update (November 2026): Network egress controls for hosted agents...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "muzzimam"
+    },
+    {
+      "title": "Fine-Tuning in Microsoft Foundry: What LoRA, SFT, DPO, and RFT Actually Do to Your Model's Weights",
+      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/fine-tuning-in-microsoft-foundry-what-lora-sft-dpo-and-rft/ba-p/4583314",
+      "published": "2026-12-21T15:00:00+00:00",
+      "summary": "Your prompt is 2,400 tokens long. It has a system message with eleven bullet-pointed rules, four few-shot examples, and a disclaimer about edge cases you added after the third production incident. It works — most of the time. But it’s expensive, it’s fragile to prompt drift, and every new edge case...",
+      "blog": "Azure AI Foundry",
+      "blogId": "azure-ai-foundry-blog",
+      "author": "mrajguru"
     },
     {
       "title": "Inside Azure Linux 4: how we approach security from source to runtime",
@@ -73,15 +109,6 @@
       "blog": "Azure SQL Dev Corner",
       "blogId": "azuresqlblog",
       "author": "Jerry Nixon"
-    },
-    {
-      "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700",
-      "published": "2026-12-18T21:17:21+00:00",
-      "summary": "Today, OpenAI GPT-Live-1.2 is available in Microsoft Foundry, joining GPT-Live-1.1, which became available in Foundry last week. The newest Azure OpenAI full-duplex voice model is built to be smarter and more natural-sounding than earlier GPT-Live models, with native live video input over WebRTC....",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "Dave_Jacobs"
     },
     {
       "title": "Announcing availability of Muse models from Meta in Microsoft Foundry",
@@ -1092,15 +1119,6 @@
       "author": "OfirSarfaty"
     },
     {
-      "title": "Chasing India's Highway Ghost Cars with AI",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/chasing-india-s-highway-ghost-cars-with-ai/ba-p/4576303",
-      "published": "2026-12-02T20:00:00+00:00",
-      "summary": "At one toll plaza on India's NH-48, about one vehicle in ten now passes without being identified, The Indian Express reports. The plate is taped over or the FASTag is hidden, and a system built to charge tolls at 100 km/h has nobody to charge. Watch The Indian Express video report, India's Highway...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "vrajakishore"
-    },
-    {
       "title": "Capping tempdb in SQL Server 2025: Resource Governor in Standard Edition",
       "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/capping-tempdb-in-sql-server-2025-resource-governor-in-standard/ba-p/4573219",
       "published": "2026-12-02T19:04:17+00:00",
@@ -1126,24 +1144,6 @@
       "blog": "Microsoft Sentinel",
       "blogId": "microsoftsentinelblog",
       "author": "MartinPankraz"
-    },
-    {
-      "title": "Same harness, new model: how Microsoft-Decision-1.1 improved our agent’s decisions",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/same-harness-new-model-how-microsoft-decision-1-1-improved-our/ba-p/4577926",
-      "published": "2026-12-02T18:00:00+00:00",
-      "summary": "In early November, the code-execution gate in our agent’s test harness, running on Microsoft-Decision-1, said “allow” 12 times when our policy said “block”, and “block” 28 times when the policy said “allow”. After Microsoft-Decision-1.1 became generally available in Microsoft Foundry, we swapped...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "nirmal_krishna"
-    },
-    {
-      "title": "Agent Optimizer in Microsoft Foundry: From Evaluation to a Better Agent",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better/ba-p/4576836",
-      "published": "2026-12-02T16:00:00+00:00",
-      "summary": "A prompt change can fix the response that prompted it and still make the agent less reliable somewhere else. Testing both versions against the same inputs and criteria gives you a way to see what actually changed. Agent Optimizer in Microsoft Foundry helps find changes worth testing. It evaluates a...",
-      "blog": "Azure AI Foundry",
-      "blogId": "azure-ai-foundry-blog",
-      "author": "SriAishwaryaMasina"
     },
     {
       "title": "Customize Visual Studio with our latest settings updates!",
