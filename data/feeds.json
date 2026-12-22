@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "2026-12-22T15:53:46.841822+00:00",
-  "totalArticles": 204,
+  "lastUpdated": "2026-12-22T21:28:28.957170+00:00",
+  "totalArticles": 203,
   "articles": [
     {
       "title": "GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice",
       "link": "https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700",
-      "published": "2026-12-22T00:36:03+00:00",
+      "published": "2026-12-21T23:52:14+00:00",
       "summary": "Today, OpenAI GPT-Live-1.2 is available in Microsoft Foundry, joining GPT-Live-1.1, which became available in Foundry last week. The newest Azure OpenAI full-duplex voice model is built to be smarter and more natural-sounding than earlier GPT-Live models, with native live video input over WebRTC....",
       "blog": "Azure AI Foundry",
       "blogId": "azure-ai-foundry-blog",
@@ -1828,15 +1828,6 @@
       "blog": "Azure Dev Community",
       "blogId": "azuredevcommunityblog",
       "author": "kinfey"
-    },
-    {
-      "title": "Rotating credentials in Azure API Management",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/rotating-credentials-in-azure-api-management/ba-p/4575478",
-      "published": "2026-11-22T17:49:19+00:00",
-      "summary": "Credentials covered Subscription keys Named values that contain secrets Backend credentials (headers, query parameters, client certificates) OAuth 2.0 and OpenID Connect client secrets Connection strings (for example, Event Hubs loggers) Credentials written directly into policies How to rotate...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "vladvino"
     }
   ]
 }
