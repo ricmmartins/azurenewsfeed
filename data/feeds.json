@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-23T02:20:33.062634+00:00",
-  "totalArticles": 205,
+  "lastUpdated": "2026-12-23T11:29:09.680449+00:00",
+  "totalArticles": 203,
   "articles": [
     {
       "title": "The Workaround That Outlived the Problem",
@@ -1828,24 +1828,6 @@
       "blog": "Azure Infrastructure",
       "blogId": "azureinfrastructureblog",
       "author": "Prakhar-Sharma"
-    },
-    {
-      "title": "Do AI coding agents struggle with non-REST APIs?",
-      "link": "https://devblogs.microsoft.com/blog/do-ai-coding-agents-struggle-with-non-rest-apis/",
-      "published": "2026-11-23T10:25:28+00:00",
-      "summary": "Should your next API be REST, or something else? And which one will AI coding agents handle best? We tested REST, POST-only and RPC-style APIs with six models across 1,356 runs, and what decided whether agents succeeded had nothing to do with API style.",
-      "blog": "Microsoft Developers Blog",
-      "blogId": "msdevblog",
-      "author": "Waldek Mastykarz"
-    },
-    {
-      "title": "Coding, Decisions, and Image Editing: Which AI Models Should Your Business Use?",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/coding-decisions-and-image-editing-which-ai-models-should-your/ba-p/4575684",
-      "published": "2026-11-23T05:15:00+00:00",
-      "summary": "Choosing an AI model is not just a leaderboard exercise. Building software, deciding whether an action is permitted, and editing a product image are different jobs with different acceptance criteria. Code must work and survive review. Decisions must be fast without interrupting legitimate work....",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "kinfey"
     }
   ]
 }
