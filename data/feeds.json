@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-23T11:29:09.680449+00:00",
-  "totalArticles": 203,
+  "lastUpdated": "2026-12-23T18:59:55.106602+00:00",
+  "totalArticles": 195,
   "articles": [
+    {
+      "title": "Now generally available: Regional resiliency for Azure Virtual Desktop",
+      "link": "https://techcommunity.microsoft.com/t5/azure-virtual-desktop-blog/now-generally-available-regional-resiliency-for-azure-virtual/ba-p/4540458",
+      "published": "2026-12-23T16:26:14+00:00",
+      "summary": "Editor’s note (November 2026): This post has been updated to reflect expanded regional availability for Azure Virtual Desktop Regional host pools, changes to the deployment scope experience in the Azure portal, and future plans to deprecate the creation of new Geographical host pools. Existing host...",
+      "blog": "Azure Virtual Desktop",
+      "blogId": "azurevirtualdesktopblog",
+      "author": "Vidya_Iyer"
+    },
+    {
+      "title": "Onboarding Applications to Azure at Scale",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/onboarding-applications-to-azure-at-scale/ba-p/4584160",
+      "published": "2026-12-23T09:45:51+00:00",
+      "summary": "The problem: every new application is a ticket queue In most enterprises, the Azure platform is in good shape. The management groups, policies, hub networking and identity foundation are already in place. The bottleneck shows up later, when application teams start arriving. Each new application...",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "AbhishekShaw"
+    },
+    {
+      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations",
+      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
+      "published": "2026-12-23T07:49:07+00:00",
+      "summary": "Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet Information Services (IIS) on supported versions of Windows and Windows Server. CVE-2026-105519 could allow an unauthenticated attacker to bypass...",
+      "blog": "Azure Network Security",
+      "blogId": "azurenetworksecurityblog",
+      "author": "yuvalpery"
+    },
     {
       "title": "The Workaround That Outlived the Problem",
       "link": "https://devblogs.microsoft.com/visualstudio/the-workaround-that-outlived-the-problem/",
@@ -181,15 +208,6 @@
       "blog": "Azure Network Security",
       "blogId": "azurenetworksecurityblog",
       "author": "saikishor"
-    },
-    {
-      "title": "Addressing CVE-2026-105519: Upgrade guidance and Azure WAF mitigations",
-      "link": "https://techcommunity.microsoft.com/t5/azure-network-security-blog/addressing-cve-2026-105519-upgrade-guidance-and-azure-waf/ba-p/4581166",
-      "published": "2026-12-17T19:33:36+00:00",
-      "summary": "Introduction On December 10, 2026, Microsoft released an out-of-band security update for CVE-2026-105519, a critical vulnerability affecting Internet Information Services (IIS) on supported versions of Windows and Windows Server. CVE-2026-105519 could allow an unauthenticated attacker to bypass...",
-      "blog": "Azure Network Security",
-      "blogId": "azurenetworksecurityblog",
-      "author": "yuvalpery"
     },
     {
       "title": "Azure AI Gateway for Foundry Models with AzAPI",
@@ -1738,96 +1756,6 @@
       "blog": "Planetary Computer",
       "blogId": "microsoft-planetary-computer-blog",
       "author": "AdamLoverro"
-    },
-    {
-      "title": "Azure Event Hubs Dedicated: you get the whole cluster",
-      "link": "https://techcommunity.microsoft.com/t5/messaging-on-azure-blog/azure-event-hubs-dedicated-you-get-the-whole-cluster/ba-p/4576001",
-      "published": "2026-11-23T18:16:00+00:00",
-      "summary": "With Event Hubs Premium, you reserve compute for a namespace. With Dedicated, you reserve the whole cluster. Azure runs it, no other customer uses it, and you decide which of your namespaces share its capacity. Your teams can keep separate namespaces and endpoints without buying compute for each...",
-      "blog": "Messaging on Azure",
-      "blogId": "messagingonazureblog",
-      "author": "ashish-chhabria"
-    },
-    {
-      "title": "New guidance to optimize Git performance in Azure Repos",
-      "link": "https://devblogs.microsoft.com/devops/new-guidance-to-optimize-git-performance-in-azure-repos/",
-      "published": "2026-11-23T18:00:44+00:00",
-      "summary": "Git works well for most development workflows. But a change that seems harmless can make a repository harder to work with. Here are a few examples of how that can happen. Committing binaries directly to your repository Binaries are more likely than source code files to differ a lot between...",
-      "blog": "Azure DevOps Blog",
-      "blogId": "azuredevops",
-      "author": "Artur Karachev"
-    },
-    {
-      "title": "Evidence before autonomy: Designing multi-agent battery passports on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/evidence-before-autonomy-designing-multi-agent-battery-passports/ba-p/4575061",
-      "published": "2026-11-23T17:37:56+00:00",
-      "summary": "Author: Dominik Zemp, Microsoft Switzerland, Enterprise Cloud Solution Architect About this article. This article is written from the author's perspective as an Enterprise Cloud Solution Architect contributing to the wider Microsoft community, and the views expressed are the author's own. It is not...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Dominik Zemp"
-    },
-    {
-      "title": "Who Can See This Record? Designing Reusable Access Control Lists for Azure Microservices",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/who-can-see-this-record-designing-reusable-access-control-lists/ba-p/4575167",
-      "published": "2026-11-23T17:36:03+00:00",
-      "summary": "A user signs in, opens /records/1042, and receives the correct response. Then they change one character in the URL and request /records/1043. The access token is valid. The API gateway accepted it. The user has the expected application role. Yet the response contains somebody else’s data. Nothing...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "ShwethaPunnam"
-    },
-    {
-      "title": "Expanding regional host pools in Azure Virtual Desktop and the path forward",
-      "link": "https://techcommunity.microsoft.com/t5/azure-virtual-desktop-blog/expanding-regional-host-pools-in-azure-virtual-desktop-and-the/ba-p/4574201",
-      "published": "2026-11-23T17:00:00+00:00",
-      "summary": "Azure Virtual Desktop continues to evolve to provide customers with a more resilient and regionally aligned service architecture. With Regional host pools, host pool metadata is stored within the selected Azure region, helping provide improved resiliency and data-location alignment while...",
-      "blog": "Azure Virtual Desktop",
-      "blogId": "azurevirtualdesktopblog",
-      "author": "Vidya_Iyer"
-    },
-    {
-      "title": "Azure Catalyst: one connected, agent-led modernization experience across apps, data, and infra",
-      "link": "https://techcommunity.microsoft.com/t5/azure-migration-and/azure-catalyst-one-connected-agent-led-modernization-experience/ba-p/4573988",
-      "published": "2026-11-23T16:38:42+00:00",
-      "summary": "Authors: Roopesh Nair, Ryan Frazier, Nate Ceres, Ankita Bhalla Preparing applications for AI requires teams to understand how their systems share data, where business rules reside, and what needs to change. Teams must do this work while keeping critical applications running, putting a strain on IT...",
-      "blog": "Azure Migration",
-      "blogId": "azuremigrationblog",
-      "author": "NateCeres"
-    },
-    {
-      "title": "Azure Linux 4 is generally available",
-      "link": "https://techcommunity.microsoft.com/t5/linux-and-open-source-blog/azure-linux-4-is-generally-available/ba-p/4573381",
-      "published": "2026-11-23T16:21:37+00:00",
-      "summary": "Today, we're announcing the general availability of Azure Linux 4, Microsoft's own Linux distribution, purpose-built for Azure. Azure Linux is open source, with its code and tooling on GitHub, and already powers millions of cores across Azure services, including AI workloads, Azure Kubernetes...",
-      "blog": "Linux & Open Source",
-      "blogId": "linuxandopensourceblog",
-      "author": "jimperrin"
-    },
-    {
-      "title": "Control hybrid path selection with route maps in Azure Route Server",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/control-hybrid-path-selection-with-route-maps-in-azure-route/ba-p/4575141",
-      "published": "2026-11-23T13:58:42+00:00",
-      "summary": "Introduction Azure Route Server uses Border Gateway Protocol (BGP) to exchange routes dynamically with network virtual appliances (NVAs) and with ExpressRoute and VPN gateways in a virtual network (VNet). For maximum resilience, many hybrid designs combine all three connectivity options: an...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "Fabrizio-Ferri"
-    },
-    {
-      "title": "From Exposure to Fix: Connecting Microsoft Perception to Your Image Pipeline",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/from-exposure-to-fix-connecting-microsoft-perception-to-your/ba-p/4574765",
-      "published": "2026-11-23T13:40:17+00:00",
-      "summary": "This is Part 2 of a two-part series. Part 1 explained how Microsoft Perception works: red, blue and green team agents, Microsoft-published playbooks, and sessions that record every step. This part puts it to work for an Azure platform team. [Add link to Part 1 once it is published] 1. The gap...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Prakhar-Sharma"
-    },
-    {
-      "title": "Microsoft Perception for Azure Platform Teams: How Multi-Agent Security Works",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/microsoft-perception-for-azure-platform-teams-how-multi-agent/ba-p/4574740",
-      "published": "2026-11-23T13:39:25+00:00",
-      "summary": "This is Part 1 of a two-part series. Part 1 explains how Microsoft Perception works and why it matters to teams that run Azure infrastructure. Part 2 will connect it to a real image-automation pipeline. 1. Why security operations need a different model If you run Azure platforms, you know this...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Prakhar-Sharma"
     }
   ]
 }
