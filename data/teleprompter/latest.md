@@ -1,5 +1,5 @@
 ============================================================
-ROTEIRO - AZURE NEWS DIÁRIO - 22/12/2026
+ROTEIRO - AZURE NEWS DIÁRIO - 23/12/2026
 ============================================================
 
 [ABERTURA]
@@ -7,17 +7,26 @@ ROTEIRO - AZURE NEWS DIÁRIO - 22/12/2026
 E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
-Hoje é dia 22/12/2026.
-Temos 1 atualizações para cobrir.
+Hoje é dia 23/12/2026.
+Temos 2 atualizações para cobrir.
 Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Azure AI Foundry]
+[BLOCO: Visual Studio Blog]
 
-  ► GPT-Live-1.2 in Microsoft Foundry: Smarter, More Steerable Real-Time Voice
-    Today, OpenAI GPT-Live-1.2 is available in Microsoft Foundry, joining GPT-Live-1.1, which became available in Foundry last week. The newest Azure Open
-    Link: https://techcommunity.microsoft.com/t5/microsoft-foundry-blog/gpt-live-1-2-in-microsoft-foundry-smarter-more-steerable-real/ba-p/4583700
+  ► The Workaround That Outlived the Problem
+    Open almost any codebase that has been in production for a few years, and you’ll probably find a comment like this one: // Temporary workaround. Remov
+    Link: https://devblogs.microsoft.com/visualstudio/the-workaround-that-outlived-the-problem/
+
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Windows Command Line]
+
+  ► PowerToys 0.103 is here: a big reliability push, a Command Palette tray menu, and Paste as JPG
+    PowerToys 0.103 focuses on performance and reliability, with fewer crashes and hangs and a lighter startup, plus a Command Palette tray menu, a redesi
+    Link: https://devblogs.microsoft.com/commandline/powertoys-0-103-is-here-a-big-reliability-push-a-command-palette-tray-menu-and-paste-as-jpg/
 
 [PAUSA]
 
