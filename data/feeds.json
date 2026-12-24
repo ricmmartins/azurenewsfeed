@@ -1,16 +1,7 @@
 {
-  "lastUpdated": "2026-12-24T17:16:54.387905+00:00",
-  "totalArticles": 186,
+  "lastUpdated": "2026-12-24T22:54:27.439318+00:00",
+  "totalArticles": 180,
   "articles": [
-    {
-      "title": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-expands-inference-options-with-anthropic-eu-data/ba-p/4584936",
-      "published": "2026-12-24T06:16:04+00:00",
-      "summary": "As we've expanded Azure SRE Agent to more Azure regions, teams have gained more choice about where to deploy their agents. But for teams in Europe that wanted to use Anthropic models, deploying an agent in the EU wasn't enough: they also needed the model to process investigation data there. We're...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Cary_Chai"
-    },
     {
       "title": "Now generally available: Regional resiliency for Azure Virtual Desktop",
       "link": "https://techcommunity.microsoft.com/t5/azure-virtual-desktop-blog/now-generally-available-regional-resiliency-for-azure-virtual/ba-p/4540458",
@@ -1630,51 +1621,6 @@
       "blog": "Messaging on Azure",
       "blogId": "messagingonazureblog",
       "author": "EldertGrootenboer"
-    },
-    {
-      "title": "Strengthen your Azure security baseline with Metadata Security Protocol",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/strengthen-your-azure-security-baseline-with-metadata-security/ba-p/4576391",
-      "published": "2026-11-24T21:52:02+00:00",
-      "summary": "Managed identities make it easier to securely authenticate applications running on Azure Virtual Machines without storing credentials in application code. However, they introduce an important security consideration: which applications and processes running inside a VM should be able to request...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "KaiSulkin"
-    },
-    {
-      "title": "Announcing public preview for Windows Remote Recovery on Azure VMs",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-for-windows-remote-recovery-on-azure/ba-p/4576401",
-      "published": "2026-11-24T21:51:38+00:00",
-      "summary": "Resilience is about more than preventing failures. It is also about giving IT teams the tools to recover when something goes wrong. When a critical virtual machine cannot start, restoring the operating system becomes the first step toward restoring the business services that depend on it. Today...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "GabstaMSFT"
-    },
-    {
-      "title": "All or nothing: distributed transactions in Azure Cosmos DB",
-      "link": "https://devblogs.microsoft.com/cosmosdb/all-or-nothing-distributed-transactions-in-azure-cosmos-db/",
-      "published": "2026-11-24T21:39:03+00:00",
-      "summary": "Azure Cosmos DB for NoSQL can now commit writes across partition keys, containers, and databases as one atomic unit. Distributed transactions are currently in public preview. Every operation commits, or none of them do. Previously, applications that needed atomic operations across multiple logical...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Sergiy Smyrnov, Sushant Rane"
-    },
-    {
-      "title": "Introducing Periodic Assessment for VMSS Uniform in Azure Update Manager",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/introducing-periodic-assessment-for-vmss-uniform-in-azure-update/ba-p/4573685",
-      "published": "2026-11-24T21:10:41+00:00",
-      "summary": "A unified view of update compliance for VMSS Uniform We are excited to announce the public preview of Periodic Assessment for Azure Virtual Machine Scale Sets (VMSS) using Uniform orchestration mode in Azure Update Manager. Periodic Assessment automatically reviews the update-compliance state of a...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "KamalMaini"
-    },
-    {
-      "title": "Azure Governance & Management @ Microsoft Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-governance-and-management/azure-governance-management-microsoft-ignite-2026/ba-p/4571751",
-      "published": "2026-11-24T18:33:49+00:00",
-      "summary": "Managing cloud environments at scale continues to get more complex. Organizations need simple ways to organize their estate, establish consistent guardrails, understand what is happening across their resources and machines, and enable AI agents to safely interact with Azure. We announced a lot at...",
-      "blog": "Governance & Management",
-      "blogId": "azuregovernanceandmanagementblog",
-      "author": "stevenbucher"
     }
   ]
 }
