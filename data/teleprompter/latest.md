@@ -13,11 +13,11 @@ Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Azure Infrastructure]
+[BLOCO: Apps on Azure]
 
-  ► Onboarding Applications to Azure at Scale
-    The problem: every new application is a ticket queue In most enterprises, the Azure platform is in good shape. The management groups, policies, hub ne
-    Link: https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/onboarding-applications-to-azure-at-scale/ba-p/4584160
+  ► Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct
+    As we've expanded Azure SRE Agent to more Azure regions, teams have gained more choice about where to deploy their agents. But for teams in Europe tha
+    Link: https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-expands-inference-options-with-anthropic-eu-data/ba-p/4584936
 
 [PAUSA]
 

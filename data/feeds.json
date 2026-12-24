@@ -1,7 +1,25 @@
 {
-  "lastUpdated": "2026-12-24T08:52:18.257375+00:00",
-  "totalArticles": 191,
+  "lastUpdated": "2026-12-24T17:16:54.387905+00:00",
+  "totalArticles": 186,
   "articles": [
+    {
+      "title": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
+      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-expands-inference-options-with-anthropic-eu-data/ba-p/4584936",
+      "published": "2026-12-24T06:16:04+00:00",
+      "summary": "As we've expanded Azure SRE Agent to more Azure regions, teams have gained more choice about where to deploy their agents. But for teams in Europe that wanted to use Anthropic models, deploying an agent in the EU wasn't enough: they also needed the model to process investigation data there. We're...",
+      "blog": "Apps on Azure",
+      "blogId": "appsonazureblog",
+      "author": "Cary_Chai"
+    },
+    {
+      "title": "Now generally available: Regional resiliency for Azure Virtual Desktop",
+      "link": "https://techcommunity.microsoft.com/t5/azure-virtual-desktop-blog/now-generally-available-regional-resiliency-for-azure-virtual/ba-p/4540458",
+      "published": "2026-12-23T16:26:14+00:00",
+      "summary": "Editor’s note (November 2026): This post has been updated to reflect expanded regional availability for Azure Virtual Desktop Regional host pools, changes to the deployment scope experience in the Azure portal, and future plans to deprecate the creation of new Geographical host pools. Existing host...",
+      "blog": "Azure Virtual Desktop",
+      "blogId": "azurevirtualdesktopblog",
+      "author": "Vidya_Iyer"
+    },
     {
       "title": "Onboarding Applications to Azure at Scale",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/onboarding-applications-to-azure-at-scale/ba-p/4584160",
@@ -19,15 +37,6 @@
       "blog": "Azure Network Security",
       "blogId": "azurenetworksecurityblog",
       "author": "yuvalpery"
-    },
-    {
-      "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
-      "link": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
-      "published": "2026-12-23T01:18:07+00:00",
-      "summary": "Most Azure OpenAI 429s I get pulled into have the same timeline. The team ships a chatbot on Monday. Leadership loves the demo. By Thursday someone posts a screenshot of 429 Too Many Requests in the team channel, and by Friday the ask is “just increase the quota”. Sometimes that’s the fix. Often it...",
-      "blog": "All Things Azure",
-      "blogId": "allthingsazure",
-      "author": "Ricardo M. Martins"
     },
     {
       "title": "The Workaround That Outlived the Problem",
@@ -1666,60 +1675,6 @@
       "blog": "Governance & Management",
       "blogId": "azuregovernanceandmanagementblog",
       "author": "stevenbucher"
-    },
-    {
-      "title": "Visual Studio November Update – Faster Workflows, Better Reviews",
-      "link": "https://devblogs.microsoft.com/visualstudio/visual-studio-november-update-faster-workflows-better-reviews/",
-      "published": "2026-11-24T17:00:00+00:00",
-      "summary": "The November Visual Studio update reduces repeated work in large-solution workflows, adds MSBuild Restore in Open Folder, introduces Copilot Chat's new engine and work controls, helps organize large pull-request reviews, and adds CSS color previews and IntelliSense. The post Visual Studio November...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "Mark Downie"
-    },
-    {
-      "title": "What’s new in Microsoft Foundry | Ignite 2026",
-      "link": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
-      "published": "2026-11-24T16:00:51+00:00",
-      "summary": "Microsoft Foundry Ignite 2026 updates for agents, developer tools, models, training, enterprise context, and governance, with continuous improvement. The post What’s new in Microsoft Foundry | Ignite 2026 appeared first on Microsoft Foundry Blog.",
-      "blog": "Microsoft Foundry Blog",
-      "blogId": "foundryblog",
-      "author": "Nick Brady"
-    },
-    {
-      "title": "Is “sort by impact” just vibes?",
-      "link": "https://devblogs.microsoft.com/blog/is-sort-by-impact-just-vibes/",
-      "published": "2026-11-24T15:23:13+00:00",
-      "summary": "You ask an agent for your top five, sorted by impact, and it hands you a confident list. But you never said what impact means, so what did the agent actually sort by? We ran four models through the same lists 1,500 times to find out, and what we found should change how you ask for a ranking.",
-      "blog": "Microsoft Developers Blog",
-      "blogId": "msdevblog",
-      "author": "Waldek Mastykarz"
-    },
-    {
-      "title": "Why Autonomous Networks Stall Before Level 4",
-      "link": "https://techcommunity.microsoft.com/t5/telecommunications-media/why-autonomous-networks-stall-before-level-4/ba-p/4571864",
-      "published": "2026-11-24T13:47:21+00:00",
-      "summary": "Observe ✓ · Decide ✓ · Execute ✗ A router at 3 a.m. An alarm fires. Correlation analysis has already narrowed the likely cause down to a single link failure. The AI recommends a fix: raise the cost on that link and steer traffic around it. The dashboard lays all of this out in a matter of seconds....",
-      "blog": "Telecommunications",
-      "blogId": "telecommunications-industry-blog",
-      "author": "HiroyukiHikino"
-    },
-    {
-      "title": "CetiRun: Taking AI Agents from Personal Tools to an Operable Platform on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/cetirun-taking-ai-agents-from-personal-tools-to-an-operable/ba-p/4576068",
-      "published": "2026-11-24T12:10:44+00:00",
-      "summary": "1. The adoption challenge is not whether an agent can write code At developer events, the demo often looks straightforward: describe a requirement, let AI inspect a project, change files, and run tests, and a few minutes later a feature is ready. But when a team tries to turn that demo into...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "kinfey"
-    },
-    {
-      "title": "Beyond the prompt: Discovering trusted technical perspectives with your Visual Studio subscription",
-      "link": "https://devblogs.microsoft.com/visualstudio/beyond-the-prompt-discovering-trusted-technical-perspectives-with-your-visual-studio-subscription/",
-      "published": "2026-11-24T11:00:58+00:00",
-      "summary": "AI is changing the speed at which developers can produce code. And with this change, a different challenge emerges: how do we ensure that what we’re building is secure, reliable, and maintainable? Not just an immediate answer AI-generated code can look convincing, compile successfully, and even...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "James Rempt"
     }
   ]
 }
