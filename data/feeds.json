@@ -1,16 +1,7 @@
 {
-  "lastUpdated": "2026-12-23T18:59:55.106602+00:00",
-  "totalArticles": 195,
+  "lastUpdated": "2026-12-24T00:21:35.227737+00:00",
+  "totalArticles": 190,
   "articles": [
-    {
-      "title": "Now generally available: Regional resiliency for Azure Virtual Desktop",
-      "link": "https://techcommunity.microsoft.com/t5/azure-virtual-desktop-blog/now-generally-available-regional-resiliency-for-azure-virtual/ba-p/4540458",
-      "published": "2026-12-23T16:26:14+00:00",
-      "summary": "Editor’s note (November 2026): This post has been updated to reflect expanded regional availability for Azure Virtual Desktop Regional host pools, changes to the deployment scope experience in the Azure portal, and future plans to deprecate the creation of new Geographical host pools. Existing host...",
-      "blog": "Azure Virtual Desktop",
-      "blogId": "azurevirtualdesktopblog",
-      "author": "Vidya_Iyer"
-    },
     {
       "title": "Onboarding Applications to Azure at Scale",
       "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/onboarding-applications-to-azure-at-scale/ba-p/4584160",
@@ -1720,42 +1711,6 @@
       "blog": "Visual Studio Blog",
       "blogId": "visualstudio",
       "author": "James Rempt"
-    },
-    {
-      "title": "Accelerate Model Loading on AKS with DACS and Run:ai Model Streamer",
-      "link": "https://blog.aks.azure.com/2026/11/24/dacs-runai-model-loading",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "Load GPT-OSS-20B into vLLM on an AKS H100 node with Run:ai Model Streamer and DACS. Configure three NVMe cache servers and verify fresh-pod warm-cache loading and inference.",
-      "blog": "AKS Blog",
-      "blogId": "aksblog",
-      "author": "Microsoft"
-    },
-    {
-      "title": "Announcing the MSMQ built-in connector for Azure Logic Apps Standard",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/announcing-the-msmq-built-in-connector-for-azure-logic-apps/ba-p/4574215",
-      "published": "2026-11-23T23:54:23+00:00",
-      "summary": "MSMQ remains an important messaging technology in many long-running enterprise environments, particularly solutions built on BizTalk Server and other Windows-based middleware. Modernizing these environments can be challenging when existing applications still depend on MSMQ queues and changing the...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Shree_Divya_M_V"
-    },
-    {
-      "title": "Agentic Autofix for GitHub Advanced Security for Azure DevOps is in public preview",
-      "link": "https://devblogs.microsoft.com/devops/agentic-autofix-for-advanced-security-for-azure-devops-public-preview/",
-      "published": "2026-11-23T20:21:42+00:00",
-      "summary": "Today, we’re announcing the public preview of Agentic Autofix for GitHub Advanced Security for Azure DevOps. Thank you to everyone who participated in our June private preview and our October limited preview. Your feedback helped us expand alert coverage, improve failure handling, and prepare the...",
-      "blog": "Azure DevOps Blog",
-      "blogId": "azuredevops",
-      "author": "Laura Jiang"
-    },
-    {
-      "title": "From Commercial Imagery to Physical-World Intelligence with SkyWatch and Planetary Computer Pro",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-planetary-computer/from-commercial-imagery-to-physical-world-intelligence-with/ba-p/4572066",
-      "published": "2026-11-23T19:31:36+00:00",
-      "summary": "Microsoft Planetary Computer Pro is designed to help organizations deliver Physical-World Intelligence to decision makers with less toil, and as little time as possible. Geospatial remote sensing data and derived datasets capture vital information about the planet, but the tools and processes...",
-      "blog": "Planetary Computer",
-      "blogId": "microsoft-planetary-computer-blog",
-      "author": "AdamLoverro"
     }
   ]
 }
