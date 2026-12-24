@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-24T00:21:35.227737+00:00",
-  "totalArticles": 190,
+  "lastUpdated": "2026-12-24T08:52:18.257375+00:00",
+  "totalArticles": 191,
   "articles": [
     {
       "title": "Onboarding Applications to Azure at Scale",
@@ -19,6 +19,15 @@
       "blog": "Azure Network Security",
       "blogId": "azurenetworksecurityblog",
       "author": "yuvalpery"
+    },
+    {
+      "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
+      "link": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
+      "published": "2026-12-23T01:18:07+00:00",
+      "summary": "Most Azure OpenAI 429s I get pulled into have the same timeline. The team ships a chatbot on Monday. Leadership loves the demo. By Thursday someone posts a screenshot of 429 Too Many Requests in the team channel, and by Friday the ask is “just increase the quota”. Sometimes that’s the fix. Often it...",
+      "blog": "All Things Azure",
+      "blogId": "allthingsazure",
+      "author": "Ricardo M. Martins"
     },
     {
       "title": "The Workaround That Outlived the Problem",
