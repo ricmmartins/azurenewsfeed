@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T19:51:00.373798+00:00",
-  "totalArticles": 178,
+  "lastUpdated": "2026-12-25T23:59:42.360304+00:00",
+  "totalArticles": 176,
   "articles": [
     {
       "title": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
@@ -1585,24 +1585,6 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "singh_abhi"
-    },
-    {
-      "title": "Microsoft Ignite 2026: New Sentinel Connectors Announcement",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/microsoft-ignite-2026-new-sentinel-connectors-announcement/ba-p/4565258",
-      "published": "2026-11-25T21:36:10+00:00",
-      "summary": "Microsoft Sentinel helps organizations detect, investigate, and respond to threats across increasingly complex environments. As AI transforms security operations, bringing together the right data and context is more important than ever, giving human defenders and AI agents a more complete view of...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "JesseKopavi"
-    },
-    {
-      "title": "Introducing Brewlet: Manage Golden Images at Platform Speed",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/introducing-brewlet-manage-golden-images-at-platform-speed/ba-p/4576767",
-      "published": "2026-11-25T20:14:07+00:00",
-      "summary": "In October 2026, the PHP project released security updates for critical vulnerabilities that could allow unauthenticated remote code execution. For teams running PHP in Kubernetes, applying a runtime fix can mean more than updating PHP: it can mean rebuilding application images, waiting for...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "Bruno Borges"
     }
   ]
 }
