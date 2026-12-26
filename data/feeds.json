@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T05:53:04.706523+00:00",
-  "totalArticles": 174,
+  "lastUpdated": "2026-12-26T13:01:50.798452+00:00",
+  "totalArticles": 173,
   "articles": [
     {
       "title": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
@@ -1558,15 +1558,6 @@
       "blog": "Azure Architecture",
       "blogId": "azurearchitectureblog",
       "author": "sahoumym"
-    },
-    {
-      "title": "Announcing Public Preview of Guest RDMA for Azure Boost",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/announcing-public-preview-of-guest-rdma-for-azure-boost/ba-p/4573027",
-      "published": "2026-11-26T12:19:57+00:00",
-      "summary": "Today, we're excited to announce the public preview of Guest RDMA on Azure Boost, available in all regions. Guest RDMA on Azure Boost extends Remote Direct Memory Access (RDMA) directly into guest VMs over the front-end Network Interface Card (NIC). Applications interact natively with RDMA verbs...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "MengxiWu"
     }
   ]
 }
