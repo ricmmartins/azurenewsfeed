@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-26T13:01:50.798452+00:00",
-  "totalArticles": 173,
+  "lastUpdated": "2026-12-26T18:52:38.438414+00:00",
+  "totalArticles": 170,
   "articles": [
     {
       "title": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
@@ -1531,33 +1531,6 @@
       "blog": "Azure Citadel Blog",
       "blogId": "azurecitadelblog",
       "author": "Microsoft"
-    },
-    {
-      "title": "Azure Local: 10 anti-patterns that quietly break a running cluster",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/azure-local-10-anti-patterns-that-quietly-break-a-running/ba-p/4577143",
-      "published": "2026-11-26T18:00:52+00:00",
-      "summary": "Part 2: Design and operations anti-patterns for Azure Local An anti-pattern is a recurring design or operating choice that looks like a good solution to an immediate problem but creates a bigger problem elsewhere. A storage optimization can look good on a capacity report, for example, and still be...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "Azure-Hacker"
-    },
-    {
-      "title": "Unlocking Data Value with Fabric and Microsoft AI Agents: Choose, Deploy, Optimise",
-      "link": "https://techcommunity.microsoft.com/t5/analytics-on-azure-blog/unlocking-data-value-with-fabric-and-microsoft-ai-agents-choose/ba-p/4574895",
-      "published": "2026-11-26T15:45:59+00:00",
-      "summary": "Over the past few years, most organisations I work with have invested heavily in their data platforms: landing data, modelling it and publishing reports. Yet when a business leader has a new question, the answer is often still a request to the BI team, a hunt for the right report, or someone...",
-      "blog": "Analytics on Azure",
-      "blogId": "analyticsonazure",
-      "author": "limaoncloud"
-    },
-    {
-      "title": "Running green hydrogen export plants with AI agents on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/running-green-hydrogen-export-plants-with-ai-agents-on-azure/ba-p/4576731",
-      "published": "2026-11-26T13:35:43+00:00",
-      "summary": "Before you read. I wrote this paper for my capstone in the Azure Master Architect Program. The design has not been built, and the test in section 9 is a simulation. The value figures come from the case and from that simulation, and the cost figures are my estimates at Azure list prices. All of them...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "sahoumym"
     }
   ]
 }
