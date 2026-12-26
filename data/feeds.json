@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-25T23:59:42.360304+00:00",
-  "totalArticles": 176,
+  "lastUpdated": "2026-12-26T05:53:04.706523+00:00",
+  "totalArticles": 174,
   "articles": [
     {
       "title": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
@@ -1567,24 +1567,6 @@
       "blog": "Azure Compute",
       "blogId": "azurecompute",
       "author": "MengxiWu"
-    },
-    {
-      "title": "Where should LLM weights live on AKS? Three options for GPU cold starts, measured",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/where-should-llm-weights-live-on-aks-three-options-for-gpu-cold/ba-p/4574887",
-      "published": "2026-11-26T05:30:00+00:00",
-      "summary": "Summary When you self-host an open-weight large language model (LLM) on Azure Kubernetes Service (AKS), each new replica needs two payloads before it can answer a request: the container image that holds the inference runtime, and the model weights. That wait is the cold start. On CPU services it is...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "kumarsagar"
-    },
-    {
-      "title": "Azure Functions and AWS Lambda: One Trigger vs. Multiple Triggers—What Changes in Your Design?",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-functions-and-aws-lambda-one-trigger-vs-multiple-triggers/ba-p/4574749",
-      "published": "2026-11-26T02:28:19+00:00",
-      "summary": "When moving between Azure Functions and AWS Lambda, one difference quickly stands out: An individual Azure function must have exactly one trigger. An AWS Lambda function can have multiple triggers. At first glance, Lambda appears more flexible. But what does this difference actually mean for code...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "singh_abhi"
     }
   ]
 }
