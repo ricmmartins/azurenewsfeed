@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T23:52:45.244746+00:00",
-  "totalArticles": 166,
+  "lastUpdated": "2026-12-28T06:31:21.463091+00:00",
+  "totalArticles": 165,
   "articles": [
     {
       "title": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
@@ -1486,15 +1486,6 @@
       "author": "",
       "link": "https://builder.appservice.azure.com/blog/posts/introducing-connections.html",
       "published": "2026-11-29T00:00:00+00:00"
-    },
-    {
-      "title": "Get started with App Service Builder: An Agentic Thinking conversation",
-      "summary": "Watch Jordan Selig and Microsoft MVP Michael Carlo discuss getting started with Builder and where we see it going.",
-      "blog": "App Service Builder Blog",
-      "blogId": "appservicebuilderblog",
-      "author": "",
-      "link": "https://builder.appservice.azure.com/blog/posts/get-started-with-builder-podcast.html",
-      "published": "2026-11-28T00:00:00+00:00"
     }
   ]
 }
