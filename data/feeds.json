@@ -1,7 +1,16 @@
 {
-  "lastUpdated": "2026-12-28T06:31:21.463091+00:00",
-  "totalArticles": 165,
+  "lastUpdated": "2026-12-28T19:00:46.623373+00:00",
+  "totalArticles": 166,
   "articles": [
+    {
+      "title": "Full and Differential Backups on Secondary Replicas in SQL Server 2025",
+      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/full-and-differential-backups-on-secondary-replicas-in-sql/ba-p/4585874",
+      "published": "2026-12-28T14:33:10+00:00",
+      "summary": "What changes in SQL Server 2025 What changes in SQL Server 2025 In SQL Server 2022 and earlier, a secondary could take regular log backups and copy-only full backups but not differential database backups. A copy-only full is useful for an ad hoc copy, it restores like a full backup but it neither...",
+      "blog": "Core Infrastructure & Security",
+      "blogId": "coreinfrastructureandsecurityblog",
+      "author": "RyadB"
+    },
     {
       "title": "Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct",
       "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-expands-inference-options-with-anthropic-eu-data/ba-p/4584936",

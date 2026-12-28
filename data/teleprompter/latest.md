@@ -1,5 +1,5 @@
 ============================================================
-ROTEIRO - AZURE NEWS DIÁRIO - 24/12/2026
+ROTEIRO - AZURE NEWS DIÁRIO - 28/12/2026
 ============================================================
 
 [ABERTURA]
@@ -7,17 +7,17 @@ ROTEIRO - AZURE NEWS DIÁRIO - 24/12/2026
 E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
-Hoje é dia 24/12/2026.
+Hoje é dia 28/12/2026.
 Temos 1 atualizações para cobrir.
 Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Apps on Azure]
+[BLOCO: Core Infrastructure & Security]
 
-  ► Azure SRE Agent expands inference options with Anthropic EU data zone and OpenAI Direct
-    As we've expanded Azure SRE Agent to more Azure regions, teams have gained more choice about where to deploy their agents. But for teams in Europe tha
-    Link: https://techcommunity.microsoft.com/t5/apps-on-azure-blog/azure-sre-agent-expands-inference-options-with-anthropic-eu-data/ba-p/4584936
+  ► Full and Differential Backups on Secondary Replicas in SQL Server 2025
+    What changes in SQL Server 2025 What changes in SQL Server 2025 In SQL Server 2022 and earlier, a secondary could take regular log backups and copy-on
+    Link: https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/full-and-differential-backups-on-secondary-replicas-in-sql/ba-p/4585874
 
 [PAUSA]
 
