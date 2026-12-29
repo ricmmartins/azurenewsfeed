@@ -1,7 +1,34 @@
 {
-  "lastUpdated": "2026-12-29T12:33:20.592817+00:00",
-  "totalArticles": 166,
+  "lastUpdated": "2026-12-29T21:13:07.212810+00:00",
+  "totalArticles": 168,
   "articles": [
+    {
+      "title": "From pilot to production: turning partner AI ideas into something customers use",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/from-pilot-to-production-turning-partner-ai-ideas-into-something/ba-p/4586012",
+      "published": "2026-12-29T04:00:22+00:00",
+      "summary": "The gap between a great demo and a repeatable offering Most AI projects start in one of the two places. Either a customer has a specific problem, and a partner builds something for them, or a partner sees a pattern across clients and builds something for the market. Both are fine starting points....",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "srhulsus"
+    },
+    {
+      "title": "From pilot to production: turning partner AI ideas into something customers use",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/from-pilot-to-production-turning-partner-ai-ideas-into-something/ba-p/4586011",
+      "published": "2026-12-29T03:59:54+00:00",
+      "summary": "The gap between a great demo and a repeatable offering Most AI projects start in one of the two places. Either a customer has a specific problem, and a partner builds something for them, or a partner sees a pattern across clients and builds something for the market. Both are fine starting points....",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "srhulsus"
+    },
+    {
+      "title": "From pilot to production: turning partner AI ideas into something customers use",
+      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/from-pilot-to-production-turning-partner-ai-ideas-into-something/ba-p/4586010",
+      "published": "2026-12-29T03:59:42+00:00",
+      "summary": "The gap between a great demo and a repeatable offering Most AI projects start in one of the two places. Either a customer has a specific problem, and a partner builds something for them, or a partner sees a pattern across clients and builds something for the market. Both are fine starting points....",
+      "blog": "Azure Infrastructure",
+      "blogId": "azureinfrastructureblog",
+      "author": "srhulsus"
+    },
     {
       "title": "Full and Differential Backups on Secondary Replicas in SQL Server 2025",
       "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/full-and-differential-backups-on-secondary-replicas-in-sql/ba-p/4585874",
@@ -46,15 +73,6 @@
       "blog": "Azure Network Security",
       "blogId": "azurenetworksecurityblog",
       "author": "yuvalpery"
-    },
-    {
-      "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
-      "link": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
-      "published": "2026-12-23T01:18:07+00:00",
-      "summary": "Most Azure OpenAI 429s I get pulled into have the same timeline. The team ships a chatbot on Monday. Leadership loves the demo. By Thursday someone posts a screenshot of 429 Too Many Requests in the team channel, and by Friday the ask is “just increase the quota”. Sometimes that’s the fix. Often it...",
-      "blog": "All Things Azure",
-      "blogId": "allthingsazure",
-      "author": "Ricardo M. Martins"
     },
     {
       "title": "The Workaround That Outlived the Problem",

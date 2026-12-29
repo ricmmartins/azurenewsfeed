@@ -8,16 +8,24 @@ E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
 Hoje é dia 29/12/2026.
-Temos 1 atualizações para cobrir.
+Temos 3 atualizações para cobrir.
 Vamos direto ao ponto.
 [PAUSA]
 
 ----------------------------------------
-[BLOCO: Core Infrastructure & Security]
+[BLOCO: Azure Infrastructure]
 
-  ► Full and Differential Backups on Secondary Replicas in SQL Server 2025
-    What changes in SQL Server 2025 What changes in SQL Server 2025 In SQL Server 2022 and earlier, a secondary could take regular log backups and copy-on
-    Link: https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/full-and-differential-backups-on-secondary-replicas-in-sql/ba-p/4585874
+  ► From pilot to production: turning partner AI ideas into something customers use
+    The gap between a great demo and a repeatable offering Most AI projects start in one of the two places. Either a customer has a specific problem, and 
+    Link: https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/from-pilot-to-production-turning-partner-ai-ideas-into-something/ba-p/4586012
+
+  ► From pilot to production: turning partner AI ideas into something customers use
+    The gap between a great demo and a repeatable offering Most AI projects start in one of the two places. Either a customer has a specific problem, and 
+    Link: https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/from-pilot-to-production-turning-partner-ai-ideas-into-something/ba-p/4586011
+
+  ► From pilot to production: turning partner AI ideas into something customers use
+    The gap between a great demo and a repeatable offering Most AI projects start in one of the two places. Either a customer has a specific problem, and 
+    Link: https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/from-pilot-to-production-turning-partner-ai-ideas-into-something/ba-p/4586010
 
 [PAUSA]
 
