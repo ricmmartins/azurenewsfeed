@@ -1,5 +1,5 @@
 ============================================================
-ROTEIRO - AZURE NEWS DIÁRIO - 28/12/2026
+ROTEIRO - AZURE NEWS DIÁRIO - 29/12/2026
 ============================================================
 
 [ABERTURA]
@@ -7,7 +7,7 @@ ROTEIRO - AZURE NEWS DIÁRIO - 28/12/2026
 E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
-Hoje é dia 28/12/2026.
+Hoje é dia 29/12/2026.
 Temos 1 atualizações para cobrir.
 Vamos direto ao ponto.
 [PAUSA]

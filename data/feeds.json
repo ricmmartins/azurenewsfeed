@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-28T19:00:46.623373+00:00",
-  "totalArticles": 166,
+  "lastUpdated": "2026-12-29T02:58:01.910150+00:00",
+  "totalArticles": 165,
   "articles": [
     {
       "title": "Full and Differential Backups on Secondary Replicas in SQL Server 2025",
@@ -1486,15 +1486,6 @@
       "blog": "Azure Infrastructure",
       "blogId": "azureinfrastructureblog",
       "author": "shivanijoshi"
-    },
-    {
-      "title": "Introducing Connections on App Service Builder",
-      "summary": "Connections link your Builder app to Azure services you already own, with managed identity first, suggested settings and a visible place in your app's architecture. Here's what's supported today and where it's going.",
-      "blog": "App Service Builder Blog",
-      "blogId": "appservicebuilderblog",
-      "author": "",
-      "link": "https://builder.appservice.azure.com/blog/posts/introducing-connections.html",
-      "published": "2026-11-29T00:00:00+00:00"
     }
   ]
 }
