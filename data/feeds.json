@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-30T02:42:17.551268+00:00",
-  "totalArticles": 171,
+  "lastUpdated": "2026-12-30T11:53:38.556656+00:00",
+  "totalArticles": 169,
   "articles": [
     {
       "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture",
@@ -1522,24 +1522,6 @@
       "blog": "Azure Storage",
       "blogId": "azurestorageblog",
       "author": "karautenMSFT"
-    },
-    {
-      "title": "Your server wasn’t slow, it was waiting. We fixed it with this paper",
-      "link": "https://devblogs.microsoft.com/azure-sql/your-server-wasnt-slow-it-was-waiting-we-fixed-it-with-this-paper/",
-      "published": "2026-11-30T11:47:37+00:00",
-      "summary": "Under the Hood: The Research Behind Microsoft SQL, part 4 This is a really interesting type of engineering paper. No new architecture, no new theory. Just a team looking hard at a bottleneck everyone had accepted for twenty years, and removing it. The bottleneck was a single byte. Yes, really....",
-      "blog": "Azure SQL Dev Corner",
-      "blogId": "azuresqlblog",
-      "author": "Anna Hoffman"
-    },
-    {
-      "title": "No public doors: Shipping containerized Azure functions through a fully private DevOps pipeline",
-      "link": "https://techcommunity.microsoft.com/t5/azure-infrastructure-blog/no-public-doors-shipping-containerized-azure-functions-through-a/ba-p/4577800",
-      "published": "2026-11-30T08:02:55+00:00",
-      "summary": "Enterprise landing zones increasingly disable public network access on every PaaS service. That is the right security posture, but it breaks the default container delivery path: a Microsoft-hosted agent cannot reach a private Azure Container Registry (ACR), and a Function App cannot pull its image...",
-      "blog": "Azure Infrastructure",
-      "blogId": "azureinfrastructureblog",
-      "author": "shivanijoshi"
     }
   ]
 }
