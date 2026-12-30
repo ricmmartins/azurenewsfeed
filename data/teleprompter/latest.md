@@ -1,5 +1,5 @@
 ============================================================
-ROTEIRO - AZURE NEWS DIÁRIO - 29/12/2026
+ROTEIRO - AZURE NEWS DIÁRIO - 30/12/2026
 ============================================================
 
 [ABERTURA]
@@ -7,9 +7,18 @@ ROTEIRO - AZURE NEWS DIÁRIO - 29/12/2026
 E aí pessoal, tudo bem?
 [PAUSA]
 Bem-vindos a mais um Azure News Diário.
-Hoje é dia 29/12/2026.
-Temos 3 atualizações para cobrir.
+Hoje é dia 30/12/2026.
+Temos 4 atualizações para cobrir.
 Vamos direto ao ponto.
+[PAUSA]
+
+----------------------------------------
+[BLOCO: Core Infrastructure & Security]
+
+  ► Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture
+    Why this matters now For most Indian organizations, consent has so far meant a checkbox on a sign-up page and a link to a privacy policy. The Digital 
+    Link: https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/consent-management-under-india-s-dpdp-act-introduction/ba-p/4586028
+
 [PAUSA]
 
 ----------------------------------------
