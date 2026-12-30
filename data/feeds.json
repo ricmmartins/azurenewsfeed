@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-30T11:53:38.556656+00:00",
-  "totalArticles": 169,
+  "lastUpdated": "2026-12-30T19:31:39.976494+00:00",
+  "totalArticles": 156,
   "articles": [
     {
       "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture",
@@ -91,15 +91,6 @@
       "blog": "Azure Network Security",
       "blogId": "azurenetworksecurityblog",
       "author": "yuvalpery"
-    },
-    {
-      "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
-      "link": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
-      "published": "2026-12-23T01:18:07+00:00",
-      "summary": "Most Azure OpenAI 429s I get pulled into have the same timeline. The team ships a chatbot on Monday. Leadership loves the demo. By Thursday someone posts a screenshot of 429 Too Many Requests in the team channel, and by Friday the ask is “just increase the quota”. Sometimes that’s the fix. Often it...",
-      "blog": "All Things Azure",
-      "blogId": "allthingsazure",
-      "author": "Ricardo M. Martins"
     },
     {
       "title": "The Workaround That Outlived the Problem",
@@ -1414,114 +1405,6 @@
       "blog": "Confidential Computing",
       "blogId": "azureconfidentialcomputingblog",
       "author": "VikasBhatia"
-    },
-    {
-      "title": "Public Preview: Connect natively over IPv6 for Azure Storage",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/public-preview-connect-natively-over-ipv6-for-azure-storage/ba-p/4576695",
-      "published": "2026-11-30T19:28:09+00:00",
-      "summary": "Modern connectivity for connected devices, cloud-native applications, and data-intensive workloads, using Azure Storage. The unrelenting growth of AI-powered applications, cloud-native services, and connected devices is reshaping enterprise infrastructure, and the networks that connect them to...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "jeffpatt"
-    },
-    {
-      "title": "From Supplier Brief to Approved Campaign: A Governed Multi-Agent Architecture on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-supplier-brief-to-approved-campaign-a-governed-multi-agent/ba-p/4577951",
-      "published": "2026-11-30T19:10:55+00:00",
-      "summary": "Author: Oliver Klausen 30 November 2026 Audience: solution, cloud, platform and AI architects designing systems in which AI prepares work but accountable people authorize consequential effects. Scope and disclosure. This is a personal architecture perspective, not official Microsoft guidance, an...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "olklause"
-    },
-    {
-      "title": "Agentic governance for compliance control: a worked example",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agentic-governance-for-compliance-control-a-worked-example/ba-p/4578021",
-      "published": "2026-11-30T19:03:20+00:00",
-      "summary": "In a regulated Azure estate, most governance work is rules. When Azure Policy runs a rule, the check is cheap, instant and auditable. An AI agent running the same rule adds only cost and doubt. The bottleneck is everything rules alone cannot settle: deciding what an application needs weighing an...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "abigi"
-    },
-    {
-      "title": "Ignite 2026: The next era of AI starts with the infrastructure beneath it",
-      "link": "https://techcommunity.microsoft.com/t5/azure-compute-blog/ignite-2026-the-next-era-of-ai-starts-with-the-infrastructure/ba-p/4574943",
-      "published": "2026-11-30T16:31:41+00:00",
-      "summary": "By Arun Kishan, Technical Fellow and Corporate Vice President, Azure Compute Every major technology shift eventually asks whether infrastructure can turn possibility into dependable progress, and for AI, that moment is here. As organizations move beyond isolated experiments toward models,...",
-      "blog": "Azure Compute",
-      "blogId": "azurecompute",
-      "author": "Arun Kishan"
-    },
-    {
-      "title": "New ransomware recovery guidance for Azure Cosmos DB",
-      "link": "https://devblogs.microsoft.com/cosmosdb/new-ransomware-recovery-guidance-for-azure-cosmos-db/",
-      "published": "2026-11-30T16:13:37+00:00",
-      "summary": "Practical guidance for preparing for a cyberattack and recovering a trusted environment. New ransomware recovery guidance for Azure Cosmos DB is now available on Microsoft Learn. It walks through preparing your accounts, responding to unauthorized access, selecting a clean recovery point, and...",
-      "blog": "Azure Cosmos DB Blog",
-      "blogId": "cosmosdbblog",
-      "author": "Sudhanshu Khera"
-    },
-    {
-      "title": "Build for What’s Next: A New Compatibility Model for Visual Studio Extensions",
-      "link": "https://devblogs.microsoft.com/visualstudio/a-new-compatibility-model-for-visual-studio-extensions/",
-      "published": "2026-11-30T16:00:00+00:00",
-      "summary": "Visual Studio 2026 version 18.12 lets extension authors publish multiple SDK-targeted payloads under one Marketplace entry, and Visual Studio installs the right one automatically, so you can adopt new APIs without leaving earlier versions behind. The post Build for What’s Next: A New Compatibility...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "Mark Downie, Tina Schrepfer (LI)"
-    },
-    {
-      "title": "Validating private edge IoT and local AI on Azure Local before hardware arrives",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/validating-private-edge-iot-and-local-ai-on-azure-local-before/ba-p/4577116",
-      "published": "2026-11-30T14:18:45+00:00",
-      "summary": "Hardware procurement lead times do not need to block platform and network teams from validating enterprise firewalls, private DNS and identity policies. A public-IP development VM makes for a quick application demo, not a test of corporate governance. Before the site hardware arrived, I built a...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "quintindekok"
-    },
-    {
-      "title": "Domain-Specific Agents for Reinsurance: Architecture Patterns for Keeping Underwriters in Control",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/domain-specific-agents-for-reinsurance-architecture-patterns-for/ba-p/4573565",
-      "published": "2026-11-30T14:16:27+00:00",
-      "summary": "Why Reinsurance Reinsurance is insurance for insurance companies. A single flood or storm can damage thousands of insured properties in a region at the same time, leaving the insurer with a large number of claims to pay. Such a scenario could sink an insurer or put the insurer under severe...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Francis_Simy_Nazareth"
-    },
-    {
-      "title": "Agents exchange, people negotiate: A pattern for AI agents at commercial trust boundaries",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agents-exchange-people-negotiate-a-pattern-for-ai-agents-at/ba-p/4576325",
-      "published": "2026-11-30T13:49:08+00:00",
-      "summary": "About this article. This article is written from the author's perspective as a Cloud Solution Architect contributing to the wider Microsoft community, and the views expressed are the author's own. It is not official Microsoft documentation, product guidance or a product announcement. For official...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "aadrikasingh"
-    },
-    {
-      "title": "Agent-assisted bid compliance for defense contractors on Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/agent-assisted-bid-compliance-for-defense-contractors-on-azure/ba-p/4577573",
-      "published": "2026-11-30T13:27:06+00:00",
-      "summary": "About the data: the contractor, the tender and the ten screening cases in this post are fictional, and I wrote the cases and their expected answers myself. The demonstrator is a working build on Azure that runs on public or fictional data only. Every result below comes from it, or from its code run...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "ameetkonnur"
-    },
-    {
-      "title": "Swap the agent, keep the decision",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/swap-the-agent-keep-the-decision/ba-p/4577674",
-      "published": "2026-11-30T13:16:39+00:00",
-      "summary": "Imagine an AI agent that handles customer credit requests. Over a year, the business tunes its approval rules, raises the agent's authority step by step, builds a test set from real cases and records thousands of decisions. Then the model is retired, or a better agent comes along. What has to...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "dylandejong"
-    },
-    {
-      "title": "Modernize Legacy NAS into an Operational File Data Platform with Nasuni and Azure Storage",
-      "link": "https://techcommunity.microsoft.com/t5/azure-storage-blog/modernize-legacy-nas-into-an-operational-file-data-platform-with/ba-p/4577722",
-      "published": "2026-11-30T13:00:00+00:00",
-      "summary": "By Nick Burling, Chief Product Officer, Nasuni and Karl Rautenstrauch, Principal Partner Engagement Manager, Microsoft Recently, we highlighted how AI infrastructure demand is driving up storage media prices and stretching lead times for hardware refreshes. For file storage, that pressure lands...",
-      "blog": "Azure Storage",
-      "blogId": "azurestorageblog",
-      "author": "karautenMSFT"
     }
   ]
 }
