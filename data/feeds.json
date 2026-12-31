@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-30T19:31:39.976494+00:00",
-  "totalArticles": 156,
+  "lastUpdated": "2026-12-31T01:03:41.832339+00:00",
+  "totalArticles": 148,
   "articles": [
     {
       "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture",
@@ -1333,78 +1333,6 @@
       "blog": "Azure DevOps Blog",
       "blogId": "azuredevops",
       "author": "Soo Stahl"
-    },
-    {
-      "title": "Everything released in November 2026 for Azure Developer CLI",
-      "link": "https://devblogs.microsoft.com/azure-sdk/azure-developer-cli-azd-november-2026/",
-      "published": "2026-12-01T00:44:52+00:00",
-      "summary": "The November recap for the Azure Developer CLI (`azd`) . The Microsoft Foundry extension is generally available, and a new Azure Logic Apps Standard extension (preview) packages Logic Apps projects. Extension authors can use infrastructure layers and stable deployment-hook messages. `azd update`...",
-      "blog": "Azure SDK Blog",
-      "blogId": "azuresdkblog",
-      "author": "Kristen Womack"
-    },
-    {
-      "title": "Building a PaaS in Four Months, in the Age of Agents",
-      "summary": "How a small team built App Service Builder in about four months by treating AI as the tool, not the engineer, and why engineering judgment matters more than ever.",
-      "blog": "App Service Builder Blog",
-      "blogId": "appservicebuilderblog",
-      "author": "",
-      "link": "https://builder.appservice.azure.com/blog/posts/building-builder-in-the-agentic-age.html",
-      "published": "2026-12-01T00:00:00+00:00"
-    },
-    {
-      "title": "Join us for the vector data support preview in Microsoft Planetary Computer Pro",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-planetary-computer/join-us-for-the-vector-data-support-preview-in-microsoft/ba-p/4574190",
-      "published": "2026-11-30T21:46:30+00:00",
-      "summary": "A telecommunications provider planning coverage for a remote region needs to identify mountains above 3,000 meters within its service area before evaluating candidate relay sites. Answering that question should not require the network planning team to download, prepare and filter an entire regional...",
-      "blog": "Planetary Computer",
-      "blogId": "microsoft-planetary-computer-blog",
-      "author": "BrentEHarris"
-    },
-    {
-      "title": "Enterprise GitHub Governance & Agentic Development Reference Architecture and Workshop",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/enterprise-github-governance-agentic-development-reference/ba-p/4575986",
-      "published": "2026-11-30T20:31:38+00:00",
-      "summary": "Key takeaways Treat an AI agent as a bounded non-human actor, not as an extension of a developer's authority. Separate three decisions: accept the change, build the artifact, and authorize production deployment. Treat workflow files, third-party Actions, runners, tokens, secrets, and environments...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Madhur_Shukla"
-    },
-    {
-      "title": "Autonomy is a permission, not a prompt",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/autonomy-is-a-permission-not-a-prompt/ba-p/4577802",
-      "published": "2026-11-30T20:20:31+00:00",
-      "summary": "Designing agentic trade-finance examination inside a regulator's boundary About this article. This article is written from the author's perspective as an Enterprise Cloud Solution Architect contributing to the wider Microsoft community, and the views expressed are the author's own. It is not...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "Baptiste Ohanes"
-    },
-    {
-      "title": "From Inbox to Event Stream: Scalable Email Processing Pipeline with Microsoft Graph and Azure",
-      "link": "https://techcommunity.microsoft.com/t5/azure-architecture-blog/from-inbox-to-event-stream-scalable-email-processing-pipeline/ba-p/4576577",
-      "published": "2026-11-30T20:14:47+00:00",
-      "summary": "Processing incoming email sounds simple until volume, shared mailboxes, and downstream business decisions enter the picture. We recently explored an event-driven approach to enterprise email processing using Microsoft Graph change notifications, Azure Event Hubs, and Azure Container Apps. The...",
-      "blog": "Azure Architecture",
-      "blogId": "azurearchitectureblog",
-      "author": "jhakanahaiya"
-    },
-    {
-      "title": "Building a Trusted Ecosystem for Sovereign Private Cloud: Azure Local validated partner solutions",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/building-a-trusted-ecosystem-for-sovereign-private-cloud-azure/ba-p/4567325",
-      "published": "2026-11-30T19:44:56+00:00",
-      "summary": "When organizations move critical workloads to Azure Local, the first question usually isn't about the platform. It's about everything that runs on and around it: Will my backup tool work? Can my Security Operations Center (SOC) still see the workloads it needs to monitor? Will my identity provider...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "Bandhan"
-    },
-    {
-      "title": "Confidential AI at rack scale: Introducing Azure’s Vera Rubin NVL72 technology preview",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/confidential-ai-at-rack-scale-introducing-azure-s-vera-rubin/ba-p/4570354",
-      "published": "2026-11-30T19:38:27+00:00",
-      "summary": "Microsoft is excited to announce a technology preview of Azure Confidential Computing on NVIDIA Vera Rubin NVL72, advancing our joint engineering work with NVIDIA toward future confidential AI offerings. We are starting with Confidential Bare Metal Instances (C-BMI), a first step that brings...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "VikasBhatia"
     }
   ]
 }
