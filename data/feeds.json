@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T09:26:37.133051+00:00",
-  "totalArticles": 147,
+  "lastUpdated": "2026-12-31T17:55:12.608906+00:00",
+  "totalArticles": 146,
   "articles": [
     {
       "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture",
@@ -1315,15 +1315,6 @@
       "blog": "Azure Arc",
       "blogId": "azurearcblog",
       "author": "George_Enninful"
-    },
-    {
-      "title": "Running the WEKA Data Platform on AKS at full speed with multi-NIC support",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/running-the-weka-data-platform-on-aks-at-full-speed-with-multi/ba-p/4576416",
-      "published": "2026-12-01T16:55:59+00:00",
-      "summary": "By Joe Yostos, Product Manager, Microsoft, and Brian Skjerven, Cloud Solution Architect, WEKA TL;DR Multi-NIC node pools are now in public preview on AKS, giving each node secondary network interfaces, which is what WEKA’s DPDK data path needs. WEKA achieved up to 5.5× higher performance than...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "JoeYostos"
     }
   ]
 }
