@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T01:03:41.832339+00:00",
-  "totalArticles": 148,
+  "lastUpdated": "2026-12-31T09:26:37.133051+00:00",
+  "totalArticles": 147,
   "articles": [
     {
       "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture",
@@ -1324,15 +1324,6 @@
       "blog": "Azure Networking",
       "blogId": "azurenetworkingblog",
       "author": "JoeYostos"
-    },
-    {
-      "title": "Enterprise Live Migrations is now generally available",
-      "link": "https://devblogs.microsoft.com/devops/elm/",
-      "published": "2026-12-01T02:01:57+00:00",
-      "summary": "Move Azure DevOps repositories to GitHub Enterprise Cloud with data residency while minimizing disruption We’re excited to announce the general availability of Azure DevOps Enterprise Live Migrations (ELM). Over the last several years, we’ve encouraged customers to move their repositories from...",
-      "blog": "Azure DevOps Blog",
-      "blogId": "azuredevops",
-      "author": "Soo Stahl"
     }
   ]
 }
