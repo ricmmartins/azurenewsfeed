@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T17:55:12.608906+00:00",
-  "totalArticles": 146,
+  "lastUpdated": "2026-12-31T23:37:19.044164+00:00",
+  "totalArticles": 143,
   "articles": [
     {
       "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture",
@@ -1288,33 +1288,6 @@
       "blog": "AKS Blog",
       "blogId": "aksblog",
       "author": "Microsoft"
-    },
-    {
-      "title": "Azure SDK Release (November 2026)",
-      "link": "https://devblogs.microsoft.com/azure-sdk/azure-sdk-release-november-2026/",
-      "published": "2026-12-01T21:55:37+00:00",
-      "summary": "November's Azure SDK highlights include AKS identity binding, workload identity improvements, and new voice and hosted agent capabilities in AI Projects. The post Azure SDK Release (November 2026) appeared first on Azure SDK Blog.",
-      "blog": "Azure SDK Blog",
-      "blogId": "azuresdkblog",
-      "author": "Sandeep Sen"
-    },
-    {
-      "title": "Not All TPMs Are Created Equal: Inside Azure’s Confidential vTPM",
-      "link": "https://techcommunity.microsoft.com/t5/azure-confidential-computing/not-all-tpms-are-created-equal-inside-azure-s-confidential-vtpm/ba-p/4573368",
-      "published": "2026-12-01T19:21:33+00:00",
-      "summary": "The TPM is the VM’s root of trust A Trusted Platform Module records measurements, protects cryptographic keys, and produces signed evidence about system state. Operating systems build on that foundation: disk-encryption keys can be sealed to TPM policy, relying parties can evaluate PCR quotes...",
-      "blog": "Confidential Computing",
-      "blogId": "azureconfidentialcomputingblog",
-      "author": "PushkarcMS"
-    },
-    {
-      "title": "From Visibility to Action: Azure Arc Portal Updates at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-arc-blog/from-visibility-to-action-azure-arc-portal-updates-at-ignite/ba-p/4578065",
-      "published": "2026-12-01T18:29:30+00:00",
-      "summary": "As organizations manage infrastructure across on-premises, hybrid, and multicloud environments, maintaining visibility is only part of the challenge. IT teams also need simpler ways to deploy services, strengthen security, and maintain operational resilience across their distributed estate. At...",
-      "blog": "Azure Arc",
-      "blogId": "azurearcblog",
-      "author": "George_Enninful"
     }
   ]
 }
