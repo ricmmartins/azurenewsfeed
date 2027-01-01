@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T06:54:14.598219+00:00",
-  "totalArticles": 141,
+  "lastUpdated": "2027-01-01T16:42:23.352822+00:00",
+  "totalArticles": 139,
   "articles": [
     {
       "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture",
@@ -1252,24 +1252,6 @@
       "blog": "Microsoft Sentinel",
       "blogId": "microsoftsentinelblog",
       "author": "MartinPankraz"
-    },
-    {
-      "title": "Customize Visual Studio with our latest settings updates!",
-      "link": "https://devblogs.microsoft.com/visualstudio/customize-visual-studio-with-our-latest-settings-updates/",
-      "published": "2026-12-02T13:00:40+00:00",
-      "summary": "With Visual Studio 2026, we introduced a new settings experience that made it easier to find, understand, and change your settings, all within a more consistent and unified experience. Since then, we’ve continued building on it, and we’re excited to share some of the biggest customization updates...",
-      "blog": "Visual Studio Blog",
-      "blogId": "visualstudio",
-      "author": "Ruben Rios"
-    },
-    {
-      "title": "Deploy faster, fix faster: Six months of developer experience wins on Azure App Service for Linux",
-      "link": "https://techcommunity.microsoft.com/t5/apps-on-azure-blog/deploy-faster-fix-faster-six-months-of-developer-experience-wins/ba-p/4578665",
-      "published": "2026-12-02T11:28:22+00:00",
-      "summary": "Over the last six months, we have shipped a steady stream of developer experience improvements to Azure App Service for Linux. Each was announced on its own, but they share one goal: you should not need to know how App Service works internally to get your app running, understand what it is doing,...",
-      "blog": "Apps on Azure",
-      "blogId": "appsonazureblog",
-      "author": "TulikaC"
     }
   ]
 }
