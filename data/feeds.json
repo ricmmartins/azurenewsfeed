@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-31T23:37:19.044164+00:00",
-  "totalArticles": 143,
+  "lastUpdated": "2027-01-01T06:54:14.598219+00:00",
+  "totalArticles": 141,
   "articles": [
     {
       "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture",
@@ -91,6 +91,15 @@
       "blog": "Azure Network Security",
       "blogId": "azurenetworksecurityblog",
       "author": "yuvalpery"
+    },
+    {
+      "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
+      "link": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
+      "published": "2026-12-23T01:18:07+00:00",
+      "summary": "Most Azure OpenAI 429s I get pulled into have the same timeline. The team ships a chatbot on Monday. Leadership loves the demo. By Thursday someone posts a screenshot of 429 Too Many Requests in the team channel, and by Friday the ask is “just increase the quota”. Sometimes that’s the fix. Often it...",
+      "blog": "All Things Azure",
+      "blogId": "allthingsazure",
+      "author": "Ricardo M. Martins"
     },
     {
       "title": "The Workaround That Outlived the Problem",
@@ -1261,33 +1270,6 @@
       "blog": "Apps on Azure",
       "blogId": "appsonazureblog",
       "author": "TulikaC"
-    },
-    {
-      "title": "Organize Minimal APIs for scale for large production Systems",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/organize-minimal-apis-for-scale-for-large-production-systems/ba-p/4561377",
-      "published": "2026-12-02T05:30:00+00:00",
-      "summary": "Tags: ASP.NET Core, ASP.NET Minimal APIs, .NET 10, .NET Architecture, Microservices, Middleware, Dependency Injection, OpenTelemetry, Distributed Systems, Messaging, API Design, Health Checks, Observability, Resilience, Platform Engineering Audience: Solution Architects, Principal Engineers, Lead...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "ck-prabhaker"
-    },
-    {
-      "title": "Reuse Your BizTalk Host Integration Artifacts in Logic Apps Standard",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/reuse-your-biztalk-host-integration-artifacts-in-logic-apps/ba-p/4578480",
-      "published": "2026-12-02T03:49:40+00:00",
-      "summary": "Mainframe and midrange systems still run the transactions that matter most: payments, policies, claims, orders and inventory. For two decades, Microsoft Host Integration Server (HIS) has connected those IBM systems to the Windows world, and many organizations reach them from BizTalk Server through...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "hcamposu"
-    },
-    {
-      "title": "Agents on AKS, part I: Isolated execution with Kata v2",
-      "link": "https://blog.aks.azure.com/2026/11/30/kata-v2",
-      "published": "2026-12-02T00:00:00+00:00",
-      "summary": "Explore isolated agent execution on AKS with Kata v2 pod sandboxing, lower memory overhead, and faster guest startup in part I of the Agents on AKS series.",
-      "blog": "AKS Blog",
-      "blogId": "aksblog",
-      "author": "Microsoft"
     }
   ]
 }
