@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T16:42:23.352822+00:00",
-  "totalArticles": 139,
+  "lastUpdated": "2027-01-01T23:37:21.164794+00:00",
+  "totalArticles": 132,
   "articles": [
     {
       "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture",
@@ -91,15 +91,6 @@
       "blog": "Azure Network Security",
       "blogId": "azurenetworksecurityblog",
       "author": "yuvalpery"
-    },
-    {
-      "title": "Azure OpenAI 429 errors: why they happen and how to fix them",
-      "link": "https://devblogs.microsoft.com/all-things-azure/azure-openai-429-errors-why-they-happen-and-how-to-fix-them/",
-      "published": "2026-12-23T01:18:07+00:00",
-      "summary": "Most Azure OpenAI 429s I get pulled into have the same timeline. The team ships a chatbot on Monday. Leadership loves the demo. By Thursday someone posts a screenshot of 429 Too Many Requests in the team channel, and by Friday the ask is “just increase the quota”. Sometimes that’s the fix. Often it...",
-      "blog": "All Things Azure",
-      "blogId": "allthingsazure",
-      "author": "Ricardo M. Martins"
     },
     {
       "title": "The Workaround That Outlived the Problem",
@@ -1198,60 +1189,6 @@
       "blog": "Azure Observability",
       "blogId": "azureobservabilityblog",
       "author": "Hong Gao"
-    },
-    {
-      "title": "Azure-managed certificates for custom domains are now available again in Azure API Management",
-      "link": "https://techcommunity.microsoft.com/t5/azure-integration-services-blog/azure-managed-certificates-for-custom-domains-are-now-available/ba-p/4578818",
-      "published": "2026-12-02T22:51:10+00:00",
-      "summary": "We are pleased to announce that the creation of Azure-managed certificates for custom domains in Azure API Management has resumed, effective December 1, 2026. The creation of Azure-managed certificates was temporarily suspended from August 15, 2025, through November 30, 2026. With this capability...",
-      "blog": "Integrations on Azure",
-      "blogId": "integrationsonazureblog",
-      "author": "Sreekanth_Thirthala"
-    },
-    {
-      "title": "Intelligent Terminal v0.3.33: Supporting OSC 7501, quality improvements across agents, sidebar and sessions",
-      "link": "https://devblogs.microsoft.com/commandline/intelligent-terminal-v0-3-33-quality-improvements-across-agents-sidebar-and-sessions/",
-      "published": "2026-12-02T22:30:25+00:00",
-      "summary": "Intelligent Terminal v0.3.3301.0: Quality improvements across agents, sessions, and shells Intelligent Terminal v0.3.3301.0 has a clear focus on quality, with dozens of features, fixes, and improvements across agent status, session restoration, shell integration, the sidebar, and the Agent Pane....",
-      "blog": "Windows Command Line",
-      "blogId": "commandline",
-      "author": "Hamza Usmani"
-    },
-    {
-      "title": "Announcing public preview of Azure DDoS Protection peacetime telemetry",
-      "link": "https://techcommunity.microsoft.com/t5/azure-networking-blog/announcing-public-preview-of-azure-ddos-protection-peacetime/ba-p/4574781",
-      "published": "2026-12-02T21:04:23+00:00",
-      "summary": "We're excited to announce the public preview of peacetime telemetry for Azure DDoS Protection. The DDoS traffic metrics you rely on during an attack now show your traffic during normal operation too. You can learn what normal looks like, set alerts and test your monitoring well before you need...",
-      "blog": "Azure Networking",
-      "blogId": "azurenetworkingblog",
-      "author": "OfirSarfaty"
-    },
-    {
-      "title": "Capping tempdb in SQL Server 2025: Resource Governor in Standard Edition",
-      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/capping-tempdb-in-sql-server-2025-resource-governor-in-standard/ba-p/4573219",
-      "published": "2026-12-02T19:04:17+00:00",
-      "summary": "The situation is familiar. One query spills to disk, tempdb grows until the volume fills and every other session on the instance starts failing. The engine has a lever for this since 2008: Resource Governor But for years years it was only available in Enterprise edition. If you were running...",
-      "blog": "Core Infrastructure & Security",
-      "blogId": "coreinfrastructureandsecurityblog",
-      "author": "RyadB"
-    },
-    {
-      "title": "Migrating an Entra Connect Sync custom source anchor",
-      "link": "https://techcommunity.microsoft.com/t5/core-infrastructure-and-security/migrating-an-entra-connect-sync-custom-source-anchor/ba-p/4573237",
-      "published": "2026-12-02T19:04:01+00:00",
-      "summary": "Hello everyone, this is David Loder again, with a topic from a recent customer interaction that was a repeat of a topic I’ve seen several times over the years. That’s my cue to write a blog. This is for the customers who were trying to be consistent with their data governance but ended up making...",
-      "blog": "Core Infrastructure & Security",
-      "blogId": "coreinfrastructureandsecurityblog",
-      "author": "dloder"
-    },
-    {
-      "title": "Protecting Microsoft's SAP workload with Microsoft Sentinel for SAP: the RISE with SAP chapter",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-sentinel-blog/protecting-microsoft-s-sap-workload-with-microsoft-sentinel-for/ba-p/4571716",
-      "published": "2026-12-02T19:03:46+00:00",
-      "summary": "Inside Track | Microsoft Digital When infrastructure operations shift, security visibility must evolve with the operating model Four years ago, we told the story of how Microsoft became Customer Zero for using Microsoft Sentinel as the SIEM for its own SAP estate, pairing a then-new product...",
-      "blog": "Microsoft Sentinel",
-      "blogId": "microsoftsentinelblog",
-      "author": "MartinPankraz"
     }
   ]
 }
