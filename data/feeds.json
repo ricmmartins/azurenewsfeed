@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2027-01-01T23:37:21.164794+00:00",
-  "totalArticles": 132,
+  "lastUpdated": "2027-01-02T06:12:37.743026+00:00",
+  "totalArticles": 130,
   "articles": [
     {
       "title": "Consent Management under India's DPDP Act: Introduction, Requirements and Reference Architecture",
@@ -1171,24 +1171,6 @@
       "blog": "Azure Dev Community",
       "blogId": "azuredevcommunityblog",
       "author": "spboyer"
-    },
-    {
-      "title": "How to Use GitHub Copilot for SAP Development",
-      "link": "https://techcommunity.microsoft.com/t5/microsoft-developer-community/how-to-use-github-copilot-for-sap-development/ba-p/4577462",
-      "published": "2026-12-03T05:30:00+00:00",
-      "summary": "When I started exploring AI-assisted coding for ABAP, I began with Copilot Chat in Eclipse. Like many developers, I first used the AI coding agent for straightforward generation tasks: creating an ABAP program, drafting an ALV report, preparing a Fiori elements list report, adding a validation, or...",
-      "blog": "Azure Dev Community",
-      "blogId": "azuredevcommunityblog",
-      "author": "MonalisaBiswal"
-    },
-    {
-      "title": "Agent observability in Azure Monitor at Ignite 2026",
-      "link": "https://techcommunity.microsoft.com/t5/azure-observability-blog/agent-observability-in-azure-monitor-at-ignite-2026/ba-p/4573966",
-      "published": "2026-12-03T01:13:29+00:00",
-      "summary": "AI agents are becoming easier to build. Understanding why an agent gave an incomplete answer, where it spent time, or what drove its cost is harder, especially when requests cross agents, tools, and runtimes you didn't build. For managed agents, you can't instrument the platform's internal code...",
-      "blog": "Azure Observability",
-      "blogId": "azureobservabilityblog",
-      "author": "Hong Gao"
     }
   ]
 }
